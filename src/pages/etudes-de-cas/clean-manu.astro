@@ -1,0 +1,208 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { SITE } from '../../data/site';
+import '../../styles/etude.css';
+
+const url = `${SITE.url}/etudes-de-cas/clean-manu/`;
+const desc = "Refonte du logo et charte graphique de Clean Manu, entreprise de nettoyage professionnel : étoiles, turquoise, typographies et goodies, décryptés.";
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Clean Manu : un logo qui sent le propre',
+    description: desc,
+    url,
+    inLanguage: 'fr',
+    image: SITE.url + '/portfolio/clean-manu/clean-manu-logotype.webp',
+    author: { '@id': SITE.url + '/#agence' },
+    publisher: { '@id': SITE.url + '/#agence' },
+    about: { '@type': 'Organization', name: 'Clean Manu', description: 'Entreprise de nettoyage professionnel' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: 'Clean Manu', item: url },
+    ],
+  },
+];
+
+const NUIT = '#0C1121', TURQ = '#3EC7D1', FOND = '#000A20';
+
+// Repères posés sur le logo (en % du cadre recadré)
+const parts = [
+  { k: 'etoiles', t: 'Les étoiles', d: "Trois étincelles, comme sur une vitre qu’on vient de faire. Elles disent l’éclat du résultat final et la qualité des prestations.", x: 7, y: 70 },
+  { k: 'lettrage', t: 'Le lettrage arrondi', d: "Des lettres rondes et modernes, sans angle qui pique : la douceur, le soin et la proximité offerts à chaque client.", x: 31, y: 7 },
+  { k: 'cercle', t: 'Le cercle turquoise', d: "Le « a » de clean, en turquoise : une touche de fraîcheur, de pureté et de propreté maîtrisée, en plein milieu du nom.", x: 67, y: 7 },
+  { k: 'courbe', t: 'La courbe', d: "Le trait dynamique sous le nom : le geste professionnel, fluide et maîtrisé. Celui qu’on ne fait pas au hasard.", x: 40, y: 94 },
+];
+
+const gal = [
+  ['clean-manu-charte-graphique-couverture', 'La couverture de la charte graphique.', 'w2'],
+  ['clean-manu-charte-graphique-vehicule-textile', 'Le véhicule et le polo aux couleurs de la marque.', ''],
+  ['clean-manu-charte-graphique-casquettes', 'Les casquettes.', ''],
+  ['clean-manu-charte-graphique-couleurs', 'La page des couleurs.', ''],
+  ['clean-manu-charte-graphique-logotype', 'La page du logotype.', ''],
+];
+---
+<Base title="Clean Manu : logo et charte graphique" description={desc} image="/portfolio/clean-manu/clean-manu-logotype.webp" active="realisations" jsonld={ld}>
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><a href="/realisations/#etudes">Études de cas</a><span aria-hidden="true">›</span><span>Clean Manu</span></nav>
+      <p class="eyebrow tey late arm in">Étude de cas · Logo et charte graphique</p>
+      <Title tag="h1" cls="h1x" late text="Clean Manu : un logo qui sent" hl="le propre." />
+      <p class="lead cs-lead">Clean Manu redonne éclat, confort et fraîcheur aux espaces du quotidien : textiles, intérieurs, vitres, véhicules, chantiers après travaux. Il lui fallait un logo plus moderne, plus pro, et vraiment à son image. On l’a redessiné, puis on a écrit la charte graphique qui va avec : 18 pages pour que la marque brille partout de la même façon.</p>
+      <dl class="cs-facts">
+        <div><dt>Client</dt><dd>Clean Manu</dd></div>
+        <div><dt>Métier</dt><dd>Nettoyage professionnel</dd></div>
+        <div><dt>Charte</dt><dd>Décembre 2025</dd></div>
+        <div><dt>Livrables</dt><dd>Logo, charte graphique, goodies</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cs-cover" aria-label="Le logo">
+    <div class="cs-panel" style={`background: ${FOND}`}>
+      <div class="cs-crop" style="width: min(100%, 720px); aspect-ratio: 1000 / 600">
+        <img src="/portfolio/clean-manu/clean-manu-logotype.webp" alt="Logo Clean Manu en blanc et turquoise sur fond bleu nuit" width="1600" height="1600" style="width: 160%; margin: -50% 0 0 -30%" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">01</span><span class="cs-kl">Le contexte</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Nettoyer, c’est un métier." hl="Le montrer aussi." />
+        <p class="cs-p">Clean Manu, c’est une entreprise de nettoyage professionnel qui mise sur un savoir-faire attentif, des méthodes responsables et un vrai sens du service. Avec ses clients, elle joue la proximité, la fiabilité et le respect.</p>
+        <p class="cs-p">Sa promesse tient en trois mots : <strong>un nettoyage soigné, durable et humain</strong>, qui change vraiment le quotidien dans les lieux de vie et de travail. Côté positionnement : la qualité, la transparence et des produits respectueux de l’environnement.</p>
+        <p class="cs-h3">Le brief</p>
+        <p class="cs-p">Un logo plus moderne, plus professionnel, et raccord avec les valeurs de la maison : <strong>propreté, soin, engagement.</strong> Puis une charte pour que chaque support, du camion à la casquette, dise la même chose.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">02</span><span class="cs-kl">Le logotype</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Le logo à la loupe :" hl="chaque détail brille." />
+        <p class="cs-p">Le logo devait réunir deux choses : la technicité du nettoyage professionnel et le côté humain de l’entreprise. Survolez ou touchez chaque élément pour le repérer sur le logo.</p>
+        <div class="cs-anat" data-anat>
+          <figure class="cs-fig" style={`background: ${FOND}; --mk: ${TURQ}; --mk-c: ${NUIT}; --mk-ring: rgba(2,7,30,.9); --mk-on: #fff; --mk-on-c: ${NUIT}`}>
+            <div class="cs-hl">
+              <div class="cs-crop" style="aspect-ratio: 860 / 470"><img src="/portfolio/clean-manu/clean-manu-logotype.webp" alt="Logo Clean Manu" width="1600" height="1600" loading="lazy" decoding="async" style="width: 186.05%; margin: -65.12% 0 0 -41.86%" /></div>
+              {parts.map((p, i) => <span class="cs-mk" data-m={p.k} style={`left: ${p.x}%; top: ${p.y}%`} aria-hidden="true">{i + 1}</span>)}
+            </div>
+          </figure>
+          <ul class="cs-parts">
+            {parts.map((p, i) => (
+              <li><button type="button" class="cs-part" data-part={p.k} aria-pressed="false"><span class="pn">0{i + 1}</span><span class="pt">{p.t}</span><span class="pd">{p.d}</span></button></li>
+            ))}
+          </ul>
+        </div>
+        <p class="cs-p" style="margin-top: 44px">Technique et humain à la fois : <strong>exactement comme le travail de Clean Manu.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">03</span><span class="cs-kl">Couleurs</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Turquoise, bleu nuit, blanc :" hl="la fraîcheur en trois teintes." />
+        <div class="cs-sw">
+          <div><div class="cs-chip" style={`background: ${TURQ}; color: ${NUIT}`}>Identitaire</div><h3>Turquoise</h3><p class="hex">#3EC7D1</p><p>La fraîcheur, l’hygiène, la légèreté d’un nettoyage bien fait. C’est la couleur qu’on retient.</p></div>
+          <div><div class="cs-chip" style={`background: ${NUIT}; color: ${TURQ}; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14)`}>Profondeur</div><h3>Bleu nuit</h3><p class="hex">#0C1121</p><p>La stabilité et le professionnalisme. Il crée le contraste qui fait ressortir le logo.</p></div>
+          <div><div class="cs-chip" style={`background: #FFFFFF; color: ${NUIT}`}>Clarté</div><h3>Blanc</h3><p class="hex">#FFFFFF</p><p>La pureté et la lisibilité. Avec le turquoise, il donne cette sensation de pièce qui respire.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">04</span><span class="cs-kl">Typographies</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Trois polices," hl="trois missions." />
+        <div class="cs-cards">
+          <div class="cs-card"><span class="cs-cn">Signature graphique</span><h3>Akaju</h3><p>Ronde, généreuse, un brin organique. Elle signe les affiches, flyers, bannières et visuels pour les réseaux sociaux : c’est la voix chaleureuse de la marque.</p></div>
+          <div class="cs-card"><span class="cs-cn">Signature digitale</span><h3>Boldonse</h3><p>Plus structurée, très lisible à l’écran, même en petit. Elle tient les titres du site web et des interfaces en ligne.</p></div>
+          <div class="cs-card"><span class="cs-cn">Police secondaire</span><h3>Roboto Flex</h3><p>Neutre et polyvalente. Elle s’occupe des textes longs, des documents administratifs et des présentations, sans alourdir la lecture.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">05</span><span class="cs-kl">Les règles</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Les interdits :" hl="on ne touche pas au logo." />
+        <p class="cs-p">Une charte, c’est aussi savoir dire non. Celle de Clean Manu fixe une zone de protection autour du logo, sa position sur chaque support, et une liste claire de ce qu’on ne fait jamais :</p>
+        <ul class="cs-rules">
+          <li>Changer les couleurs officielles.</li>
+          <li>Étirer, compresser, incliner ou déformer le logo.</li>
+          <li>Le retourner, ou inverser la disposition de ses couleurs.</li>
+          <li>Supprimer ou déplacer ses éléments : étoiles, courbe, cercle.</li>
+          <li>Ajouter des effets : contours, ombres, dégradés, textures.</li>
+          <li>Le poser sur une photo qui l’efface, ou sur un fond trop proche du turquoise.</li>
+        </ul>
+        <figure class="cs-media">
+          <img src="/portfolio/clean-manu/clean-manu-charte-graphique-declinaisons.webp" alt="Charte graphique Clean Manu : les déclinaisons autorisées du logo" width="1600" height="1132" loading="lazy" decoding="async" />
+          <figcaption>Les déclinaisons autorisées, elles, sont toutes prévues.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">06</span><span class="cs-kl">Le déploiement</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Du véhicule" hl="à la casquette." />
+        <p class="cs-p">Une entreprise de nettoyage, ça se déplace. Alors le logo voyage aussi : sur le véhicule, les polos, les tabliers, les casquettes et même les masques.</p>
+        <div class="cs-gal">
+          {gal.map(([f, c, w]) => (
+            <figure class={w}><img src={`/portfolio/clean-manu/${f}.webp`} alt={`Clean Manu : ${c.replace(/\.$/, '').toLowerCase()}`} width="1600" height="1132" loading="lazy" decoding="async" /><figcaption>{c}</figcaption></figure>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">07</span><span class="cs-kl">En résumé</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Propre," hl="de bout en bout." />
+        <div class="cs-nums">
+          <div><b>18</b><span>pages de charte graphique</span></div>
+          <div><b>3</b><span>couleurs</span></div>
+          <div><b>3</b><span>typographies</span></div>
+          <div><b>6</b><span>interdits, zéro exception</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap">
+      <div class="cs-next">
+        <a href="/etudes-de-cas/herve-bouagnimbeck/"><span class="sm">Une autre charte graphique</span><span class="cs-nt">Hervé Bouagnimbeck : un logo signature pour vingt ans de terrain →</span></a>
+        <a class="lx" href="/realisations/"><i></i>Toutes nos réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Votre image a besoin" hl="d’un coup de propre ?" sub="Logo, charte graphique, goodies : parlez-nous de votre marque." primary="Démarrer mon projet" />
+    </div>
+  </section>
+  <script is:inline src="/js/etude.js" defer></script>
+</Base>

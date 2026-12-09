@@ -1,0 +1,212 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { SITE } from '../../data/site';
+import '../../styles/etude.css';
+
+const url = `${SITE.url}/etudes-de-cas/conceptio/`;
+const desc = "Une Orijin, une chanson, un verset : Logopic #002 raconte la naissance du logo Conceptio, ses deux « O », son œil, son oreille et sa voix.";
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Le logo Conceptio : au commencement était l’idée',
+    description: desc,
+    url,
+    inLanguage: 'fr',
+    image: SITE.url + '/portfolio/conceptio/conceptio-logo-fond-sombre.webp',
+    datePublished: '2026-12-09',
+    author: { '@id': SITE.url + '/#agence' },
+    publisher: { '@id': SITE.url + '/#agence' },
+    about: { '@type': 'Organization', name: 'Conceptio' },
+    isPartOf: { '@type': 'CreativeWorkSeries', name: 'Logopic' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: 'Conceptio', item: url },
+    ],
+  },
+];
+
+// Le « O » final, redessiné en vecteur d'après le fichier de l'icône (centre du cercle en 0,0)
+const OREILLE = 'M154.34 96.45A182 182 0 1 1 154.34 -96.45L110.25 -68.89A130 130 0 1 0 110.25 68.89Z';
+const VOIX = 'M168.07 -81.98A187 187 0 0 1 168.07 81.98L128.53 62.69A143 143 0 0 0 128.53 -62.69Z';
+const OR = '#E94E1A', NOIR = '#242423', BLANC = '#F6F6F6';
+
+const parts = [
+  { k: 'oeil', t: 'L’œil · la vue', d: "Le disque orange et sa pupille. Tout commence par le regard : observer le client, son marché, le petit détail que personne n’a vu." },
+  { k: 'oreille', t: 'L’oreille · l’ouïe', d: "La grande courbe blanche qui enveloppe le tout, ouverte sur la droite. Avant de parler, on écoute. Vraiment : c’est ça, l’écoute active." },
+  { k: 'voix', t: 'La voix · l’expression', d: "L’onde orange qui s’échappe par l’ouverture. L’idée sort enfin, elle prend la parole et se fait entendre." },
+];
+
+const gal = [
+  ['conceptio-enseigne-accueil', 'Le logo en lettres découpées, à l’accueil.', 'w2'],
+  ['conceptio-enseigne-facade', 'Enseigne de façade.', ''],
+  ['conceptio-panneau-publicitaire', 'Panneau publicitaire.', ''],
+  ['conceptio-chevalet-entree', '« Observez, écoutez & suggérez » : le chevalet d’entrée.', ''],
+  ['conceptio-chemise-brodee', 'Chemise brodée.', ''],
+  ['conceptio-sweat-capuche', 'Sweat à capuche.', ''],
+  ['conceptio-tote-bag', 'Tote bag.', ''],
+];
+---
+<Base title="Logopic #002 : le logo de Conceptio" description={desc} image="/portfolio/conceptio/conceptio-logo-fond-sombre.webp" active="realisations" jsonld={ld}>
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><a href="/realisations/#etudes">Études de cas</a><span aria-hidden="true">›</span><span>Conceptio</span></nav>
+      <p class="eyebrow tey late arm in">Étude de cas · Logopic #002</p>
+      <Title tag="h1" cls="h1x" late text="Le logo Conceptio : au commencement" hl="était l’idée." />
+      <p class="lead cs-lead">Logopic, c’est le biopic de vos logos. Épisode 2 : Conceptio. Un dimanche de juillet, une Orijin, une chanson et un verset ont suffi à poser les bases d’un logo qui regarde, écoute et parle. On vous raconte.</p>
+      <dl class="cs-facts">
+        <div><dt>Client</dt><dd>Conceptio</dd></div>
+        <div><dt>Point de départ</dt><dd>Dimanche 26 juillet 2026</dd></div>
+        <div><dt>Couleurs</dt><dd>Orange, noir, blanc</dd></div>
+        <div><dt>Livrables</dt><dd>Logo, icône, enseignes, panneau, textiles</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cs-cover" aria-label="Le logo">
+    <div class="cs-panel" style={`background: ${NOIR}`}>
+      <img src="/portfolio/conceptio/conceptio-logo-fond-sombre.webp" alt="Logo Conceptio en blanc et orange sur fond noir" width="1078" height="851" style="width: min(100%, 760px); height: auto" />
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">01</span><span class="cs-kl">Le point de départ</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Dimanche 26 juillet 2026," hl="une Orijin à la main." />
+        <p class="cs-p">La naissance d’une idée, le commencement, les origines. Tout arrive en même temps, surtout pendant qu’une Orijin descend tranquillement. Puis une chanson démarre dans les écouteurs, et un passage accroche l’oreille. Le genre de phrase qui tourne en boucle dans la tête et qui ne repart plus.</p>
+        <p class="cs-p">Et là, un verset remonte. Le tout premier de l’Évangile selon Jean :</p>
+        <figure class="cs-quote">
+          <blockquote>«&nbsp;Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.&nbsp;»</blockquote>
+          <figcaption>Jean 1:1, traduction Louis Segond</figcaption>
+        </figure>
+        <p class="cs-p">Ce qu’on en retient, nous : <strong>avant toute réalisation, aussi gigantesque soit-elle, il y a une idée.</strong> Une marque qui s’appelle Conceptio ne pouvait pas commencer ailleurs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">02</span><span class="cs-kl">Les deux «&nbsp;O&nbsp;»</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Un logo en cercles :" hl="l’idée, avant et après." />
+        <p class="cs-p">Partir d’une forme circulaire ? Ce n’était même plus une question, c’était une évidence. Et le nom tendait la perche : Conceptio s’ouvre et se ferme sur un «&nbsp;O&nbsp;». <strong>Le premier, c’est l’idée qui attend. Le dernier, c’est l’idée qui vit.</strong></p>
+        <div class="cs-duo">
+          <figure>
+            <div class="cs-panel" style={`background: ${NOIR}`}>
+              <svg class="cs-svg" viewBox="-200 -200 400 400" role="img" aria-label="Le premier o de Conceptio : un anneau blanc qui entoure un disque orange">
+                <circle r="153" fill="none" stroke={BLANC} stroke-width="54" />
+                <circle r="72" fill={OR} />
+              </svg>
+            </div>
+            <figcaption><span class="tg">Avant la Pangée</span><h3>Le premier «&nbsp;o&nbsp;» : l’idée en gestation</h3><p>Un cercle fermé à l’intérieur. L’idée est là, au chaud, et attend de prendre vie, de suivre le processus de création. De conceptio(n), en somme.</p></figcaption>
+          </figure>
+          <figure>
+            <div class="cs-panel" style={`background: ${NOIR}`}>
+              <svg class="cs-svg" viewBox="-200 -200 400 400" role="img" aria-label="Le O final de Conceptio : une courbe blanche ouverte, un disque orange avec sa pupille et une onde orange">
+                <path fill={BLANC} d={OREILLE} />
+                <circle cx="5.5" cy="-0.5" r="98.5" fill={OR} />
+                <circle cx="29.5" cy="-24" r="42" fill={NOIR} />
+                <path fill={OR} d={VOIX} />
+              </svg>
+            </div>
+            <figcaption><span class="tg">Après la Pangée</span><h3>Le «&nbsp;O&nbsp;» final : l’idée qui a pris vie</h3><p>La marque s’exprime, se déploie, bouge. Voilà pourquoi ce «&nbsp;O&nbsp;»-là a une forme bien à lui.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">03</span><span class="cs-kl">Le «&nbsp;O&nbsp;» final</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Voir, écouter, dire :" hl="trois sens dans une lettre." />
+        <p class="cs-p">Ce dernier «&nbsp;O&nbsp;» réunit trois éléments essentiels à la vie : la vue, l’ouïe et l’expression. Trois éléments essentiels à la conception aussi : <strong>l’observation, l’écoute active et l’expression de la créativité.</strong> Survolez ou touchez chaque élément pour le voir seul.</p>
+        <div class="cs-anat" data-anat>
+          <figure class="cs-fig" style={`background: ${NOIR}`}>
+            <svg class="cs-svg" viewBox="-200 -200 400 400" role="img" aria-label="Le O final de Conceptio, décomposé en trois éléments" style="max-width: 380px">
+              <path data-p="oreille" fill={BLANC} d={OREILLE} />
+              <g data-p="oeil"><circle cx="5.5" cy="-0.5" r="98.5" fill={OR} /><circle cx="29.5" cy="-24" r="42" fill={NOIR} /></g>
+              <path data-p="voix" fill={OR} d={VOIX} />
+            </svg>
+          </figure>
+          <ul class="cs-parts">
+            {parts.map((p, i) => (
+              <li><button type="button" class="cs-part" data-part={p.k} aria-pressed="false"><span class="pn">0{i + 1}</span><span class="pt">{p.t}</span><span class="pd">{p.d}</span></button></li>
+            ))}
+          </ul>
+        </div>
+        <p class="cs-p" style="margin-top: 44px">Seul, ce «&nbsp;O&nbsp;» devient l’icône de la marque. Et la devise affichée à l’entrée dit exactement la même chose, en toutes lettres : <strong>«&nbsp;Observez, écoutez &amp; suggérez&nbsp;».</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">04</span><span class="cs-kl">Couleurs</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Orange, noir, blanc :" hl="le peps entre le bien et le mal." />
+        <div class="cs-sw">
+          <div><div class="cs-chip" style={`background: ${OR}; color: ${NOIR}`}>Créativité</div><h3>Orange</h3><p class="hex">#E94E1A</p><p>La créativité, le peps. C’est lui qui réveille le reste.</p></div>
+          <div><div class="cs-chip" style={`background: ${BLANC}; color: ${NOIR}`}>Le bien</div><h3>Blanc</h3><p class="hex">#F6F6F6</p><p>La lumière, la clarté. Le côté «&nbsp;bien&nbsp;» de l’histoire.</p></div>
+          <div><div class="cs-chip" style={`background: ${NOIR}; color: ${BLANC}; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14)`}>Le mal</div><h3>Noir</h3><p class="hex">#242423</p><p>La profondeur, le mystère. Le côté «&nbsp;mal&nbsp;», celui qui donne du relief.</p></div>
+        </div>
+        <p class="cs-p" style="margin-top: 36px">L’orange apporte sa créativité et son peps au bien et au mal, au blanc et au noir. Deux couleurs qui se côtoyaient très bien au moment du commencement… <strong>Adam aussi, hein. Trop facile.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">05</span><span class="cs-kl">Le déploiement</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="De l’enseigne" hl="au tote bag." />
+        <p class="cs-p">Une idée qui a pris vie, ça se montre. Le logo passe du mur d’accueil à la façade, du panneau publicitaire au textile, sans jamais perdre son orange.</p>
+        <div class="cs-gal">
+          {gal.map(([f, c, w]) => (
+            <figure class={w}><img src={`/portfolio/conceptio/${f}.webp`} alt={`Conceptio : ${c.replace(/\.$/, '').toLowerCase()}`} width="1600" height="1067" loading="lazy" decoding="async" /><figcaption>{c}</figcaption></figure>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">06</span><span class="cs-kl">En résumé</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une idée" hl="qui a pris vie." />
+        <div class="cs-nums">
+          <div><b>2</b><span>«&nbsp;O&nbsp;» : l’idée avant, l’idée après</span></div>
+          <div><b>3</b><span>sens : voir, écouter, dire</span></div>
+          <div><b>3</b><span>couleurs : le peps, le bien, le mal</span></div>
+          <div><b>1</b><span>verset pour tout lancer</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap">
+      <div class="cs-next">
+        <a href="/etudes-de-cas/club-zanzibar/"><span class="sm">Logopic #001</span><span class="cs-nt">Club Zanzibar : un logo qui dit tout avec presque rien →</span></a>
+        <a class="lx" href="/realisations/"><i></i>Toutes nos réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Votre idée attend" hl="de prendre vie ?" sub="Racontez-la-nous : on vous répond le jour même." primary="Démarrer mon projet" />
+    </div>
+  </section>
+  <script is:inline src="/js/etude.js" defer></script>
+</Base>

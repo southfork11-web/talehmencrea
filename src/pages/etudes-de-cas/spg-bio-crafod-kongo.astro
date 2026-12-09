@@ -1,0 +1,185 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { SITE } from '../../data/site';
+import '../../styles/etude.css';
+
+const url = `${SITE.url}/etudes-de-cas/spg-bio-crafod-kongo/`;
+const desc = "Logo du système participatif de garantie bio du CRAFOD, au Kongo-Central : manioc, chèvre, abeille, pousse… et ses supports, du carnet au polo.";
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'SPG Bio Crafod Kongo : toute la ferme dans un seul logo',
+    description: desc,
+    url,
+    inLanguage: 'fr',
+    image: SITE.url + '/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp',
+    author: { '@id': SITE.url + '/#agence' },
+    publisher: { '@id': SITE.url + '/#agence' },
+    about: { '@type': 'Organization', name: 'SPG Bio Crafod Kongo', parentOrganization: { '@type': 'Organization', name: 'CRAFOD' }, areaServed: 'Kongo-Central, République démocratique du Congo' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: 'SPG Bio Crafod Kongo', item: url },
+    ],
+  },
+];
+
+const TENDRE = '#B5D85A', FEUILLE = '#48A43A', SOMBRE = '#1F4D1C';
+
+// Repères posés sur le logo (en % du cadre recadré)
+const parts = [
+  { k: 'manioc', t: 'Le manioc', d: "Le plant entier, des feuilles jusqu’aux racines. Une culture de base, ancrée dans le quotidien des familles et des champs.", x: 11, y: 5 },
+  { k: 'animaux', t: 'Les animaux', d: "Une chèvre, un cochon, une poule : l’élevage a sa place à côté des cultures. Une vraie ferme, pas une carte postale.", x: 35, y: 21 },
+  { k: 'abeille', t: 'L’abeille', d: "Petite, mais pas de récolte sans elle. Sa présence dit le respect de la biodiversité, cœur du bio.", x: 3, y: 24 },
+  { k: 'fruits', t: 'Les fruits', d: "Ananas, avocat, orange et compagnie, posés au premier plan : la diversité de ce qui pousse, en couleurs.", x: 25, y: 97 },
+  { k: 'pousse', t: 'La pousse', d: "Le « I » de BIO devient une jeune pousse à deux feuilles. Ça germe, ça grandit, c’est vivant.", x: 96, y: 9 },
+];
+
+const gal = [
+  ['spg-bio-crafod-kongo-pancarte-be-the-change', '« Be the change, be bio ! » : la pancarte.', 'w2'],
+  ['spg-bio-crafod-kongo-carnet', 'Le carnet.', ''],
+  ['spg-bio-crafod-kongo-sac-kraft', 'Le sac kraft, en version noire.', ''],
+  ['spg-bio-crafod-kongo-tote-bag', 'Le tote bag.', ''],
+  ['spg-bio-crafod-kongo-t-shirt', 'Le t-shirt.', ''],
+];
+---
+<Base title="SPG Bio Crafod Kongo : logo et supports" description={desc} image="/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp" active="realisations" jsonld={ld}>
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><a href="/realisations/#etudes">Études de cas</a><span aria-hidden="true">›</span><span>SPG Bio Crafod Kongo</span></nav>
+      <p class="eyebrow tey late arm in">Étude de cas · Logo et supports de marque</p>
+      <Title tag="h1" cls="h1x" late text="SPG Bio Crafod Kongo : toute la ferme" hl="dans un seul logo." />
+      <p class="lead cs-lead">Au Kongo-Central, en RD&nbsp;Congo, le CRAFOD fait vivre un système participatif de garantie (SPG) pour l’agriculture biologique. Pour le porter, il fallait un logo qui se comprenne sans légende. On y a mis la ferme entière, du manioc à l’abeille, puis on l’a décliné sur tout ce qui va au champ et au marché.</p>
+      <dl class="cs-facts">
+        <div><dt>Client</dt><dd>CRAFOD Kongo</dd></div>
+        <div><dt>Terrain</dt><dd>Kongo-Central, RD Congo</dd></div>
+        <div><dt>Logo</dt><dd>Janvier 2025</dd></div>
+        <div><dt>Livrables</dt><dd>Logo, carnet, sacs, pancarte, textiles</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cs-cover" aria-label="Le logo">
+    <div class="cs-panel" style="background: #FFFFFF">
+      <div class="cs-crop" style="width: min(100%, 820px); aspect-ratio: 1145 / 446">
+        <img src="/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp" alt="Logo SPG Bio Crafod Kongo : un plant de manioc, des animaux de ferme, des fruits et le nom en vert" width="1600" height="1600" style="width: 139.74%; margin: -49.78% 0 0 -19.21%" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">01</span><span class="cs-kl">Le contexte</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Le bio certifié" hl="par ceux qui le vivent." />
+        <p class="cs-p">Un SPG, ou <strong>Système Participatif de Garantie</strong>, c’est une certification bio communautaire, adaptée aux réalités locales. Producteurs, consommateurs, techniciens : ce sont les acteurs du coin qui vérifient ensemble que le bio est bien bio, au lieu de tout confier à un organisme de certification extérieur.</p>
+        <p class="cs-p">Pour un projet comme celui-là, le logo a un rôle simple : <strong>être compris par tout le monde, du champ au marché</strong>, qu’on sache ce que veut dire «&nbsp;SPG&nbsp;» ou pas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">02</span><span class="cs-kl">Le logo</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Le logo, élément par élément :" hl="une ferme qui tourne." />
+        <p class="cs-p">À gauche, une illustration qui raconte la ferme. À droite, le nom, qui pousse littéralement. Survolez ou touchez chaque élément pour le repérer sur le logo.</p>
+        <div class="cs-anat" data-anat>
+          <figure class="cs-fig" style={`background: #FFFFFF; --mk: ${SOMBRE}; --mk-c: #fff; --mk-ring: rgba(255,255,255,.92); --mk-on: ${FEUILLE}; --mk-on-c: #fff`}>
+            <div class="cs-hl">
+              <div class="cs-crop" style="aspect-ratio: 1145 / 446"><img src="/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp" alt="Logo SPG Bio Crafod Kongo" width="1600" height="1600" loading="lazy" decoding="async" style="width: 139.74%; margin: -49.78% 0 0 -19.21%" /></div>
+              {parts.map((p, i) => <span class="cs-mk" data-m={p.k} style={`left: ${p.x}%; top: ${p.y}%`} aria-hidden="true">{i + 1}</span>)}
+            </div>
+          </figure>
+          <ul class="cs-parts">
+            {parts.map((p, i) => (
+              <li><button type="button" class="cs-part" data-part={p.k} aria-pressed="false"><span class="pn">0{i + 1}</span><span class="pt">{p.t}</span><span class="pd">{p.d}</span></button></li>
+            ))}
+          </ul>
+        </div>
+        <p class="cs-p" style="margin-top: 44px">Cultures, élevage, pollinisation : <strong>une ferme entière tient dans ce logo.</strong> Pas besoin de lire «&nbsp;SPG&nbsp;» pour comprendre de quoi on parle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">03</span><span class="cs-kl">Couleurs</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Deux verts," hl="et rien de plus." />
+        <div class="cs-sw">
+          <div><div class="cs-chip" style={`background: ${TENDRE}; color: ${SOMBRE}`}>Jeune pousse</div><h3>Vert tendre</h3><p class="hex">#B5D85A</p><p>La fraîcheur, ce qui germe. Il porte les lettres du nom et la grande feuille.</p></div>
+          <div><div class="cs-chip" style={`background: ${FEUILLE}; color: #fff`}>Le champ</div><h3>Vert feuille</h3><p class="hex">#48A43A</p><p>La nature, la terre cultivée. Il sert d’aplat derrière le nom et signe «&nbsp;Crafod Kongo&nbsp;».</p></div>
+          <div><div class="cs-chip" style="background: #1c1c1f; color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14)">Monochrome</div><h3>Version noire</h3><p class="hex">Sur kraft</p><p>Quand la couleur n’est pas possible, comme sur le sac kraft, le logo passe en noir sans rien perdre.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">04</span><span class="cs-kl">Le motif</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="La feuille," hl="en grand." />
+        <p class="cs-p">Détachée du logo et agrandie, la feuille devient un motif. Elle grimpe sur les polos, s’invite sur le tote bag et sur le carnet. <strong>Discrète, mais on la reconnaît tout de suite.</strong></p>
+        <figure class="cs-media">
+          <img src="/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-polos.webp" alt="Deux polos SPG Bio Crafod Kongo, blanc et vert, avec la grande feuille en motif" width="1600" height="1067" loading="lazy" decoding="async" />
+          <figcaption>Les polos, blanc et vert, avec la feuille en motif.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">05</span><span class="cs-kl">Les supports</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Be the change," hl="be bio !" />
+        <p class="cs-p">Le slogan de la pancarte résume l’état d’esprit. Le reste suit : un carnet, un sac kraft pour les courses au marché, un tote bag, des t-shirts et des polos.</p>
+        <div class="cs-gal">
+          {gal.map(([f, c, w]) => (
+            <figure class={w}><img src={`/portfolio/spg-bio-crafod-kongo/${f}.webp`} alt={`SPG Bio Crafod Kongo : ${c.replace(/\.$/, '').toLowerCase()}`} width="1600" height="1067" loading="lazy" decoding="async" /><figcaption>{c}</figcaption></figure>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">06</span><span class="cs-kl">En résumé</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Un logo qui se lit" hl="comme on lit un champ." />
+        <div class="cs-nums">
+          <div><b>1</b><span>ferme entière dans un logo</span></div>
+          <div><b>3</b><span>animaux, plus une abeille</span></div>
+          <div><b>2</b><span>verts</span></div>
+          <div><b>6</b><span>supports, du carnet au polo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap">
+      <div class="cs-next">
+        <a href="/etudes-de-cas/herve-bouagnimbeck/"><span class="sm">À lire aussi</span><span class="cs-nt">Hervé Bouagnimbeck : un logo signature pour vingt ans de terrain →</span></a>
+        <a class="lx" href="/realisations/"><i></i>Toutes nos réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Votre projet a besoin" hl="d’un logo qui parle ?" sub="Parlez-nous de votre structure : on vous répond le jour même." primary="Démarrer mon projet" />
+    </div>
+  </section>
+  <script is:inline src="/js/etude.js" defer></script>
+</Base>
