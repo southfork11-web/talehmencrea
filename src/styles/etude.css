@@ -85,7 +85,8 @@
 /* logo d'Hervé : repères numérotés */
 .cs-hl { position: relative; width: 100%; max-width: 560px; }
 .cs-hl img { display: block; width: 100%; height: auto; }
-.cs-mk { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; background: #073B39; color: #fff; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px rgba(246,244,236,.9); transition: background .3s, color .3s, transform .3s; pointer-events: none; }
+.cs-mk { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; background: var(--mk, #073B39); color: var(--mk-c, #fff); font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px var(--mk-ring, rgba(246,244,236,.9)); transition: background .3s, color .3s, transform .3s, opacity .3s; pointer-events: none; }
+.cs-anat[data-on] .cs-mk.on { opacity: 1; background: var(--mk-on, #95C11F); color: var(--mk-on-c, #073B39); transform: scale(1.15); }
 .cs-anat[data-on] .cs-mk { opacity: .35; }
 .cs-anat[data-on="prenom"] .cs-mk[data-m="prenom"], .cs-anat[data-on="signature"] .cs-mk[data-m="signature"],
 .cs-anat[data-on="point"] .cs-mk[data-m="point"], .cs-anat[data-on="titre"] .cs-mk[data-m="titre"],
@@ -186,3 +187,57 @@
 /* logo animé de la page Réalisations : l'animation attend que le bloc arrive à l'écran */
 .zl-rv .zl { max-width: 420px; }
 .zl-rv.arm:not(.in) .zl-anim .zl-demi, .zl-rv.arm:not(.in) .zl-anim .zl-c, .zl-rv.arm:not(.in) .zl-anim .zl-mot { animation-play-state: paused; }
+
+/* ---------- recadrage d'une image (logo posé au centre d'une grande image) ---------- */
+.cs-crop { overflow: hidden; }
+.cs-crop img { display: block; max-width: none; height: auto; }
+
+/* ---------- logos redessinés en vecteur : éléments isolables ---------- */
+.cs-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cs-svg [data-p] { transition: opacity .45s ease; }
+.cs-svg [data-p].off { opacity: .14; }
+
+/* ---------- avant / après ---------- */
+.cs-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.cs-duo figure { margin: 0; }
+.cs-duo .cs-panel { min-height: 300px; padding: 48px; }
+.cs-duo .cs-svg { max-width: 190px; }
+.cs-duo figcaption { margin-top: 16px; }
+.cs-duo .tg { display: block; margin-bottom: 8px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #feb406; }
+.cs-duo h3 { margin: 0 0 8px; font-size: 19px; line-height: 1.3; }
+.cs-duo p { margin: 0; font-size: 15px; line-height: 1.65; color: #b4b4b8; }
+
+/* ---------- galerie de supports ---------- */
+.cs-gal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.cs-gal figure { margin: 0; }
+.cs-gal img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 20px; background: #1c1c1f; }
+.cs-gal figcaption { margin-top: 10px; font-size: 13px; color: #8e8e93; }
+.cs-gal .w2 { grid-column: span 2; }
+.cs-gal .w2 img { aspect-ratio: 16 / 9; }
+
+/* ---------- liste de règles ---------- */
+.cs-rules { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; counter-reset: rl; }
+.cs-rules li { position: relative; padding: 18px 20px 18px 56px; border-radius: 16px; background: #1c1c1f; border: 1px solid rgba(255,255,255,.08); font-size: 15px; line-height: 1.6; color: #d2d2d6; }
+.cs-rules li::before { counter-increment: rl; content: "0" counter(rl); position: absolute; left: 20px; top: 19px; font-size: 12px; font-weight: 600; letter-spacing: .1em; color: #feb406; }
+
+/* ---------- Réalisations : autres études de cas ---------- */
+.case-more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
+.case-mini { display: flex; flex-direction: column; background: #1c1c1f; border: 1px solid rgba(255,255,255,.08); border-radius: 24px; overflow: hidden; transition: border-color .3s, transform .3s; }
+.case-mini:hover { border-color: rgba(254,180,6,.45); transform: translateY(-3px); }
+.case-mini .cm-vis { padding: 8px 8px 0; }
+.case-mini .cm-vis img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 16px; }
+.case-mini .cm-txt { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 28px; }
+.case-mini .eyebrow { margin: 0; }
+.case-mini h3 { margin: 0; font-size: 22px; line-height: 1.25; }
+.case-mini p { margin: 0; font-size: 15px; line-height: 1.65; color: #b4b4b8; }
+.case-mini .cm-go { margin-top: auto; padding-top: 6px; font-weight: 600; color: #feb406; }
+
+@media (max-width: 900px) {
+  .cs-duo, .cs-rules { grid-template-columns: 1fr; }
+  .cs-duo .cs-panel { min-height: 240px; }
+}
+@media (max-width: 640px) {
+  .cs-gal { grid-template-columns: 1fr; }
+  .cs-gal .w2 { grid-column: auto; }
+  .cs-gal .w2 img { aspect-ratio: 3 / 2; }
+}

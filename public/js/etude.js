@@ -12,6 +12,13 @@
         b.classList.toggle('on', on);
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
+      // Repères numérotés posés sur une image, et éléments d'un logo vectoriel
+      Array.prototype.forEach.call(box.querySelectorAll('.cs-mk'), function (m) {
+        m.classList.toggle('on', !!k && m.getAttribute('data-m') === k);
+      });
+      Array.prototype.forEach.call(box.querySelectorAll('.cs-svg [data-p]'), function (el) {
+        el.classList.toggle('off', !!k && el.getAttribute('data-p') !== k);
+      });
     };
     var take = function () { user = true; clearTimeout(tmr); };
     parts.forEach(function (b) {
