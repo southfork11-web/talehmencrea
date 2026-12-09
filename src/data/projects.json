@@ -1,0 +1,2657 @@
+{
+ "types": {
+  "id": "Identité visuelle",
+  "camp": "Campagnes & affiches",
+  "evt": "Événementiel",
+  "pack": "Packaging & étiquettes",
+  "merch": "Merchandising & textile",
+  "plv": "PLV & signalétique",
+  "edit": "Édition",
+  "web": "Sites web"
+ },
+ "projects": [
+  {
+   "slug": "challenge-camerounais-emsdetten-2026",
+   "title": "Challenge Camerounais Emsdetten 2026",
+   "client": "Challenge Camerounais",
+   "description": "Campagne complète de l'édition 2026 à Emsdetten : affiche officielle, affiches par discipline et par soirée, visuels pour les lives TikTok, panneau publicitaire et goodies.",
+   "jd": false,
+   "types": [
+    "camp",
+    "evt",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-officielle.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-officielle.webp",
+     "label": "Affiche officielle",
+     "alt": "Affiche officielle — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-officielle-variante.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-officielle-variante.webp",
+     "label": "Affiche officielle (variante)",
+     "alt": "Affiche officielle (variante) — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-gastronomie.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-gastronomie.webp",
+     "label": "Affiche gastronomie",
+     "alt": "Affiche gastronomie — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-open-air-festival.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-open-air-festival.webp",
+     "label": "Affiche Open Air Festival",
+     "alt": "Affiche Open Air Festival — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-battle-dance.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-battle-dance.webp",
+     "label": "Affiche Battle Dance",
+     "alt": "Affiche Battle Dance — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-tournoi-veterans.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-tournoi-veterans.webp",
+     "label": "Affiche tournoi vétérans",
+     "alt": "Affiche tournoi vétérans — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-soiree-23-mai.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-soiree-23-mai.webp",
+     "label": "Affiche soirée du 23 mai",
+     "alt": "Affiche soirée du 23 mai — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-appel-sponsors.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-appel-sponsors.webp",
+     "label": "Affiche appel à sponsors",
+     "alt": "Affiche appel à sponsors — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-the-voice-challenge.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-the-voice-challenge.webp",
+     "label": "Affiche The Voice Challenge",
+     "alt": "Affiche The Voice Challenge — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-live-tiktok-reseaux-sociaux-etudiants.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-live-tiktok-reseaux-sociaux-etudiants.webp",
+     "label": "Visuel live TikTok « Réseaux sociaux & étudiants »",
+     "alt": "Visuel live TikTok « Réseaux sociaux & étudiants » — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-open-air-mani-bella.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-open-air-mani-bella.webp",
+     "label": "Affiche Open Air — Mani Bella",
+     "alt": "Affiche Open Air — Mani Bella — Challenge Camerounais Emsdetten 2026",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-open-air-kocee.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-open-air-kocee.webp",
+     "label": "Affiche Open Air — Kocee",
+     "alt": "Affiche Open Air — Kocee — Challenge Camerounais Emsdetten 2026",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-soiree-23-mai-paysage.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-soiree-23-mai-paysage.webp",
+     "label": "Visuel soirée du 23 mai (format paysage)",
+     "alt": "Visuel soirée du 23 mai (format paysage) — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-grille-des-prix.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-grille-des-prix.webp",
+     "label": "Affiche grille des prix",
+     "alt": "Affiche grille des prix — Challenge Camerounais Emsdetten 2026",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-affiche-qr-code-programme.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-affiche-qr-code-programme.webp",
+     "label": "Affiche QR code du programme",
+     "alt": "Affiche QR code du programme — Challenge Camerounais Emsdetten 2026",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-football-enfants.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-football-enfants.webp",
+     "label": "Visuel football enfants",
+     "alt": "Visuel football enfants — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-handball.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-handball.webp",
+     "label": "Visuel handball",
+     "alt": "Visuel handball — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-athletisme.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-athletisme.webp",
+     "label": "Visuel athlétisme",
+     "alt": "Visuel athlétisme — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-basketball.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-basketball.webp",
+     "label": "Visuel basketball",
+     "alt": "Visuel basketball — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-visuel-live-tiktok-the-voice-2025.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-visuel-live-tiktok-the-voice-2025.webp",
+     "label": "Visuel live TikTok The Voice Challenge 2025",
+     "alt": "Visuel live TikTok The Voice Challenge 2025 — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-tour-de-cou.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-tour-de-cou.webp",
+     "label": "Tour de cou",
+     "alt": "Tour de cou — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-panneau-publicitaire.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-panneau-publicitaire.webp",
+     "label": "Panneau publicitaire",
+     "alt": "Panneau publicitaire — Challenge Camerounais Emsdetten 2026",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-polo.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-polo.webp",
+     "label": "Polo brodé",
+     "alt": "Polo brodé — Challenge Camerounais Emsdetten 2026",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2026/challenge-camerounais-emsdetten-2026-goodies.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2026/min/challenge-camerounais-emsdetten-2026-goodies.webp",
+     "label": "Goodies : sac, casquette, casque",
+     "alt": "Goodies : sac, casquette, casque — Challenge Camerounais Emsdetten 2026",
+     "w": 1067,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "baby-love",
+   "title": "Baby Love",
+   "client": "JD Cosmetics",
+   "description": "Série de visuels de campagne pour la gamme bébé, casquettes et habillage de véhicule.",
+   "jd": true,
+   "types": [
+    "camp",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-01.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-01.webp",
+     "label": "Visuel de campagne 1",
+     "alt": "Visuel de campagne 1 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-02.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-02.webp",
+     "label": "Visuel de campagne 2",
+     "alt": "Visuel de campagne 2 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-03.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-03.webp",
+     "label": "Visuel de campagne 3",
+     "alt": "Visuel de campagne 3 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-04.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-04.webp",
+     "label": "Visuel de campagne 4",
+     "alt": "Visuel de campagne 4 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-05.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-05.webp",
+     "label": "Visuel de campagne 5",
+     "alt": "Visuel de campagne 5 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-visuel-campagne-06.webp",
+     "min": "/portfolio/baby-love/min/baby-love-visuel-campagne-06.webp",
+     "label": "Visuel de campagne 6",
+     "alt": "Visuel de campagne 6 — Baby Love",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-habillage-vehicule.webp",
+     "min": "/portfolio/baby-love/min/baby-love-habillage-vehicule.webp",
+     "label": "Habillage de véhicule",
+     "alt": "Habillage de véhicule — Baby Love",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/baby-love/baby-love-casquettes.webp",
+     "min": "/portfolio/baby-love/min/baby-love-casquettes.webp",
+     "label": "Casquettes",
+     "alt": "Casquettes — Baby Love",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "lenova",
+   "title": "Lenova",
+   "client": "JD Cosmetics",
+   "description": "Visuels de campagne pour la gamme homme, affiche et habillage de véhicule.",
+   "jd": true,
+   "types": [
+    "camp",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/lenova/lenova-visuel-les-hommes-aussi-aiment-quand-cest-doux.webp",
+     "min": "/portfolio/lenova/min/lenova-visuel-les-hommes-aussi-aiment-quand-cest-doux.webp",
+     "label": "Visuel « Les hommes aussi aiment quand c'est doux »",
+     "alt": "Visuel « Les hommes aussi aiment quand c'est doux » — Lenova",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/lenova/lenova-visuel-sa-force-cest-sa-douceur.webp",
+     "min": "/portfolio/lenova/min/lenova-visuel-sa-force-cest-sa-douceur.webp",
+     "label": "Visuel « Sa force, c'est sa douceur »",
+     "alt": "Visuel « Sa force, c'est sa douceur » — Lenova",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/lenova/lenova-affiche.webp",
+     "min": "/portfolio/lenova/min/lenova-affiche.webp",
+     "label": "Affiche",
+     "alt": "Affiche — Lenova",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/lenova/lenova-affiche-encadree.webp",
+     "min": "/portfolio/lenova/min/lenova-affiche-encadree.webp",
+     "label": "Affiche encadrée",
+     "alt": "Affiche encadrée — Lenova",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/lenova/lenova-habillage-vehicule.webp",
+     "min": "/portfolio/lenova/min/lenova-habillage-vehicule.webp",
+     "label": "Habillage de véhicule",
+     "alt": "Habillage de véhicule — Lenova",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "sweet-family",
+   "title": "Sweet Family",
+   "client": "JD Cosmetics",
+   "description": "Charte graphique, visuels de campagne, flyer, rentrée scolaire et objets de marque.",
+   "jd": true,
+   "types": [
+    "id",
+    "camp",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/sweet-family/sweet-family-visuel-pour-toute-la-famille.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-visuel-pour-toute-la-famille.webp",
+     "label": "Visuel « Pour toute la famille »",
+     "alt": "Visuel « Pour toute la famille » — Sweet Family",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-couverture.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-couverture.webp",
+     "label": "Charte graphique — couverture",
+     "alt": "Charte graphique — couverture — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-logotype.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-logotype.webp",
+     "label": "Charte graphique — logotype",
+     "alt": "Charte graphique — logotype — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-flyer-a5.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-flyer-a5.webp",
+     "label": "Flyer A5",
+     "alt": "Flyer A5 — Sweet Family",
+     "w": 1600,
+     "h": 1371
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-visuel-back-to-school.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-visuel-back-to-school.webp",
+     "label": "Visuel rentrée « Back to school »",
+     "alt": "Visuel rentrée « Back to school » — Sweet Family",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-habillage-vehicule.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-habillage-vehicule.webp",
+     "label": "Habillage de véhicule",
+     "alt": "Habillage de véhicule — Sweet Family",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-parapluies.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-parapluies.webp",
+     "label": "Parapluies",
+     "alt": "Parapluies — Sweet Family",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-peignoirs.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-peignoirs.webp",
+     "label": "Peignoirs",
+     "alt": "Peignoirs — Sweet Family",
+     "w": 1600,
+     "h": 1035
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-couleurs.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-couleurs.webp",
+     "label": "Charte graphique — couleurs",
+     "alt": "Charte graphique — couleurs — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-univers-visuel.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-univers-visuel.webp",
+     "label": "Charte graphique — univers visuel",
+     "alt": "Charte graphique — univers visuel — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-univers-visuel-02.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-univers-visuel-02.webp",
+     "label": "Charte graphique — univers visuel (2)",
+     "alt": "Charte graphique — univers visuel (2) — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/sweet-family/sweet-family-charte-graphique-vehicules.webp",
+     "min": "/portfolio/sweet-family/min/sweet-family-charte-graphique-vehicules.webp",
+     "label": "Charte graphique — véhicules",
+     "alt": "Charte graphique — véhicules — Sweet Family",
+     "w": 1600,
+     "h": 1132
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-cosmetics-promote-2026",
+   "title": "JD Cosmetics — « Parce que la beauté est un art »",
+   "client": "JD Cosmetics",
+   "description": "Campagne et supports Promote 2026 : affiche, roll-up, beach flags, sacs, flyer, tenues d'hôtesse.",
+   "jd": true,
+   "types": [
+    "camp",
+    "evt",
+    "pack",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-affiche.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-affiche.webp",
+     "label": "Affiche « Parce que la beauté est un art »",
+     "alt": "Affiche « Parce que la beauté est un art » — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-flyer-produits-hydratants.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-flyer-produits-hydratants.webp",
+     "label": "Flyer produits hydratants",
+     "alt": "Flyer produits hydratants — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1128,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-roll-up.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-roll-up.webp",
+     "label": "Roll-up",
+     "alt": "Roll-up — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-beach-flags.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-beach-flags.webp",
+     "label": "Beach flags",
+     "alt": "Beach flags — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-sacs-shopping.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-sacs-shopping.webp",
+     "label": "Sacs shopping",
+     "alt": "Sacs shopping — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-robe-hotesse.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-robe-hotesse.webp",
+     "label": "Robe d'hôtesse",
+     "alt": "Robe d'hôtesse — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1273
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-polo.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-polo.webp",
+     "label": "Polo",
+     "alt": "Polo — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-promote-2026/jd-cosmetics-promote-2026-t-shirt.webp",
+     "min": "/portfolio/jd-cosmetics-promote-2026/min/jd-cosmetics-promote-2026-t-shirt.webp",
+     "label": "T-shirt",
+     "alt": "T-shirt — JD Cosmetics — « Parce que la beauté est un art »",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "miss-jd-cosmetics",
+   "title": "Miss JD Cosmetics",
+   "client": "JD Cosmetics",
+   "description": "Identité du concours Miss JD Cosmetics : logo doré, dossier marketing, roll-up, sac et goodies.",
+   "jd": true,
+   "types": [
+    "id",
+    "evt",
+    "pack",
+    "merch",
+    "plv",
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-logo-cuir-dore.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-logo-cuir-dore.webp",
+     "label": "Logo doré sur cuir",
+     "alt": "Logo doré sur cuir — Miss JD Cosmetics",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-logo.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-dossier-marketing.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-dossier-marketing.webp",
+     "label": "Couverture du dossier marketing",
+     "alt": "Couverture du dossier marketing — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-roll-up.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-roll-up.webp",
+     "label": "Roll-up",
+     "alt": "Roll-up — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-roll-up-02.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-roll-up-02.webp",
+     "label": "Roll-up (vue 2)",
+     "alt": "Roll-up (vue 2) — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-sac-shopping.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-sac-shopping.webp",
+     "label": "Sac shopping",
+     "alt": "Sac shopping — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-coques-telephone.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-coques-telephone.webp",
+     "label": "Coques de téléphone",
+     "alt": "Coques de téléphone — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1173
+    },
+    {
+     "src": "/portfolio/miss-jd-cosmetics/miss-jd-cosmetics-t-shirt.webp",
+     "min": "/portfolio/miss-jd-cosmetics/min/miss-jd-cosmetics-t-shirt.webp",
+     "label": "T-shirt",
+     "alt": "T-shirt — Miss JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "le-rezo",
+   "title": "Le Rezo",
+   "client": "JD Cosmetics",
+   "description": "Campagne des eaux de parfum Le Rezo et kit d'animation : roll-up, tente, table de sampling, textiles et objets.",
+   "jd": true,
+   "types": [
+    "camp",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/le-rezo/le-rezo-visuel-campagne-eaux-de-parfum.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-visuel-campagne-eaux-de-parfum.webp",
+     "label": "Visuel de campagne eaux de parfum",
+     "alt": "Visuel de campagne eaux de parfum — Le Rezo",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-roll-up.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-roll-up.webp",
+     "label": "Roll-up",
+     "alt": "Roll-up — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-tente-evenementielle.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-tente-evenementielle.webp",
+     "label": "Tente événementielle",
+     "alt": "Tente événementielle — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-tente-evenementielle-02.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-tente-evenementielle-02.webp",
+     "label": "Tente événementielle (vue 2)",
+     "alt": "Tente événementielle (vue 2) — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-table-de-sampling.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-table-de-sampling.webp",
+     "label": "Table de sampling",
+     "alt": "Table de sampling — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-t-shirt-ca-sent-la-victoire-noir.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-t-shirt-ca-sent-la-victoire-noir.webp",
+     "label": "T-shirt « Ça sent la victoire » noir",
+     "alt": "T-shirt « Ça sent la victoire » noir — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-t-shirt-ca-sent-la-victoire-blanc.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-t-shirt-ca-sent-la-victoire-blanc.webp",
+     "label": "T-shirt « Ça sent la victoire » blanc",
+     "alt": "T-shirt « Ça sent la victoire » blanc — Le Rezo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-sac-banane.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-sac-banane.webp",
+     "label": "Sac banane",
+     "alt": "Sac banane — Le Rezo",
+     "w": 1600,
+     "h": 1068
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-casque-audio.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-casque-audio.webp",
+     "label": "Casque audio",
+     "alt": "Casque audio — Le Rezo",
+     "w": 1600,
+     "h": 1059
+    },
+    {
+     "src": "/portfolio/le-rezo/le-rezo-gourde.webp",
+     "min": "/portfolio/le-rezo/min/le-rezo-gourde.webp",
+     "label": "Gourde",
+     "alt": "Gourde — Le Rezo",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "conceptio",
+   "title": "Conceptio",
+   "client": "Conceptio",
+   "description": "Identité visuelle complète : logo, icône, enseignes, panneau publicitaire et textiles de marque.",
+   "jd": false,
+   "types": [
+    "id",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/conceptio/conceptio-panneau-publicitaire.webp",
+     "min": "/portfolio/conceptio/min/conceptio-panneau-publicitaire.webp",
+     "label": "Panneau publicitaire",
+     "alt": "Panneau publicitaire — Conceptio",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-logo.webp",
+     "min": "/portfolio/conceptio/min/conceptio-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Conceptio",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-logo-fond-sombre.webp",
+     "min": "/portfolio/conceptio/min/conceptio-logo-fond-sombre.webp",
+     "label": "Logo sur fond sombre",
+     "alt": "Logo sur fond sombre — Conceptio",
+     "w": 1078,
+     "h": 851
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-icone.webp",
+     "min": "/portfolio/conceptio/min/conceptio-icone.webp",
+     "label": "Icône",
+     "alt": "Icône — Conceptio",
+     "w": 1078,
+     "h": 851
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-logo-papier-texture.webp",
+     "min": "/portfolio/conceptio/min/conceptio-logo-papier-texture.webp",
+     "label": "Logo sur papier texturé",
+     "alt": "Logo sur papier texturé — Conceptio",
+     "w": 1600,
+     "h": 1076
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-enseigne-accueil.webp",
+     "min": "/portfolio/conceptio/min/conceptio-enseigne-accueil.webp",
+     "label": "Enseigne d'accueil",
+     "alt": "Enseigne d'accueil — Conceptio",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-enseigne-facade.webp",
+     "min": "/portfolio/conceptio/min/conceptio-enseigne-facade.webp",
+     "label": "Enseigne de façade",
+     "alt": "Enseigne de façade — Conceptio",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-chevalet-entree.webp",
+     "min": "/portfolio/conceptio/min/conceptio-chevalet-entree.webp",
+     "label": "Chevalet d'entrée",
+     "alt": "Chevalet d'entrée — Conceptio",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-chemise-brodee.webp",
+     "min": "/portfolio/conceptio/min/conceptio-chemise-brodee.webp",
+     "label": "Chemise brodée",
+     "alt": "Chemise brodée — Conceptio",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-sweat-capuche.webp",
+     "min": "/portfolio/conceptio/min/conceptio-sweat-capuche.webp",
+     "label": "Sweat à capuche",
+     "alt": "Sweat à capuche — Conceptio",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-t-shirt.webp",
+     "min": "/portfolio/conceptio/min/conceptio-t-shirt.webp",
+     "label": "T-shirt",
+     "alt": "T-shirt — Conceptio",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/conceptio/conceptio-tote-bag.webp",
+     "min": "/portfolio/conceptio/min/conceptio-tote-bag.webp",
+     "label": "Tote bag",
+     "alt": "Tote bag — Conceptio",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "vipod",
+   "title": "Groupe VIPOD",
+   "client": "Groupe VIPOD",
+   "description": "Logotypes du groupe et de ses pôles avec codes couleur, papeterie, banderoles et visuels d'accueil.",
+   "jd": false,
+   "types": [
+    "id",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/vipod/vipod-banderole-bienvenue.webp",
+     "min": "/portfolio/vipod/min/vipod-banderole-bienvenue.webp",
+     "label": "Banderole « Bienvenue »",
+     "alt": "Banderole « Bienvenue » — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-logotypes-codes-couleur-groupe.webp",
+     "min": "/portfolio/vipod/min/vipod-logotypes-codes-couleur-groupe.webp",
+     "label": "Logo VIPOD Groupe",
+     "alt": "Logo VIPOD Groupe — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-visuel-cle-envol.webp",
+     "min": "/portfolio/vipod/min/vipod-visuel-cle-envol.webp",
+     "label": "Visuel clé « envol »",
+     "alt": "Visuel clé « envol » — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-papeterie.webp",
+     "min": "/portfolio/vipod/min/vipod-papeterie.webp",
+     "label": "Papeterie : mug, carnet, carte",
+     "alt": "Papeterie : mug, carnet, carte — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-visuels-accueil.webp",
+     "min": "/portfolio/vipod/min/vipod-visuels-accueil.webp",
+     "label": "Visuels d'accueil",
+     "alt": "Visuels d'accueil — Groupe VIPOD",
+     "w": 1600,
+     "h": 956
+    },
+    {
+     "src": "/portfolio/vipod/vipod-banderole-management.webp",
+     "min": "/portfolio/vipod/min/vipod-banderole-management.webp",
+     "label": "Banderole VIPOD Management",
+     "alt": "Banderole VIPOD Management — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-banderole-ressources-humaines.webp",
+     "min": "/portfolio/vipod/min/vipod-banderole-ressources-humaines.webp",
+     "label": "Banderole VIPOD Ressources humaines",
+     "alt": "Banderole VIPOD Ressources humaines — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-banderole-formation.webp",
+     "min": "/portfolio/vipod/min/vipod-banderole-formation.webp",
+     "label": "Banderole VIPOD Formation",
+     "alt": "Banderole VIPOD Formation — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-banderole-inakuja.webp",
+     "min": "/portfolio/vipod/min/vipod-banderole-inakuja.webp",
+     "label": "Banderole Inakuja",
+     "alt": "Banderole Inakuja — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-logotypes-codes-couleur-management.webp",
+     "min": "/portfolio/vipod/min/vipod-logotypes-codes-couleur-management.webp",
+     "label": "Logo VIPOD Management et codes couleur",
+     "alt": "Logo VIPOD Management et codes couleur — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-logotypes-codes-couleur-ressources-humaines.webp",
+     "min": "/portfolio/vipod/min/vipod-logotypes-codes-couleur-ressources-humaines.webp",
+     "label": "Logo VIPOD Ressources humaines et codes couleur",
+     "alt": "Logo VIPOD Ressources humaines et codes couleur — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-logotypes-codes-couleur-formation.webp",
+     "min": "/portfolio/vipod/min/vipod-logotypes-codes-couleur-formation.webp",
+     "label": "Logo VIPOD Formation et codes couleur",
+     "alt": "Logo VIPOD Formation et codes couleur — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vipod/vipod-logotypes-codes-couleur-inakuja.webp",
+     "min": "/portfolio/vipod/min/vipod-logotypes-codes-couleur-inakuja.webp",
+     "label": "Logo Inakuja et codes couleur",
+     "alt": "Logo Inakuja et codes couleur — Groupe VIPOD",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "bantu-grill",
+   "title": "Bantu Grill",
+   "client": "Bantu Grill",
+   "description": "Logo d'un restaurant de grillades et ses déclinaisons : enseigne néon, tenue de service, sac kraft.",
+   "jd": false,
+   "types": [
+    "id",
+    "pack",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-enseigne-neon.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-enseigne-neon.webp",
+     "label": "Enseigne néon",
+     "alt": "Enseigne néon — Bantu Grill",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-logo-fond-noir.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-logo-fond-noir.webp",
+     "label": "Logo sur fond noir",
+     "alt": "Logo sur fond noir — Bantu Grill",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-logo-papier.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-logo-papier.webp",
+     "label": "Logo sur papier",
+     "alt": "Logo sur papier — Bantu Grill",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-logo-papier-02.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-logo-papier-02.webp",
+     "label": "Logo sur papier (variante)",
+     "alt": "Logo sur papier (variante) — Bantu Grill",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-t-shirt-service.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-t-shirt-service.webp",
+     "label": "T-shirt de service",
+     "alt": "T-shirt de service — Bantu Grill",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "src": "/portfolio/bantu-grill/bantu-grill-sac-kraft.webp",
+     "min": "/portfolio/bantu-grill/min/bantu-grill-sac-kraft.webp",
+     "label": "Sac kraft",
+     "alt": "Sac kraft — Bantu Grill",
+     "w": 1064,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-cosmetics-yafe-2026",
+   "title": "JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+   "client": "JD Cosmetics",
+   "description": "Dossier projet de la participation à YAFE 2026 : concept, stand, goodies, tenues et communication.",
+   "jd": true,
+   "types": [
+    "evt",
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-cosmetics-yafe-2026/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-couverture.webp",
+     "min": "/portfolio/jd-cosmetics-yafe-2026/min/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-couverture.webp",
+     "label": "Dossier projet — couverture",
+     "alt": "Dossier projet — couverture — JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-yafe-2026/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-concept.webp",
+     "min": "/portfolio/jd-cosmetics-yafe-2026/min/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-concept.webp",
+     "label": "Dossier projet — concept « Tout pour être belle »",
+     "alt": "Dossier projet — concept « Tout pour être belle » — JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-yafe-2026/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-goodies.webp",
+     "min": "/portfolio/jd-cosmetics-yafe-2026/min/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-goodies.webp",
+     "label": "Dossier projet — éventails et sacs",
+     "alt": "Dossier projet — éventails et sacs — JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-yafe-2026/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-kakemonos.webp",
+     "min": "/portfolio/jd-cosmetics-yafe-2026/min/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-kakemonos.webp",
+     "label": "Dossier projet — flying banner et kakemonos",
+     "alt": "Dossier projet — flying banner et kakemonos — JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics-yafe-2026/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-banderoles.webp",
+     "min": "/portfolio/jd-cosmetics-yafe-2026/min/jd-cosmetics-yafe-2026-dossier-projet-tout-pour-etre-belle-banderoles.webp",
+     "label": "Dossier projet — banderoles",
+     "alt": "Dossier projet — banderoles — JD Cosmetics à YAFE 2026 — « Tout pour être belle »",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-inside",
+   "title": "JD Inside",
+   "client": "JD Cosmetics",
+   "description": "Couvertures de JD Inside, la newsletter interne de JD Cosmetics.",
+   "jd": true,
+   "types": [
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-inside/jd-inside-couverture-n008.webp",
+     "min": "/portfolio/jd-inside/min/jd-inside-couverture-n008.webp",
+     "label": "Couverture n° 008",
+     "alt": "Couverture n° 008 — JD Inside",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-inside/jd-inside-couverture-n005.webp",
+     "min": "/portfolio/jd-inside/min/jd-inside-couverture-n005.webp",
+     "label": "Couverture n° 005",
+     "alt": "Couverture n° 005 — JD Inside",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-inside/jd-inside-couverture-n005-maquette.webp",
+     "min": "/portfolio/jd-inside/min/jd-inside-couverture-n005-maquette.webp",
+     "label": "Couverture n° 005 (mise en situation)",
+     "alt": "Couverture n° 005 (mise en situation) — JD Inside",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/jd-inside/jd-inside-couverture-n002.webp",
+     "min": "/portfolio/jd-inside/min/jd-inside-couverture-n002.webp",
+     "label": "Couverture n° 002",
+     "alt": "Couverture n° 002 — JD Inside",
+     "w": 1263,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logotype-jd-immobilier",
+   "title": "Logotype JD Immobilier",
+   "client": "JD Immobilier",
+   "description": "Le logotype de l'agence JD Immobilier.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logotype-jd-immobilier/logotype-jd-immobilier.webp",
+     "min": "/portfolio/logotype-jd-immobilier/min/logotype-jd-immobilier.webp",
+     "label": "Logotype JD Immobilier",
+     "alt": "Logotype JD Immobilier",
+     "w": 700,
+     "h": 711
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "wash-all",
+   "title": "Wash All",
+   "client": "Wash All",
+   "description": "Affiche du savon liquide multi-usage et supports d'animation : tente, parapluie, sac, casquettes, t-shirt.",
+   "jd": false,
+   "types": [
+    "camp",
+    "pack",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/wash-all/wash-all-affiche-savon-liquide-multi-usage.webp",
+     "min": "/portfolio/wash-all/min/wash-all-affiche-savon-liquide-multi-usage.webp",
+     "label": "Affiche savon liquide multi-usage",
+     "alt": "Affiche savon liquide multi-usage — Wash All",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-tente-evenementielle.webp",
+     "min": "/portfolio/wash-all/min/wash-all-tente-evenementielle.webp",
+     "label": "Tente événementielle",
+     "alt": "Tente événementielle — Wash All",
+     "w": 1600,
+     "h": 1333
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-parapluie.webp",
+     "min": "/portfolio/wash-all/min/wash-all-parapluie.webp",
+     "label": "Parapluie",
+     "alt": "Parapluie — Wash All",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-sac-plastique.webp",
+     "min": "/portfolio/wash-all/min/wash-all-sac-plastique.webp",
+     "label": "Sac plastique",
+     "alt": "Sac plastique — Wash All",
+     "w": 1600,
+     "h": 1051
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-casquette-blanche.webp",
+     "min": "/portfolio/wash-all/min/wash-all-casquette-blanche.webp",
+     "label": "Casquette blanche",
+     "alt": "Casquette blanche — Wash All",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-casquette-bleue.webp",
+     "min": "/portfolio/wash-all/min/wash-all-casquette-bleue.webp",
+     "label": "Casquette bleue",
+     "alt": "Casquette bleue — Wash All",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-bob.webp",
+     "min": "/portfolio/wash-all/min/wash-all-bob.webp",
+     "label": "Bob",
+     "alt": "Bob — Wash All",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/wash-all/wash-all-t-shirt-meme-le-jeu-est-propre.webp",
+     "min": "/portfolio/wash-all/min/wash-all-t-shirt-meme-le-jeu-est-propre.webp",
+     "label": "T-shirt « Même le jeu est propre »",
+     "alt": "T-shirt « Même le jeu est propre » — Wash All",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "supermarche-preva",
+   "title": "Supermarché Préva",
+   "client": "Supermarché Préva",
+   "description": "Logo du supermarché et tenues du personnel : polos, chemises, jupe et tabliers.",
+   "jd": false,
+   "types": [
+    "id",
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-tabliers.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-tabliers.webp",
+     "label": "Tabliers",
+     "alt": "Tabliers — Supermarché Préva",
+     "w": 1564,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-logo.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Supermarché Préva",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-polo-rouge.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-polo-rouge.webp",
+     "label": "Polo rouge",
+     "alt": "Polo rouge — Supermarché Préva",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-polo-blanc.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-polo-blanc.webp",
+     "label": "Polo blanc",
+     "alt": "Polo blanc — Supermarché Préva",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-chemise-blanche.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-chemise-blanche.webp",
+     "label": "Chemise blanche",
+     "alt": "Chemise blanche — Supermarché Préva",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-chemise-rouge.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-chemise-rouge.webp",
+     "label": "Chemise rouge",
+     "alt": "Chemise rouge — Supermarché Préva",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-jupe.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-jupe.webp",
+     "label": "Jupe",
+     "alt": "Jupe — Supermarché Préva",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-tabliers-02.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-tabliers-02.webp",
+     "label": "Tabliers (variante)",
+     "alt": "Tabliers (variante) — Supermarché Préva",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-tenue-tablier-rouge.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-tenue-tablier-rouge.webp",
+     "label": "Tenue t-shirt et tablier rouge",
+     "alt": "Tenue t-shirt et tablier rouge — Supermarché Préva",
+     "w": 1309,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-tenue-tablier-vert.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-tenue-tablier-vert.webp",
+     "label": "Tenue t-shirt et tablier vert",
+     "alt": "Tenue t-shirt et tablier vert — Supermarché Préva",
+     "w": 1309,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/supermarche-preva/supermarche-preva-mini-tablier.webp",
+     "min": "/portfolio/supermarche-preva/min/supermarche-preva-mini-tablier.webp",
+     "label": "Mini-tablier",
+     "alt": "Mini-tablier — Supermarché Préva",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "site-web-adi-cm",
+   "title": "Site web adi.cm",
+   "client": "ADI",
+   "description": "Le site web adi.cm.",
+   "jd": false,
+   "types": [
+    "web"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/site-web-adi-cm/site-web-adi-cm.webp",
+     "min": "/portfolio/site-web-adi-cm/min/site-web-adi-cm.webp",
+     "label": "Site web adi.cm",
+     "alt": "Site web adi.cm",
+     "w": 900,
+     "h": 506
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "parfumerie-jd",
+   "title": "Parfumerie JD",
+   "client": "JD Cosmetics",
+   "description": "Logo de la parfumerie et tenues du personnel : polos, chemise, chasuble, tablier.",
+   "jd": true,
+   "types": [
+    "id",
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-polo-noir.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-polo-noir.webp",
+     "label": "Polo noir",
+     "alt": "Polo noir — Parfumerie JD",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-logo.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Parfumerie JD",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-chasuble.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-chasuble.webp",
+     "label": "Chasuble",
+     "alt": "Chasuble — Parfumerie JD",
+     "w": 1600,
+     "h": 1051
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-chemise.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-chemise.webp",
+     "label": "Chemise",
+     "alt": "Chemise — Parfumerie JD",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-polo-blanc.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-polo-blanc.webp",
+     "label": "Polo blanc",
+     "alt": "Polo blanc — Parfumerie JD",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-polo-femme-blanc.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-polo-femme-blanc.webp",
+     "label": "Polo femme blanc",
+     "alt": "Polo femme blanc — Parfumerie JD",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-polo-femme-bicolore.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-polo-femme-bicolore.webp",
+     "label": "Polo femme bicolore",
+     "alt": "Polo femme bicolore — Parfumerie JD",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "/portfolio/parfumerie-jd/parfumerie-jd-tablier.webp",
+     "min": "/portfolio/parfumerie-jd/min/parfumerie-jd-tablier.webp",
+     "label": "Tablier",
+     "alt": "Tablier — Parfumerie JD",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-tour",
+   "title": "JD Tour",
+   "client": "JD Cosmetics",
+   "description": "Objets publicitaires de la tournée JD Tour : casquette, t-shirt, parapluie, trousse, miroir, stylos, bracelets.",
+   "jd": true,
+   "types": [
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-tour/jd-tour-t-shirt.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-t-shirt.webp",
+     "label": "T-shirt",
+     "alt": "T-shirt — JD Tour",
+     "w": 1600,
+     "h": 1202
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-casquette.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-casquette.webp",
+     "label": "Casquette",
+     "alt": "Casquette — JD Tour",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-parapluie.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-parapluie.webp",
+     "label": "Parapluie",
+     "alt": "Parapluie — JD Tour",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-trousse-maquillage.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-trousse-maquillage.webp",
+     "label": "Trousse de maquillage",
+     "alt": "Trousse de maquillage — JD Tour",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-miroir-de-poche.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-miroir-de-poche.webp",
+     "label": "Miroir de poche",
+     "alt": "Miroir de poche — JD Tour",
+     "w": 1024,
+     "h": 1387
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-serviette.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-serviette.webp",
+     "label": "Serviette",
+     "alt": "Serviette — JD Tour",
+     "w": 1600,
+     "h": 1120
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-stylos.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-stylos.webp",
+     "label": "Stylos",
+     "alt": "Stylos — JD Tour",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-tour/jd-tour-bracelets.webp",
+     "min": "/portfolio/jd-tour/min/jd-tour-bracelets.webp",
+     "label": "Bracelets",
+     "alt": "Bracelets — JD Tour",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logotype-caviste",
+   "title": "Logotype Caviste",
+   "client": "",
+   "description": "Le logotype d'un caviste.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logotype-caviste/logotype-caviste.webp",
+     "min": "/portfolio/logotype-caviste/min/logotype-caviste.webp",
+     "label": "Logotype Caviste",
+     "alt": "Logotype Caviste",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-cosmetics",
+   "title": "JD Cosmetics",
+   "client": "JD Cosmetics",
+   "description": "Habillage des bureaux, tenues du personnel, têtes de gondole, campagnes de sensibilisation et casquettes de marque.",
+   "jd": true,
+   "types": [
+    "camp",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-habillage-bureaux-03.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-habillage-bureaux-03.webp",
+     "label": "Habillage des bureaux 3",
+     "alt": "Habillage des bureaux 3 — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-habillage-bureaux-01.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-habillage-bureaux-01.webp",
+     "label": "Habillage des bureaux 1",
+     "alt": "Habillage des bureaux 1 — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-habillage-bureaux-02.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-habillage-bureaux-02.webp",
+     "label": "Habillage des bureaux 2",
+     "alt": "Habillage des bureaux 2 — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tetes-de-gondole-face.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tetes-de-gondole-face.webp",
+     "label": "Têtes de gondole (face)",
+     "alt": "Têtes de gondole (face) — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tetes-de-gondole-face-02.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tetes-de-gondole-face-02.webp",
+     "label": "Têtes de gondole habillées (face)",
+     "alt": "Têtes de gondole habillées (face) — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tetes-de-gondole-cote.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tetes-de-gondole-cote.webp",
+     "label": "Têtes de gondole (côté)",
+     "alt": "Têtes de gondole (côté) — JD Cosmetics",
+     "w": 1600,
+     "h": 1131
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-affiche-journee-environnement.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-affiche-journee-environnement.webp",
+     "label": "Affiche Journée mondiale de l'environnement",
+     "alt": "Affiche Journée mondiale de l'environnement — JD Cosmetics",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-affiche-pollution-plastique.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-affiche-pollution-plastique.webp",
+     "label": "Affiche pollution plastique",
+     "alt": "Affiche pollution plastique — JD Cosmetics",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-post-journee-environnement.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-post-journee-environnement.webp",
+     "label": "Post réseaux sociaux Journée de l'environnement",
+     "alt": "Post réseaux sociaux Journée de l'environnement — JD Cosmetics",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-visuel-journee-lutte-contre-le-sida.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-visuel-journee-lutte-contre-le-sida.webp",
+     "label": "Visuel Journée mondiale de lutte contre le sida",
+     "alt": "Visuel Journée mondiale de lutte contre le sida — JD Cosmetics",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tenue-chemise-01.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tenue-chemise-01.webp",
+     "label": "Chemise du personnel 1",
+     "alt": "Chemise du personnel 1 — JD Cosmetics",
+     "w": 1143,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tenue-chemise-02.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tenue-chemise-02.webp",
+     "label": "Chemise du personnel 2",
+     "alt": "Chemise du personnel 2 — JD Cosmetics",
+     "w": 1143,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tenue-chemise-03.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tenue-chemise-03.webp",
+     "label": "Chemise du personnel 3",
+     "alt": "Chemise du personnel 3 — JD Cosmetics",
+     "w": 1143,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tenue-polo-01.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tenue-polo-01.webp",
+     "label": "Polo du personnel 1",
+     "alt": "Polo du personnel 1 — JD Cosmetics",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-tenue-polo-02.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-tenue-polo-02.webp",
+     "label": "Polo du personnel 2",
+     "alt": "Polo du personnel 2 — JD Cosmetics",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-t-shirt-sensibilisation.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-t-shirt-sensibilisation.webp",
+     "label": "T-shirt de sensibilisation",
+     "alt": "T-shirt de sensibilisation — JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-casquette-glutathione.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-casquette-glutathione.webp",
+     "label": "Casquette Glutathione",
+     "alt": "Casquette Glutathione — JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-casquette-radiance.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-casquette-radiance.webp",
+     "label": "Casquette Radiance",
+     "alt": "Casquette Radiance — JD Cosmetics",
+     "w": 1600,
+     "h": 1051
+    },
+    {
+     "src": "/portfolio/jd-cosmetics/jd-cosmetics-casquette-hugo-cosmetics.webp",
+     "min": "/portfolio/jd-cosmetics/min/jd-cosmetics-casquette-hugo-cosmetics.webp",
+     "label": "Casquette Hugo Cosmetics",
+     "alt": "Casquette Hugo Cosmetics — JD Cosmetics",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "sweet-chiken",
+   "title": "Sweet Chik'en",
+   "client": "Sweet Chik'en",
+   "description": "Série de visuels réseaux sociaux pour la vente et la livraison de poulets frais à Yaoundé.",
+   "jd": false,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/sweet-chiken/sweet-chiken-visuel-je-te-livre.webp",
+     "min": "/portfolio/sweet-chiken/min/sweet-chiken-visuel-je-te-livre.webp",
+     "label": "Visuel « Je te livre combien de poulets ? »",
+     "alt": "Visuel « Je te livre combien de poulets ? » — Sweet Chik'en",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/sweet-chiken/sweet-chiken-visuel-poulets-frais.webp",
+     "min": "/portfolio/sweet-chiken/min/sweet-chiken-visuel-poulets-frais.webp",
+     "label": "Visuel « Poulets frais »",
+     "alt": "Visuel « Poulets frais » — Sweet Chik'en",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/sweet-chiken/sweet-chiken-visuel-sweet-week-end.webp",
+     "min": "/portfolio/sweet-chiken/min/sweet-chiken-visuel-sweet-week-end.webp",
+     "label": "Visuel « Passez un sweet week-end »",
+     "alt": "Visuel « Passez un sweet week-end » — Sweet Chik'en",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "packaging-carla-gelato",
+   "title": "Packaging Carla Gelato",
+   "client": "Carla Gelato",
+   "description": "Le packaging des glaces Carla Gelato.",
+   "jd": false,
+   "types": [
+    "pack"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/packaging-carla-gelato/packaging-carla-gelato.webp",
+     "min": "/portfolio/packaging-carla-gelato/min/packaging-carla-gelato.webp",
+     "label": "Packaging Carla Gelato",
+     "alt": "Packaging Carla Gelato",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "african-power-awards",
+   "title": "African Power Awards",
+   "client": "African Power",
+   "description": "Logo de l'organisation et feuille de route illustrée des six étapes du concours.",
+   "jd": false,
+   "types": [
+    "id",
+    "camp",
+    "evt"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/african-power-awards/african-power-awards-infographie-roadmap.webp",
+     "min": "/portfolio/african-power-awards/min/african-power-awards-infographie-roadmap.webp",
+     "label": "Infographie roadmap en 6 étapes",
+     "alt": "Infographie roadmap en 6 étapes — African Power Awards",
+     "w": 1263,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/african-power-awards/african-power-awards-logo.webp",
+     "min": "/portfolio/african-power-awards/min/african-power-awards-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — African Power Awards",
+     "w": 1600,
+     "h": 498
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "spg-bio-crafod-kongo",
+   "title": "SPG Bio Crafod Kongo",
+   "client": "CRAFOD",
+   "description": "Logo du système participatif de garantie et ses supports : sac, carnet, tote bag, pancarte, textiles.",
+   "jd": false,
+   "types": [
+    "id",
+    "camp",
+    "pack",
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-pancarte-be-the-change.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-pancarte-be-the-change.webp",
+     "label": "Pancarte « Be the change, be bio ! »",
+     "alt": "Pancarte « Be the change, be bio ! » — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-sac-kraft.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-sac-kraft.webp",
+     "label": "Sac kraft",
+     "alt": "Sac kraft — SPG Bio Crafod Kongo",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-carnet.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-carnet.webp",
+     "label": "Carnet",
+     "alt": "Carnet — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 960
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-tote-bag.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-tote-bag.webp",
+     "label": "Tote bag",
+     "alt": "Tote bag — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-t-shirt.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-t-shirt.webp",
+     "label": "T-shirt",
+     "alt": "T-shirt — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 1391
+    },
+    {
+     "src": "/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-polos.webp",
+     "min": "/portfolio/spg-bio-crafod-kongo/min/spg-bio-crafod-kongo-polos.webp",
+     "label": "Polos",
+     "alt": "Polos — SPG Bio Crafod Kongo",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "agenda-adi-2021",
+   "title": "Agenda ADI 2021",
+   "client": "ADI",
+   "description": "L'agenda 2021 d'ADI.",
+   "jd": false,
+   "types": [
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/agenda-adi-2021/agenda-adi-2021.webp",
+     "min": "/portfolio/agenda-adi-2021/min/agenda-adi-2021.webp",
+     "label": "Agenda ADI 2021",
+     "alt": "Agenda ADI 2021",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "clean-manu",
+   "title": "Clean Manu",
+   "client": "Clean Manu",
+   "description": "Logotype et charte graphique.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-vehicule-textile.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-vehicule-textile.webp",
+     "label": "Charte graphique — véhicule et textile",
+     "alt": "Charte graphique — véhicule et textile — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-couverture.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-couverture.webp",
+     "label": "Charte graphique — couverture",
+     "alt": "Charte graphique — couverture — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-logotype.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-logotype.webp",
+     "label": "Charte graphique — logotype",
+     "alt": "Charte graphique — logotype — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-logotype.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-logotype.webp",
+     "label": "Logotype",
+     "alt": "Logotype — Clean Manu",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-couleurs.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-couleurs.webp",
+     "label": "Charte graphique — couleurs",
+     "alt": "Charte graphique — couleurs — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-declinaisons.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-declinaisons.webp",
+     "label": "Charte graphique — déclinaisons",
+     "alt": "Charte graphique — déclinaisons — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    },
+    {
+     "src": "/portfolio/clean-manu/clean-manu-charte-graphique-casquettes.webp",
+     "min": "/portfolio/clean-manu/min/clean-manu-charte-graphique-casquettes.webp",
+     "label": "Charte graphique — casquettes",
+     "alt": "Charte graphique — casquettes — Clean Manu",
+     "w": 1600,
+     "h": 1132
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "vivons-vivants",
+   "title": "Vivons Vivants",
+   "client": "Vivons Vivants",
+   "description": "Logo décliné sur trois fonds et visuel « Les p'tits déj' de fin d'année ».",
+   "jd": false,
+   "types": [
+    "id",
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/vivons-vivants/vivons-vivants-visuel-ptits-dej-fin-d-annee.webp",
+     "min": "/portfolio/vivons-vivants/min/vivons-vivants-visuel-ptits-dej-fin-d-annee.webp",
+     "label": "Visuel « Les p'tits déj' de fin d'année »",
+     "alt": "Visuel « Les p'tits déj' de fin d'année » — Vivons Vivants",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vivons-vivants/vivons-vivants-logo-fond-blanc.webp",
+     "min": "/portfolio/vivons-vivants/min/vivons-vivants-logo-fond-blanc.webp",
+     "label": "Logo sur fond blanc",
+     "alt": "Logo sur fond blanc — Vivons Vivants",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vivons-vivants/vivons-vivants-logo-fond-jaune.webp",
+     "min": "/portfolio/vivons-vivants/min/vivons-vivants-logo-fond-jaune.webp",
+     "label": "Logo sur fond jaune",
+     "alt": "Logo sur fond jaune — Vivons Vivants",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/vivons-vivants/vivons-vivants-logo-fond-noir.webp",
+     "min": "/portfolio/vivons-vivants/min/vivons-vivants-logo-fond-noir.webp",
+     "label": "Logo sur fond noir",
+     "alt": "Logo sur fond noir — Vivons Vivants",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "club-zanzibar",
+   "title": "Logotype Club Zanzibar",
+   "client": "Club Zanzibar",
+   "description": "Une identité minimaliste et captivante pour un club privé d'Akanga Art, à Yaoundé.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/club-zanzibar/club-zanzibar.webp",
+     "min": "/portfolio/club-zanzibar/min/club-zanzibar.webp",
+     "label": "Logotype Club Zanzibar",
+     "alt": "Logotype Club Zanzibar",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "piment-doux",
+   "title": "Piment Doux",
+   "client": "JD Cosmetics",
+   "description": "Visuel de lancement de la lotion anti-quintos.",
+   "jd": true,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/piment-doux/piment-doux-visuel-lotion-anti-quintos.webp",
+     "min": "/portfolio/piment-doux/min/piment-doux-visuel-lotion-anti-quintos.webp",
+     "label": "Visuel lotion anti-quintos",
+     "alt": "Visuel lotion anti-quintos — Piment Doux",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "dream-foods",
+   "title": "Dream Foods",
+   "client": "Dream Foods",
+   "description": "Visuel de lancement de l'offre de préparation et livraison d'aliments précuits.",
+   "jd": false,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/dream-foods/dream-foods-visuel-preparation-livraison.webp",
+     "min": "/portfolio/dream-foods/min/dream-foods-visuel-preparation-livraison.webp",
+     "label": "Visuel préparation et livraison",
+     "alt": "Visuel préparation et livraison — Dream Foods",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "affiche-concert-bekos",
+   "title": "Affiche concert Bekos",
+   "client": "Bekos",
+   "description": "L'affiche d'un concert de Bekos.",
+   "jd": false,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/affiche-concert-bekos/affiche-concert-bekos.webp",
+     "min": "/portfolio/affiche-concert-bekos/min/affiche-concert-bekos.webp",
+     "label": "Affiche concert Bekos",
+     "alt": "Affiche concert Bekos",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "smart-kids",
+   "title": "Smart Kids",
+   "client": "JD Cosmetics",
+   "description": "Casquette et habillage de véhicule pour la gamme enfants.",
+   "jd": true,
+   "types": [
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/smart-kids/smart-kids-habillage-vehicule.webp",
+     "min": "/portfolio/smart-kids/min/smart-kids-habillage-vehicule.webp",
+     "label": "Habillage de véhicule",
+     "alt": "Habillage de véhicule — Smart Kids",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/smart-kids/smart-kids-casquette.webp",
+     "min": "/portfolio/smart-kids/min/smart-kids-casquette.webp",
+     "label": "Casquette",
+     "alt": "Casquette — Smart Kids",
+     "w": 1600,
+     "h": 1051
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "la-minute-produit",
+   "title": "La Minute Produit",
+   "client": "La Minute Produit",
+   "description": "Logo et kit d'animation : table de sampling, t-shirts et bob.",
+   "jd": false,
+   "types": [
+    "id",
+    "merch",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/la-minute-produit/la-minute-produit-t-shirts.webp",
+     "min": "/portfolio/la-minute-produit/min/la-minute-produit-t-shirts.webp",
+     "label": "T-shirts",
+     "alt": "T-shirts — La Minute Produit",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/la-minute-produit/la-minute-produit-logo.webp",
+     "min": "/portfolio/la-minute-produit/min/la-minute-produit-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — La Minute Produit",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/la-minute-produit/la-minute-produit-table-de-sampling.webp",
+     "min": "/portfolio/la-minute-produit/min/la-minute-produit-table-de-sampling.webp",
+     "label": "Table de sampling",
+     "alt": "Table de sampling — La Minute Produit",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/la-minute-produit/la-minute-produit-bob.webp",
+     "min": "/portfolio/la-minute-produit/min/la-minute-produit-bob.webp",
+     "label": "Bob",
+     "alt": "Bob — La Minute Produit",
+     "w": 1067,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "site-web-decoevenemich",
+   "title": "Site web decoevenemich.fr",
+   "client": "",
+   "description": "Le site d'une décoratrice d'événements : mariages, baptêmes, anniversaires et entreprises.",
+   "jd": false,
+   "types": [
+    "web"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/site-web-decoevenemich/site-web-decoevenemich.webp",
+     "min": "/portfolio/site-web-decoevenemich/min/site-web-decoevenemich.webp",
+     "label": "Site web decoevenemich.fr",
+     "alt": "Site web decoevenemich.fr",
+     "w": 900,
+     "h": 506
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-sports",
+   "title": "JD Sports",
+   "client": "JD Cosmetics",
+   "description": "Maillots des équipes de football Glutathione FC et Jaune Poussin FC.",
+   "jd": true,
+   "types": [
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-sports/jd-sports-maillots-glutathione-fc.webp",
+     "min": "/portfolio/jd-sports/min/jd-sports-maillots-glutathione-fc.webp",
+     "label": "Maillots Glutathione FC",
+     "alt": "Maillots Glutathione FC — JD Sports",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-sports/jd-sports-maillots-bleus.webp",
+     "min": "/portfolio/jd-sports/min/jd-sports-maillots-bleus.webp",
+     "label": "Maillots bleus",
+     "alt": "Maillots bleus — JD Sports",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/jd-sports/jd-sports-maillots-jaune-poussin-fc.webp",
+     "min": "/portfolio/jd-sports/min/jd-sports-maillots-jaune-poussin-fc.webp",
+     "label": "Maillots Jaune Poussin FC",
+     "alt": "Maillots Jaune Poussin FC — JD Sports",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jd-logement",
+   "title": "JD Logement",
+   "client": "JD Cosmetics",
+   "description": "Flyer de présentation des logements meublés.",
+   "jd": true,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jd-logement/jd-logement-flyer-un-oasis-de-paix.webp",
+     "min": "/portfolio/jd-logement/min/jd-logement-flyer-un-oasis-de-paix.webp",
+     "label": "Flyer « Un oasis de paix »",
+     "alt": "Flyer « Un oasis de paix » — JD Logement",
+     "w": 1141,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logotype-quality-meat",
+   "title": "Logotype Quality Meat",
+   "client": "Quality Meat",
+   "description": "Le logotype de Quality Meat.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logotype-quality-meat/logotype-quality-meat.webp",
+     "min": "/portfolio/logotype-quality-meat/min/logotype-quality-meat.webp",
+     "label": "Logotype Quality Meat",
+     "alt": "Logotype Quality Meat",
+     "w": 700,
+     "h": 525
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "beurre-de-karite",
+   "title": "Beurre de karité — Kari & Souplesse",
+   "client": "Kari / Souplesse",
+   "description": "Packaging de deux pots de beurre de karité.",
+   "jd": false,
+   "types": [
+    "pack"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/beurre-de-karite/beurre-de-karite-pot-kari.webp",
+     "min": "/portfolio/beurre-de-karite/min/beurre-de-karite-pot-kari.webp",
+     "label": "Pot Kari",
+     "alt": "Pot Kari — Beurre de karité — Kari & Souplesse",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/beurre-de-karite/beurre-de-karite-pot-souplesse.webp",
+     "min": "/portfolio/beurre-de-karite/min/beurre-de-karite-pot-souplesse.webp",
+     "label": "Pot Souplesse",
+     "alt": "Pot Souplesse — Beurre de karité — Kari & Souplesse",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "sip-and-enjoy",
+   "title": "Sip & Enjoy",
+   "client": "Sip & Enjoy",
+   "description": "Carte des boissons pliée : spiritueux, vins, bières et softs.",
+   "jd": false,
+   "types": [
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/sip-and-enjoy/sip-and-enjoy-carte-des-boissons.webp",
+     "min": "/portfolio/sip-and-enjoy/min/sip-and-enjoy-carte-des-boissons.webp",
+     "label": "Carte des boissons",
+     "alt": "Carte des boissons — Sip & Enjoy",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "roll-up-point-s",
+   "title": "Roll-up Point S",
+   "client": "Point S",
+   "description": "Un roll-up pour Point S.",
+   "jd": false,
+   "types": [
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/roll-up-point-s/roll-up-point-s.webp",
+     "min": "/portfolio/roll-up-point-s/min/roll-up-point-s.webp",
+     "label": "Roll-up Point S",
+     "alt": "Roll-up Point S",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "ultime-jus-de-mangue",
+   "title": "Ultime — Jus de mangue",
+   "client": "Ultime",
+   "description": "Étiquette et mise en situation du jus de mangue.",
+   "jd": false,
+   "types": [
+    "pack"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/ultime-jus-de-mangue/ultime-jus-de-mangue-bouteille.webp",
+     "min": "/portfolio/ultime-jus-de-mangue/min/ultime-jus-de-mangue-bouteille.webp",
+     "label": "Bouteille",
+     "alt": "Bouteille — Ultime — Jus de mangue",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "src": "/portfolio/ultime-jus-de-mangue/ultime-jus-de-mangue-etiquette.webp",
+     "min": "/portfolio/ultime-jus-de-mangue/min/ultime-jus-de-mangue-etiquette.webp",
+     "label": "Étiquette",
+     "alt": "Étiquette — Ultime — Jus de mangue",
+     "w": 1600,
+     "h": 862
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "milagro-melou",
+   "title": "Milagro — Meloû",
+   "client": "Milagro",
+   "description": "Roll-up des jus de fruits naturels Meloû.",
+   "jd": false,
+   "types": [
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/milagro-melou/milagro-melou-roll-up-jus-de-fruits.webp",
+     "min": "/portfolio/milagro-melou/min/milagro-melou-roll-up-jus-de-fruits.webp",
+     "label": "Roll-up jus de fruits naturels",
+     "alt": "Roll-up jus de fruits naturels — Milagro — Meloû",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logo-juice-house",
+   "title": "Logo Juice House",
+   "client": "Juice House",
+   "description": "Le logo de Juice House.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logo-juice-house/logo-juice-house.webp",
+     "min": "/portfolio/logo-juice-house/min/logo-juice-house.webp",
+     "label": "Logo Juice House",
+     "alt": "Logo Juice House",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "nda-dop",
+   "title": "Nda Dop",
+   "client": "Association des Princesses Ngoan Megnimba'a",
+   "description": "Logotype de l'association et papier en-tête.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/nda-dop/nda-dop-logotype-papier-entete.webp",
+     "min": "/portfolio/nda-dop/min/nda-dop-logotype-papier-entete.webp",
+     "label": "Logotype et papier en-tête",
+     "alt": "Logotype et papier en-tête — Nda Dop",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "herve-bouagnimbeck",
+   "title": "Hervé Bouagnimbeck",
+   "client": "Hervé Bouagnimbeck",
+   "description": "Logo signature d'un expert international en agriculture biologique.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp",
+     "min": "/portfolio/herve-bouagnimbeck/min/herve-bouagnimbeck-logo-signature.webp",
+     "label": "Logo signature",
+     "alt": "Logo signature — Hervé Bouagnimbeck",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logotype-nty-architecture",
+   "title": "Logotype NTY Architecture",
+   "client": "NTY Architecture",
+   "description": "Le logotype d'un cabinet d'architecture.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logotype-nty-architecture/logotype-nty-architecture.webp",
+     "min": "/portfolio/logotype-nty-architecture/min/logotype-nty-architecture.webp",
+     "label": "Logotype NTY Architecture",
+     "alt": "Logotype NTY Architecture",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "nailsa",
+   "title": "Nailsa",
+   "client": "Nailsa",
+   "description": "Logo d'un univers beauté.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/nailsa/nailsa-logo.webp",
+     "min": "/portfolio/nailsa/min/nailsa-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Nailsa",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "kt-design",
+   "title": "KT Design",
+   "client": "KT Design",
+   "description": "Logotype d'un studio d'architecture intérieure.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/kt-design/kt-design-logotype.webp",
+     "min": "/portfolio/kt-design/min/kt-design-logotype.webp",
+     "label": "Logotype",
+     "alt": "Logotype — KT Design",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "calendrier-fam-2023",
+   "title": "Calendrier FAM 2023",
+   "client": "FAM",
+   "description": "Le calendrier 2023 de la Fédération des actions mobilisées.",
+   "jd": false,
+   "types": [
+    "edit"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/calendrier-fam-2023/calendrier-fam-2023.webp",
+     "min": "/portfolio/calendrier-fam-2023/min/calendrier-fam-2023.webp",
+     "label": "Calendrier FAM 2023",
+     "alt": "Calendrier FAM 2023",
+     "w": 700,
+     "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "metaverse",
+   "title": "Metaverse",
+   "client": "Metaverse",
+   "description": "Logo d'un studio « Create · Record · Elevate ».",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/metaverse/metaverse-logo.webp",
+     "min": "/portfolio/metaverse/min/metaverse-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Metaverse",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "bactisol",
+   "title": "Bactisol",
+   "client": "Bactisol",
+   "description": "Logo.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/bactisol/bactisol-logo.webp",
+     "min": "/portfolio/bactisol/min/bactisol-logo.webp",
+     "label": "Logo",
+     "alt": "Logo — Bactisol",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logotype-le-bar-a-parfums",
+   "title": "Logotype Le Bar à Parfums",
+   "client": "Le Bar à Parfums",
+   "description": "Le logotype du Bar à Parfums.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logotype-le-bar-a-parfums/logotype-le-bar-a-parfums.webp",
+     "min": "/portfolio/logotype-le-bar-a-parfums/min/logotype-le-bar-a-parfums.webp",
+     "label": "Logotype Le Bar à Parfums",
+     "alt": "Logotype Le Bar à Parfums",
+     "w": 700,
+     "h": 467
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "jaso-fc",
+   "title": "JASO FC — huile moteur 2T",
+   "client": "JASO FC",
+   "description": "Autocollant promotionnel pour une huile moteur.",
+   "jd": false,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/jaso-fc/jaso-fc-autocollant-huile-moteur.webp",
+     "min": "/portfolio/jaso-fc/min/jaso-fc-autocollant-huile-moteur.webp",
+     "label": "Autocollant huile moteur",
+     "alt": "Autocollant huile moteur — JASO FC — huile moteur 2T",
+     "w": 1600,
+     "h": 1400
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "tradex",
+   "title": "Tradex",
+   "client": "Tradex",
+   "description": "Maillot de supporter.",
+   "jd": false,
+   "types": [
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/tradex/tradex-maillot-supporter.webp",
+     "min": "/portfolio/tradex/min/tradex-maillot-supporter.webp",
+     "label": "Maillot de supporter",
+     "alt": "Maillot de supporter — Tradex",
+     "w": 1273,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "rumbaya",
+   "title": "Rumba'ya",
+   "client": "Rumba'ya",
+   "description": "Cover de playlist.",
+   "jd": false,
+   "types": [
+    "camp"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/rumbaya/rumbaya-cover-playlist.webp",
+     "min": "/portfolio/rumbaya/min/rumbaya-cover-playlist.webp",
+     "label": "Cover de playlist",
+     "alt": "Cover de playlist — Rumba'ya",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "no-dunk",
+   "title": "No Dunk",
+   "client": "No Dunk",
+   "description": "T-shirts basketball.",
+   "jd": false,
+   "types": [
+    "merch"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/no-dunk/no-dunk-t-shirts-basketball.webp",
+     "min": "/portfolio/no-dunk/min/no-dunk-t-shirts-basketball.webp",
+     "label": "T-shirts basketball",
+     "alt": "T-shirts basketball — No Dunk",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "featured": false
+  }
+ ]
+}

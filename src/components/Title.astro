@@ -1,0 +1,33 @@
+---
+// Titre animé : les mots montent un par un ; les mots de `hl` sont soulignés en jaune.
+// late : titre du haut de page (animé dès l'ouverture) · br : retour à la ligne avant les mots jaunes
+// letters : anime lettre par lettre (un seul mot)
+interface Props {
+  tag?: string;
+  text?: string;
+  hl?: string;
+  cls?: string;
+  style?: string;
+  late?: boolean;
+  br?: boolean;
+  letters?: boolean;
+  em?: boolean;
+}
+const { tag = 'h2', text = '', hl = '', cls = '', style, late = false, br = false, letters = false, em = false } = Astro.props;
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const words = (s: string) => (s.trim() ? s.trim().split(/\s+/) : []);
+let k = 0;
+let html = '';
+if (letters) {
+  html = '<span class="wn">' + [...text.trim()].map((c) => `<span class="tw k${k++}"><span>${esc(c)}</span></span>`).join('') + '</span>';
+} else {
+  const plain = words(text).map((w) => `<span class="tw k${k++}"><span>${esc(w)}</span></span>`);
+  const hot = words(hl).map((w) =>
+    em ? `<span class="tw h k${k++}"><span><em>${esc(w)}</em></span></span>` : `<span class="tw h k${k++}"><span><span class="hl">${esc(w)}</span></span></span>`
+  );
+  html = plain.join(' ') + (plain.length && hot.length ? (br ? '<br>' : ' ') : '') + hot.join(' ');
+}
+const Tag = tag;
+const classes = ['ti', late ? 'late arm in' : '', letters ? 'lt' : '', cls].filter(Boolean).join(' ');
+---
+<Tag class={classes} style={style} data-rv={late ? undefined : ''}><Fragment set:html={html} /></Tag>

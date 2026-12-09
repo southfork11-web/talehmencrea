@@ -1,0 +1,17 @@
+---
+import { NAV } from '../data/site';
+interface Props { active?: string }
+const { active = '' } = Astro.props;
+---
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="lxlogo" href="/" aria-label="Talehmen Créa — accueil">Talehmen Créa</a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="lxnav" id="menu" aria-label="Navigation principale">
+      {NAV.map((n) => <a href={n.href} class={n.key === active ? 'on' : undefined} aria-current={n.key === active ? 'page' : undefined}>{n.label}</a>)}
+      <a class="nav-cta" href="/contact/">Devis gratuit</a>
+    </nav>
+  </div>
+</header>

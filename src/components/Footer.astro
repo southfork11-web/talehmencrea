@@ -1,0 +1,56 @@
+---
+import { SITE, telLink } from '../data/site';
+const year = new Date().getFullYear();
+const links = [
+  [
+    { href: '/', label: 'Accueil' },
+    { href: '/#expertises', label: 'Expertises' },
+    { href: '/realisations/', label: 'Réalisations' },
+  ],
+  [
+    { href: '/offres/', label: 'Offres' },
+    { href: '/contact/', label: 'Contact' },
+    { href: '/contact/', label: 'Devis gratuit' },
+  ],
+];
+const socials = [
+  { href: SITE.socials.facebook, label: 'Facebook' },
+  { href: SITE.socials.instagram, label: 'Instagram' },
+  { href: SITE.socials.linkedin, label: 'LinkedIn' },
+].filter((s) => s.href);
+---
+<footer class="ftr">
+  <div class="ftr-in flk">
+    <div>
+      <a class="lxlogo" href="/">Talehmen Créa</a>
+      <p class="ftr-tag">L'agence de com' des petites marques qui voient grand, très grand.</p>
+      {socials.length > 0 && (
+        <p class="ftr-soc">{socials.map((s) => <a href={s.href} rel="noopener" target="_blank">{s.label}</a>)}</p>
+      )}
+      <p class="ftr-copy">© {year} Talehmen Créa — Fait avec amour à Yaoundé.</p>
+    </div>
+    <div>
+      <p class="ftr-h">Liens</p>
+      <div class="ftr-cols">
+        {links.map((col) => (
+          <ul class="ftr-ul">
+            {col.map((l) => <li><span aria-hidden="true">›</span><a href={l.href}>{l.label}</a></li>)}
+          </ul>
+        ))}
+      </div>
+    </div>
+    <div>
+      <p class="ftr-h">Contacts</p>
+      <div class="ftr-ct">
+        <p>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#feb406" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>
+          <span>{SITE.phones.map((p, i) => <>{i > 0 && ' · '}<a href={telLink(p)}>{p}</a></>)}</span>
+        </p>
+        <p>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#feb406" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+          <span>{SITE.address.street}, {SITE.address.city}, {SITE.address.country}</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>

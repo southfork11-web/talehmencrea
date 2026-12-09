@@ -1,0 +1,90 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import data from '../../data/projects.json';
+import { SITE } from '../../data/site';
+
+export function getStaticPaths() {
+  return data.projects.map((p, i) => ({ params: { slug: p.slug }, props: { p, i } }));
+}
+
+const { p, i } = Astro.props;
+const T: Record<string, string> = data.types;
+const cats = p.types.map((k: string) => T[k]).join(' · ');
+const n = p.images.length;
+const countLabel = n > 1 ? `${n} visuels` : '1 visuel';
+const gallery = p.images.map((m, k) => ({ ...m, file: k === 0 && n === 1 ? m.src : m.min, loading: k < 2 ? 'eager' : 'lazy' }));
+// Projets proches : même type principal d'abord, puis les suivants dans l'ordre du portfolio
+const others = data.projects.filter((o) => o.slug !== p.slug);
+const related = [
+  ...others.filter((o) => o.types[0] === p.types[0]),
+  ...others.filter((o) => o.types[0] !== p.types[0] && o.types.some((t: string) => p.types.includes(t))),
+  ...others,
+].filter((o, k, arr) => arr.findIndex((x) => x.slug === o.slug) === k).slice(0, 4);
+
+const desc = (p.description ? p.description + ' ' : '') + `${p.title}, une réalisation Talehmen Créa (${cats.toLowerCase()}).`;
+const url = `${SITE.url}/realisations/${p.slug}/`;
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    name: p.title,
+    description: p.description || p.title,
+    url,
+    genre: cats,
+    creator: { '@id': SITE.url + '/#agence' },
+    ...(p.client ? { sourceOrganization: { '@type': 'Organization', name: p.client } } : {}),
+    image: p.images.map((m: any) => SITE.url + m.src),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: p.title, item: url },
+    ],
+  },
+];
+---
+<Base title={`${p.title} — ${cats}`} description={desc} image={p.images[0].src} active="realisations" jsonld={ld}>
+  <section class="hero-tex phero phero-sm" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><span>{p.title}</span></nav>
+      <p class="eyebrow tey late arm in">{cats}</p>
+      <Title tag="h1" cls="h1x h1p" late text={p.title} />
+      {p.client && <p class="pj-client">Client : {p.client}</p>}
+      {p.description && <p class="lead pj-desc">{p.description}</p>}
+      <p class="pj-n">{countLabel}</p>
+    </div>
+  </section>
+
+  <section class="wrap pj" aria-label="Visuels du projet">
+    <div class={n === 1 ? 'pj-gal pj-one' : 'pj-gal'} data-gal>
+      {gallery.map((m, k) => (
+        <figure class="pj-fig">
+          <a href={m.src} data-lb={k}><img src={m.file} alt={m.alt} width={m.w} height={m.h} loading={m.loading} decoding="async" /></a>
+          <figcaption>{m.label}</figcaption>
+        </figure>
+      ))}
+    </div>
+    <div class="pj-back"><a class="lx" href="/realisations/#projets"><i></i>Tous les projets</a></div>
+  </section>
+
+  <section class="allp pj-rel" aria-label="Autres projets">
+    <div class="wrap">
+      <Title cls="h2 h32" text="D'autres projets" hl="à découvrir" />
+      <div class="pgrid pgrid-4">
+        {related.map((o) => <ProjectCard p={o} i={0} types={T} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96">
+    <div class="wrap">
+      <CtaBand text="Un projet similaire ?" hl="Parlons-en." sub="Devis gratuit et sans engagement, réponse le jour même." primary="Demander un devis" />
+    </div>
+  </section>
+</Base>

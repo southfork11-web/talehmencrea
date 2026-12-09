@@ -1,0 +1,16 @@
+---
+interface Props { p: any; i: number; types: Record<string, string> }
+const { p, i, types } = Astro.props;
+const cover = p.images[0];
+---
+<a class="pfc" href={`/realisations/${p.slug}/`} data-i={i} data-ty={p.types.join(' ')} data-jd={p.jd ? '1' : '0'}>
+  <span class="pfi">
+    <img src={cover.min} alt={`${cover.label} — ${p.title}`} loading="lazy" decoding="async" width="640" height="800" />
+    {p.images.length > 1 && <span class="pfn">{p.images.length} visuels</span>}
+  </span>
+  <span class="pfm">
+    <span class="pfk">{types[p.types[0]]}</span>
+    <span class="pft">{p.title}</span>
+    {p.client && <span class="pfs">{p.client}</span>}
+  </span>
+</a>

@@ -1,0 +1,17 @@
+---
+// Encadré d'appel à l'action en bas de page
+import Title from './Title.astro';
+import { waLink } from '../data/site';
+interface Props { text: string; hl?: string; sub: string; primary: string; href?: string }
+const { text, hl = '', sub, primary, href = '/contact/' } = Astro.props;
+---
+<div class="cta-card">
+  <div class="cta-txt">
+    <Title cls="h2" text={text} hl={hl} />
+    <p>{sub}</p>
+  </div>
+  <div class="btns">
+    <a class="btn btn-y" href={href}>{primary}</a>
+    <a class="btn btn-o" href={waLink()}>WhatsApp</a>
+  </div>
+</div>

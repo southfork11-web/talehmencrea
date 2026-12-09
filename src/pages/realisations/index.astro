@@ -1,0 +1,168 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import data from '../../data/projects.json';
+
+const T: Record<string, string> = data.types;
+const all = data.projects;
+const bySlug = Object.fromEntries(all.map((p) => [p.slug, p]));
+
+// Carrousel du haut : [projet, rubrique, début du titre, mots en jaune]
+const slides: [string, string, string, string][] = [
+  ['challenge-camerounais-emsdetten-2026', 'Événementiel', 'Challenge Camerounais', 'Emsdetten 2026'],
+  ['logotype-jd-immobilier', 'Logos', 'Logotype', 'JD Immobilier'],
+  ['baby-love', 'Campagnes', 'Campagne', 'Baby Love'],
+  ['site-web-adi-cm', 'Sites web', 'Site web', 'adi.cm'],
+  ['lenova', 'Campagnes', 'Campagne', 'Lenova'],
+  ['logotype-caviste', 'Logos', 'Logotype', 'Caviste'],
+  ['conceptio', 'Identité visuelle', 'Identité', 'Conceptio'],
+  ['packaging-carla-gelato', 'Packaging', 'Packaging', 'Carla Gelato'],
+  ['miss-jd-cosmetics', 'Événementiel', 'Concours', 'Miss JD Cosmetics'],
+  ['agenda-adi-2021', 'Print', 'Agenda', 'ADI 2021'],
+  ['vipod', 'Signalétique', 'Banderoles', 'Groupe VIPOD'],
+  ['club-zanzibar', 'Logos', 'Logotype', 'Club Zanzibar'],
+  ['bantu-grill', 'Identité visuelle', 'Logo', 'Bantu Grill'],
+  ['affiche-concert-bekos', 'Affiches', 'Affiche concert', 'Bekos'],
+  ['site-web-decoevenemich', 'Sites web', 'Site web', 'decoevenemich.fr'],
+  ['logotype-quality-meat', 'Logos', 'Logotype', 'Quality Meat'],
+  ['roll-up-point-s', 'Print', 'Roll-up', 'Point S'],
+  ['logo-juice-house', 'Logos', 'Logo', 'Juice House'],
+  ['logotype-nty-architecture', 'Logos', 'Logotype', 'NTY Architecture'],
+  ['calendrier-fam-2023', 'Print', 'Calendrier', 'FAM 2023'],
+  ['logotype-le-bar-a-parfums', 'Logos', 'Logotype', 'Le Bar à Parfums'],
+];
+const N = slides.length;
+const H = [640, 540, 720, 600, 560, 680, 580];
+const cols = [[84, -10, 'up'], [76, -38, 'dn'], [90, -22, 'up']].map(([dur, delay, dir], c) => {
+  const idx = slides.map((_, i) => i).filter((i) => i % 3 === c);
+  const tiles = idx.map((i, j) => ({ i, h: H[(j + c * 2) % H.length], img: bySlug[slides[i][0]].images[0].min }));
+  return { dur, delay, dir, tiles: [...tiles, ...tiles] };
+});
+
+const keys = ['all', 'id', 'camp', 'evt', 'pack', 'merch', 'plv', 'edit', 'web'];
+const filters = keys.map((k) => ({ k, label: k === 'all' ? 'Tout' : T[k], n: all.filter((p) => k === 'all' || p.types.includes(k)).length }));
+const nImg = all.reduce((a, p) => a + p.images.length, 0);
+const nJd = all.filter((p) => p.jd).length;
+
+// Données du panneau de détail (lu par le script de la page)
+const panel = all.map((p) => ({
+  s: p.slug, t: p.title, c: p.client, d: p.description, ty: p.types, jd: p.jd,
+  im: p.images.slice(0, 8).map((m) => [m.src, m.min, m.label]), n: p.images.length,
+}));
+
+const panelJson = JSON.stringify({ types: T, p: panel }).replace(/</g, '\\u003c');
+
+const ld = [{
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Réalisations Talehmen Créa',
+  url: 'https://www.talehmencrea.com/realisations/',
+  hasPart: all.map((p) => ({ '@type': 'CreativeWork', name: p.title, url: `https://www.talehmencrea.com/realisations/${p.slug}/` })),
+}];
+---
+<Base title="Réalisations : logos, campagnes, sites web" description="Logos, identités visuelles, campagnes, packaging, signalétique et sites web : découvrez les réalisations de Talehmen Créa, agence de communication à Yaoundé." active="realisations" jsonld={ld}>
+  <section class="hero-tex phero" data-hero>
+    <div class="wrap">
+      <p class="eyebrow tey late arm in">Réalisations</p>
+      <Title tag="h1" cls="h1x" late text="Explorez les rendus qui ont émerveillé nos clients." hl="Et les leurs encore plus." />
+    </div>
+  </section>
+
+  <section aria-label="Portfolio" class="psb psb-real" data-car={N} data-car-ms="4800">
+    <div class="psbr" aria-hidden="true">
+      {cols.map((c) => (
+        <div class={`psbc w460 ${c.dir}`}>
+          <div class="psbt" style={`animation-duration: ${c.dur}s; animation-delay: ${c.delay}s`}>
+            {c.tiles.map((t) => <div class={t.i === 0 ? 'pst on' : 'pst'} data-c={t.i} style={`height: ${t.h}px`}><img src={t.img} alt="" loading="lazy" decoding="async" /></div>)}
+          </div>
+        </div>
+      ))}
+    </div>
+    <span class="psbx" aria-hidden="true"></span>
+    <p class="vtx" aria-hidden="true">L'agence de com' des petites marques qui voient très grand</p>
+    <div class="psb-cap wrap">
+      {slides.map(([slug, cat, text, hl], i) => (
+        <div class="pcap" data-cap={i} hidden={i > 0}>
+          <p class="subh tey late arm in">{cat}</p>
+          <Title tag="h3" cls="pcap-h pcap-xl" late br text={text} hl={hl} />
+          <div class="pcap-cta"><a class="lx" href={`/realisations/${slug}/`}><i></i>Voir le projet</a></div>
+        </div>
+      ))}
+      <div class="rp-nav">
+        <button type="button" class="tarw" aria-label="Projet précédent" data-step="-1">‹</button>
+        <span class="rp-num"><span data-num>01</span> / {N}</span>
+        <button type="button" class="tarw" aria-label="Projet suivant" data-step="1">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Études de cas" class="wrap cases">
+    <div class="cases-top">
+      <Title cls="h2 h32" text="Études de cas" />
+      <p>Le contexte, ce qu'on a fait, ce que ça a changé.</p>
+    </div>
+
+    <article class="case">
+      <div class="case-vis"><div class="case-bg" style="background: #073b39"><img src="/img/etudes/herve-bouagnimbeck-logo-signature.webp" alt="Logo signature Hervé Bouagnimbeck, Expert International" width="1000" height="420" loading="lazy" /></div></div>
+      <div class="case-txt">
+        <p class="eyebrow">Hervé Bouagnimbeck — Expert international</p>
+        <h3>Une identité <span class="hl">à la hauteur</span> de son expertise</h3>
+        <p class="case-p">Expert international en agriculture biologique, basé au Kongo-Central, Hervé avait besoin d'une image qui inspire confiance à ses partenaires, de Kinshasa à Bonn. Nous avons créé son identité, puis l'avons déployée partout où il prend la parole.</p>
+        <div class="tags"><span>Logo signature</span><span>Monogramme « B »</span><span>Charte graphique</span><span>Site web</span><span>Vidéo FR / EN / DE</span><span>Réseaux sociaux</span></div>
+        <div class="case-stats">
+          <div><p class="case-n">3 langues</p><p class="case-l">pour la vidéo de présentation</p></div>
+        </div>
+        <div class="case-links"><a href="https://www.hervebouagnimbeck.com" rel="noopener" target="_blank">Voir le site →</a></div>
+      </div>
+    </article>
+
+    <article class="case case-rev">
+      <div class="case-txt">
+        <p class="eyebrow">Logopic #001 — le biopic de vos logos</p>
+        <h3>Club Zanzibar : chronique d'une identité <span class="hl">minimaliste et captivante</span></h3>
+        <blockquote class="case-q"><p>« Et si vous conceviez notre nouvelle identité visuelle ? »</p><p class="case-qa">Serges B., président d'Akanga Art — Mvog-Ada, Yaoundé, un soir de Monday Jam, janvier 2023</p></blockquote>
+        <div class="case-keys">
+          <div><p class="ck-t">Le demi-cercle</p><p class="ck-p">Le club privé, ouvert sur invitation, et l'écoute.</p></div>
+          <div><p class="ck-t">Les trois cercles</p><p class="ck-p">L'accueil, et les arts littéraires, visuels et du spectacle.</p></div>
+          <div><p class="ck-t">Brun et orange</p><p class="ck-p">L'authenticité de la terre, l'énergie créative.</p></div>
+          <div><p class="ck-t">Des minuscules arrondies</p><p class="ck-p">Une typographie proche et chaleureuse.</p></div>
+        </div>
+      </div>
+      <div class="case-vis case-vis2">
+        <div class="case-bg" style="background: #4a2a17"><img class="case-round" src="/img/clients/club-zanzibar.webp" alt="Logo du Club Zanzibar" width="160" height="160" loading="lazy" /></div>
+        <div class="case-pal"><span>Palette</span><div><i title="Brun foncé" style="background: #4a2a17"></i><i title="Orange" style="background: #e9822a"></i></div></div>
+      </div>
+    </article>
+  </section>
+
+  <section aria-label="Tous les projets" class="allp" id="projets">
+    <div class="wrap">
+      <div class="allp-top">
+        <Title cls="h2 h32" text="Tous les projets" />
+        <p data-count>{all.length} projets · {nImg} visuels</p>
+      </div>
+      <div class="chips" role="group" aria-label="Filtrer par type de travail" data-filters>
+        {filters.map((f) => <button type="button" class={f.k === 'all' ? 'chip on' : 'chip'} aria-pressed={f.k === 'all' ? 'true' : 'false'} data-cat={f.k}>{f.label} <span class="chn">{f.n}</span></button>)}
+      </div>
+      <div class="chips chips-jd" data-jdrow>
+        <span class="chips-l">Client :</span>
+        <button type="button" class="chip on" aria-pressed="true" data-jdf="0">Tous les clients</button>
+        <button type="button" class="chip" aria-pressed="false" data-jdf="1">Univers JD Cosmetics <span class="chn">{nJd}</span></button>
+      </div>
+      <div data-panel></div>
+      <div class="pgrid" data-grid>
+        {all.map((p, i) => <ProjectCard p={p} i={i} types={T} />)}
+      </div>
+      <div class="ctr more2" data-more hidden><button type="button" class="btn btn-o">Afficher plus de projets</button></div>
+    </div>
+    <script is:inline type="application/json" id="pf-data" set:html={panelJson}></script>
+  </section>
+
+  <section class="sec96">
+    <div class="wrap">
+      <CtaBand text="Votre projet sera" hl="le prochain ?" sub="Envie de parler ? On vous répond le jour même." primary="Demander un devis" />
+    </div>
+  </section>
+</Base>

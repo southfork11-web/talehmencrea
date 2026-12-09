@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import Title from '../components/Title.astro';
+import { SITE, waLink, telLink } from '../data/site';
+
+const needs = [
+  ['identite', 'Identité visuelle', 'Logo, charte, supports imprimés'],
+  ['site', 'Site web', 'Vitrine, blog ou e-commerce'],
+  ['reseaux', 'Réseaux sociaux', 'Contenus, vidéos, community management'],
+  ['referencement', 'Référencement', 'Être trouvé sur Google'],
+  ['campagne', 'Campagne', 'Lancement, événement, publicité'],
+  ['strategie', 'Stratégie', 'Marque, digital, go-to-market'],
+];
+const goals = ['Lancer ma marque', 'Attirer plus de clients', 'Moderniser mon image', 'Vendre en ligne', 'Autre chose'];
+const whens = ['Urgent (moins de 2 semaines)', 'Dans le mois', 'Dans 1 à 3 mois', 'Je me renseigne'];
+const orgs = ['Indépendant·e', 'TPE / PME', 'Startup', 'Association / ONG', 'Grande entreprise'];
+const channels = ['WhatsApp', 'Appel', 'E-mail'];
+const endpoint = SITE.formEndpoint;
+---
+<Base title="Demander un devis gratuit" description="Parlez-nous de votre projet en 4 questions : identité visuelle, site web, réseaux sociaux, référencement. Devis gratuit, réponse le jour même, paiement échelonné." active="contact" pill={false}>
+  <section class="chero" data-hero>
+    <img class="chero-img" src="/img/contact-studio.webp" alt="" width="1400" height="587" fetchpriority="high" />
+    <div class="chero-grad"></div>
+    <div class="wrap chero-in">
+      <p class="eyebrow tey late arm in">Démarrer un projet</p>
+      <Title tag="h1" cls="h1x" late em text="Parlez-nous de votre projet." hl="Nous nous occupons du reste." />
+      <p class="sm chero-p">Devis gratuit · Réponse le jour même · Paiement échelonné · Allers-retours inclus</p>
+    </div>
+  </section>
+
+  <section class="wrap cwrap">
+    <form class="wiz" aria-label="Démarrer un projet" method="post" action={endpoint || undefined} data-wiz data-endpoint={endpoint} data-wa={SITE.whatsapp}>
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis — talehmencrea.com" />
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <div class="wiz-bar" data-bar>
+        <div class="wiz-bar-t"><span class="sm">Étape <span data-step-n>1</span> / 4</span><span class="sm" data-step-name>Votre besoin</span></div>
+        <div class="wiz-track"><div class="wiz-fill" data-fill></div></div>
+      </div>
+
+      <fieldset class="wstep" data-step="1">
+        <legend><Title cls="h2 wiz-h" late text="De quoi avez-vous besoin ?" /></legend>
+        <p class="p wiz-sub">Plusieurs choix possibles.</p>
+        <div class="wiz-grid">
+          {needs.map(([k, l, d]) => (
+            <label class="chip chip-big"><input type="checkbox" name="Besoins" value={l} data-need={k} checked={k === 'site'} /><span class="cb-l">{l}</span><span class="cb-d">{d}</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset class="wstep" data-step="2">
+        <legend><Title cls="h2 wiz-h" late text="Quel est votre objectif principal ?" /></legend>
+        <p class="p wiz-sub">Il oriente notre approche.</p>
+        <div class="wiz-grid">
+          {goals.map((g) => <label class="chip chip-mid"><input type="radio" name="Objectif" value={g} /><span>{g}</span></label>)}
+        </div>
+      </fieldset>
+
+      <fieldset class="wstep" data-step="3">
+        <legend><Title cls="h2 wiz-h" late text="Pour quand ?" /></legend>
+        <div class="wiz-row">
+          {whens.map((g) => <label class="chip"><input type="radio" name="Échéance" value={g} /><span>{g}</span></label>)}
+        </div>
+        <p class="wiz-h2" aria-hidden="true"><Title tag="span" cls="h2 wiz-h" late text="Vous êtes…" /></p>
+        <div class="wiz-row" role="group" aria-label="Vous êtes…">
+          {orgs.map((g) => <label class="chip"><input type="radio" name="Structure" value={g} /><span>{g}</span></label>)}
+        </div>
+      </fieldset>
+
+      <fieldset class="wstep" data-step="4">
+        <legend><Title cls="h2 wiz-h" late text="Comment vous joindre ?" /></legend>
+        <div class="wiz-fields">
+          <label class="fl">Nom et prénom<input type="text" name="Nom" placeholder="Votre nom" autocomplete="name" /></label>
+          <label class="fl">Entreprise ou projet<input type="text" name="Entreprise" placeholder="Nom de votre structure" autocomplete="organization" /></label>
+          <label class="fl">Téléphone / WhatsApp<input type="tel" name="Téléphone" placeholder="+237 6XX XX XX XX" autocomplete="tel" /></label>
+          <label class="fl">E-mail<input type="email" name="email" placeholder="vous@entreprise.cm" autocomplete="email" /></label>
+        </div>
+        <label class="fl fl-msg">Un mot sur votre projet (facultatif)<textarea name="Message" placeholder="Votre activité, vos idées, un site que vous aimez…"></textarea></label>
+        <p class="sm wiz-ch">Nous vous recontactons par</p>
+        <div class="wiz-row">
+          {channels.map((c) => <label class="chip"><input type="radio" name="Recontacter par" value={c} checked={c === 'WhatsApp'} /><span>{c}</span></label>)}
+        </div>
+        <p class="wiz-err" data-err role="alert" hidden></p>
+      </fieldset>
+
+      <div class="wiz-nav" data-nav>
+        <button type="button" class="btn" data-back hidden>Retour</button>
+        <span class="p wiz-note" data-note>Rien n'est envoyé avant la dernière étape.</span>
+        <button type="button" class="btn f" data-next>Continuer →</button>
+        <button type="submit" class="btn f" data-send>{endpoint ? 'Envoyer ma demande' : 'Envoyer ma demande sur WhatsApp'}</button>
+      </div>
+
+      <div class="wdone" data-done role="status" hidden>
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#feb406" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="11"></circle><path d="M7 12.5l3.2 3.2L17 9"></path></svg>
+        <h2 class="h2 wdone-h">Merci<span data-first></span>, <em>c'est bien reçu.</em></h2>
+        <p class="lead">Voici la suite.</p>
+        <ol class="wdone-list">
+          <li><span class="ac">01</span><p class="p">Nous vous contactons aujourd'hui, par <span data-ch>WhatsApp</span>.</p></li>
+          <li><span class="ac">02</span><p class="p">Un court échange pour bien comprendre votre marque.</p></li>
+          <li><span class="ac">03</span><p class="p">Votre devis détaillé, gratuit et sans engagement.</p></li>
+        </ol>
+        <div class="btns wdone-b">
+          <a class="btn f" href={waLink()} data-wa-link>Accélérer sur WhatsApp</a>
+          <a class="btn" href="/realisations/">Voir nos réalisations</a>
+          <button type="button" class="btn" data-restart>Recommencer</button>
+        </div>
+      </div>
+    </form>
+
+    <aside class="caside">
+      <div class="csum" aria-live="polite">
+        <p class="sm">Votre projet</p>
+        <div class="csum-g">
+          <div><p class="sm ls16">Besoins</p><p class="csum-v" data-sum="needs">Site web</p></div>
+          <div><p class="sm ls16">Objectif</p><p class="csum-v" data-sum="goal">—</p></div>
+          <div><p class="sm ls16">Échéance</p><p class="csum-v" data-sum="when">—</p></div>
+          <div class="csum-d"><p class="sm ls16">Délai de réalisation indicatif</p><p class="csum-v ac" data-sum="delay">20 à 60 jours pour le site</p></div>
+        </div>
+      </div>
+      <figure class="cquote">
+        <blockquote>« Depuis l'idée de création de nos entreprises, nous avons fait confiance à Talehmen Créa et nous avons toujours été satisfaits. »</blockquote>
+        <figcaption><span>Agnès Ngolle</span><span class="sm ls16">Be You – Bouagny Group</span></figcaption>
+      </figure>
+      <div>
+        <p class="sm cnow">Vous préférez parler tout de suite ?</p>
+        <p class="p cphones">{SITE.phones.map((p) => <a href={telLink(p)}>{p}</a>)}</p>
+        <a class="lk" href={waLink()}>Écrire sur WhatsApp</a>
+      </div>
+    </aside>
+  </section>
+
+  <section class="cteam">
+    <div class="wrap cteam-in">
+      <div class="cteam-p">
+        <div class="person"><img src="/img/equipe/thierry-obio.webp" alt="Thierry Obio" width="56" height="56" loading="lazy" /><div><p>Thierry Obio</p><p class="sm ls16">Graphic designer</p></div></div>
+        <div class="person"><img src="/img/equipe/galilee-zoa.webp" alt="Galilée Zoa" width="56" height="56" loading="lazy" /><div><p>Galilée Zoa</p><p class="sm ls16">Stratège marketing</p></div></div>
+      </div>
+      <p class="sm ls18">{SITE.address.street}, {SITE.address.city} — À votre écoute 7j/7</p>
+    </div>
+  </section>
+</Base>

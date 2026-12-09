@@ -1,0 +1,81 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Pill from '../components/Pill.astro';
+import { SITE } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  active?: string;
+  jsonld?: object[];
+  noindex?: boolean;
+  pill?: boolean;
+}
+const { title, description = SITE.description, image = '/og-talehmen-crea.jpg', active = '', jsonld = [], noindex = false, pill = true } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const fullTitle = title ? `${title} | Talehmen Créa` : "Talehmen Créa | L'agence de com' des petites marques qui voient très grand";
+const ogImage = new URL(image, SITE.url).href;
+const org = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  '@id': SITE.url + '/#agence',
+  name: SITE.name,
+  description: SITE.description,
+  url: SITE.url + '/',
+  logo: SITE.url + '/icon-512.png',
+  image: SITE.url + '/og-talehmen-crea.jpg',
+  telephone: SITE.phones[0].replace(/\s/g, ''),
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: SITE.address.street,
+    addressLocality: SITE.address.city,
+    addressCountry: SITE.address.countryCode,
+  },
+  areaServed: SITE.address.country,
+  knowsLanguage: 'fr',
+  sameAs: Object.values(SITE.socials).filter(Boolean),
+};
+const ld = [org, ...jsonld];
+const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Talehmen Créa" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0e0e0f" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" />
+    <script is:inline>document.documentElement.className = 'js';</script>
+    <script is:inline type="application/ld+json" set:html={ldJson}></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <Header active={active} />
+    <main id="contenu">
+      <slot />
+    </main>
+    <Footer />
+    {pill && <Pill />}
+    <script is:inline src="/js/site.js" defer></script>
+  </body>
+</html>

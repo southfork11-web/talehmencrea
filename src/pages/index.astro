@@ -1,0 +1,282 @@
+---
+import Base from '../layouts/Base.astro';
+import Title from '../components/Title.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { SITE } from '../data/site';
+import { TESTIMONIALS, TEASER, TEASER_COLS } from '../data/content';
+
+const socials = [
+  { href: SITE.socials.facebook, label: 'Facebook', short: 'fb' },
+  { href: SITE.socials.instagram, label: 'Instagram', short: 'ig' },
+  { href: SITE.socials.linkedin, label: 'LinkedIn', short: 'in' },
+].filter((s) => s.href);
+
+const services = [
+  { icon: '', kicker: 'Création', title: 'Liftez votre image pour toucher le cœur de vos cibles', text: "Chez nous, c'est la créativité qui mène la danse. Grâce à la puissance du design, du copywriting, du développement web et bien plus encore, mettez enfin votre entreprise en lumière. Notre mission ? Insuffler à votre marque pertinence et impact, avec style et panache.", link: 'Comment nos créatifs peuvent vous aider' },
+  { icon: '', kicker: 'Contenu', title: 'Des contenus qui vous apportent des clients ? Dites OUI, je le veux !', text: "Pour captiver et fidéliser votre audience cible, vous devez diffuser du contenu percutant de manière régulière sur les plateformes clés. C'est là que nous intervenons pour vous accompagner, de la publicité Facebook pour une visibilité accrue et faire plus des ventes, à l’acquisition LinkedIn pour nouer des partenariats B to B aux tendances TikTok ou YouTube pour vous aussi, faire le buzz.", link: 'Comment nos experts peuvent vous aider' },
+  { icon: '', kicker: 'Stratégie', title: 'Naviguez avec dextérité en eaux troubles concurrentielles', text: "Votre entreprise est-elle prête à embrasser l'avenir numérique ? Chaque jour, nos stratèges trouvent la meilleure manière de stimuler la croissance de votre marque — avec des outils innovants et une méthode de travail agile. Vos idées battent les cartes, c’est nous qui les jouons.", link: 'Comment nos stratèges peuvent vous aider' },
+];
+
+const stats = [
+  { n: 3, label: 'Collaborateurs', font: 'interview', icon: '' },
+  { n: 54, label: 'Clients Satisfaits', font: 'essential-set', icon: '' },
+  { n: 93, label: 'Visuels Réalisés', font: 'interview', icon: '' },
+  { n: 2500, label: 'Heures de Travail', font: 'web-design', icon: '' },
+];
+
+const starters = [
+  { besoin: 'identite', title: 'Créer ou refaire mon identité visuelle', text: 'Logo, charte graphique, cartes de visite, supports imprimés.', icon: '<path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><circle cx="11" cy="11" r="2"></circle>' },
+  { besoin: 'site', title: 'Lancer mon site web', text: 'Site vitrine ou e-commerce, pensé pour le mobile.', icon: '<rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path>' },
+  { besoin: 'reseaux', title: 'Booster mes réseaux sociaux', text: 'Ligne éditoriale, visuels, vidéos courtes, community management.', icon: '<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path>' },
+  { besoin: 'referencement', title: 'Être trouvé sur Google', text: "Mots-clés, articles optimisés, collecte d'e-mails.", icon: '<circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path>' },
+];
+
+// Mur d'images défilant au-dessus du dernier appel à l'action : [projet, largeur, hauteur, décalage]
+const wall: [string, number, number, number][] = [
+  ['logotype-jd-immobilier', 360, 440, 0], ['affiche-concert-bekos', 300, 380, 150], ['site-web-adi-cm', 420, 470, 40],
+  ['packaging-carla-gelato', 320, 400, 190], ['club-zanzibar', 380, 430, 70], ['roll-up-point-s', 300, 400, 210],
+  ['logo-juice-house', 400, 450, 20], ['agenda-adi-2021', 330, 390, 160], ['logotype-quality-meat', 360, 420, 60],
+  ['logotype-le-bar-a-parfums', 310, 380, 200], ['logotype-nty-architecture', 390, 460, 30], ['logotype-caviste', 320, 390, 170],
+];
+const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
+---
+<Base active="">
+  <section class="hero hero-tex" aria-label="Bannière" data-hero>
+    <img class="hero-fig" src="/img/gorille-garcon.webp" alt="Un jeune garçon en veste jaune pointe du doigt un gorille géant, qui lui répond du doigt" width="992" height="1000" fetchpriority="high" />
+    <div class="hero-in">
+      <p class="subh tey late arm in">Talehmen Créa</p>
+      <h1 class="hero-h1 ti late arm in"><span class="tw k0"><span>L’agence</span></span> <span class="tw k1"><span>de</span></span> <span class="tw k2"><span>com’</span></span> <span class="tw k3"><span>des</span></span> <span class="tw h k4"><span><span class="hl">petites</span></span></span> <span class="tw h k5"><span><span class="hl"><span class="sr">marques</span><span class="cyc" aria-hidden="true"><span class="cw" data-cw>marques</span><span class="cw cx" data-cw></span></span></span></span></span> <span class="tw k6"><span>qui</span></span> <span class="tw k7"><span>voient</span></span> <span class="tw h k8"><span><span class="hl">très</span></span></span> <span class="tw h k9"><span><span class="hl">grand</span>.</span></span></h1>
+      <div class="hero-cta"><a class="lx" href="/contact/"><i></i>Discutons de votre projet</a></div>
+    </div>
+    {socials.length > 0 && (
+      <div class="hero-soc"><div>{socials.map((s) => <a href={s.href} aria-label={s.label} rel="noopener" target="_blank">{s.short}</a>)}</div></div>
+    )}
+    <div class="hero-mouse" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section id="agence" class="wrap agence">
+    <div>
+      <p class="eyebrow tey" data-rv>Pourquoi Talehmen</p>
+      <Title cls="h2" text="À l'ère du digital, faire comme tout le monde, c'est être" hl="transparent." />
+    </div>
+    <div>
+      <p class="lead">Talehmen vous écoute, vous comprend et dit à vos clients tout haut ce que vous pensez tout bas. « Talehmen », en lémandé, signifie <strong class="w">« Lève-toi »</strong>.</p>
+      <ol class="pts">
+        <li><span class="ptn">1</span><p>On vous conseille et vous accompagne pas à pas dans votre stratégie digitale.</p></li>
+        <li><span class="ptn">2</span><p>On conçoit des supports — visuels et sites web — qui touchent le cœur de vos cibles.</p></li>
+        <li><span class="ptn">3</span><p>On crée du contenu sur vos réseaux qui convertit des inconnus en clients fidèles.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="expertises" class="hero-tex exp">
+    <Title cls="exp-h" text="Nous aidons les marques à grandir :" />
+    <div class="svcs">
+      {services.map((s) => (
+        <article class="svc">
+          <div class="svc-in">
+            <i class="wd" aria-hidden="true">{s.icon}</i>
+            <p class="svc-k">{s.kicker}</p>
+            <h3 class="svc-t">{s.title}</h3>
+            <span class="svc-l" aria-hidden="true"></span>
+            <p class="svc-p">{s.text}</p>
+            <a class="b2" href="/offres/">{s.link}</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section aria-label="Notre méthode" class="hero-tex mth" data-mth>
+    <div class="wrap mth-in">
+      <p class="eyebrow tey" data-rv>Notre méthode</p>
+      <Title cls="h2" style="max-width: 720px" text="Tout commence par une conversation et se termine par" hl="un sourire." />
+      <div class="mgrid" data-mgrid>
+        <svg class="msvg" aria-hidden="true" viewBox="0 0 1232 1260" preserveAspectRatio="none">
+          <path class="mtrack" d="M 20 300 H 1172 Q 1212 300 1212 340 V 590 Q 1212 630 1172 630 H 60 Q 20 630 20 670 V 940 Q 20 980 60 980 H 1212" pathLength="1000" stroke-dasharray="1.2 1.8" vector-effect="non-scaling-stroke"></path>
+          <path class="mline" d="M 20 300 H 1172 Q 1212 300 1212 340 V 590 Q 1212 630 1172 630 H 60 Q 20 630 20 670 V 940 Q 20 980 60 980 H 1212" pathLength="1000" stroke-width="2" stroke-dasharray="1000 1000" vector-effect="non-scaling-stroke"></path>
+          <path class="mhead" d="M 20 300 H 1172 Q 1212 300 1212 340 V 590 Q 1212 630 1172 630 H 60 Q 20 630 20 670 V 940 Q 20 980 60 980 H 1212" pathLength="1000" stroke-width="5" stroke-dasharray="12 2000" vector-effect="non-scaling-stroke"></path>
+          <circle class="mend2" cx="1212" cy="980" r="7" stroke-width="1.5"></circle>
+          <circle class="mend" cx="1212" cy="980" r="7"></circle>
+        </svg>
+        <div class="mst s1">
+          <div class="stage">
+            <div class="fig ma1">
+              <img class="bwi" src="/img/methode-1-on-discute.webp" alt="Le jeune garçon prend des notes dans un carnet, le gorille l'écoute attentivement" width="700" height="508" style="max-height: 235px" loading="lazy" />
+              <span class="colw" aria-hidden="true"><img src="/img/methode-1-on-discute.webp" alt="" loading="lazy" /></span>
+              <span class="dk bub" aria-hidden="true" style="left: -19%; top: 30%"><i></i><i></i><i></i></span>
+            </div>
+            <span class="flr" aria-hidden="true"></span>
+          </div>
+          <div class="mbody">
+            <h3 class="mhd"><span class="mnum">01.</span><span class="mtt">On discute</span></h3>
+            <p class="mtx">Un appel ou un message WhatsApp suffit pour démarrer. On vous écoute parler de votre marque, de vos clients et de vos ambitions, puis on vous envoie <strong>un devis gratuit et sans engagement, le jour même</strong>.</p>
+          </div>
+        </div>
+        <div class="mst s2">
+          <div class="stage">
+            <div class="fig ma2">
+              <img class="bwi" src="/img/methode-2-brief.webp" alt="Le gorille soulève des haltères pendant que le jeune garçon le chronomètre, sifflet à la bouche" width="700" height="572" style="max-height: 250px" loading="lazy" />
+              <span class="colw" aria-hidden="true"><img src="/img/methode-2-brief.webp" alt="" loading="lazy" /></span>
+              <span class="dk wh" aria-hidden="true" style="right: 24%; top: 45%"><i></i><i></i><i></i></span>
+            </div>
+            <span class="flr" aria-hidden="true"></span>
+          </div>
+          <div class="mbody">
+            <h3 class="mhd"><span class="mnum">02.</span><span class="mtt">Brief et échéancier</span></h3>
+            <p class="mtx">Ensemble, on fixe le brief : ce qu'il faut créer, pour qui et avec quel message. On s'accorde sur <strong>un planning clair</strong> et sur <strong>un échéancier de paiement</strong> adapté à votre budget.</p>
+          </div>
+        </div>
+        <div class="mst s3">
+          <div class="stage">
+            <div class="fig ma3">
+              <img class="bwi" src="/img/methode-3-creation.webp" alt="Le gorille rugit derrière le jeune garçon, poings serrés" width="522" height="700" style="max-height: 290px" loading="lazy" />
+              <span class="colw" aria-hidden="true"><img src="/img/methode-3-creation.webp" alt="" loading="lazy" /></span>
+              <svg class="dk rr" aria-hidden="true" viewBox="0 0 44 64" style="left: 73%; top: 9%; width: 44px; height: 64px"><path d="M6 14 Q16 32 6 50"></path><path d="M17 7 Q31 32 17 57"></path><path d="M28 0 Q46 32 28 64"></path></svg>
+              <svg class="dk rr" aria-hidden="true" viewBox="0 0 44 64" style="left: 10%; top: 9%; width: 44px; height: 64px; scale: -1 1"><path d="M6 14 Q16 32 6 50"></path><path d="M17 7 Q31 32 17 57"></path><path d="M28 0 Q46 32 28 64"></path></svg>
+            </div>
+            <span class="flr" aria-hidden="true"></span>
+          </div>
+          <div class="mbody">
+            <h3 class="mhd"><span class="mnum">03.</span><span class="mtt">On crée avec vous</span></h3>
+            <p class="mtx">Nos créatifs vous présentent leurs premières pistes, puis on avance ensemble. <strong>Plusieurs allers-retours sont prévus</strong> pour ajuster chaque détail : c'est en co-créant avec vous que la magie opère.</p>
+          </div>
+        </div>
+        <div class="mst s4">
+          <div class="stage">
+            <div class="fig ma4">
+              <img class="bwi" src="/img/methode-4-livraison.webp" alt="Assis sur l'épaule du gorille, le jeune garçon célèbre la victoire les bras levés" width="566" height="700" style="max-height: 290px" loading="lazy" />
+              <span class="colw" aria-hidden="true"><img src="/img/methode-4-livraison.webp" alt="" loading="lazy" /></span>
+              <span class="dk cf" aria-hidden="true" style="left: 54%; top: 6%"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <span class="flr" aria-hidden="true"></span>
+          </div>
+          <div class="mbody">
+            <h3 class="mhd"><span class="mnum">04.</span><span class="mtt">On livre</span></h3>
+            <p class="mtx">Vous recevez vos créations prêtes à l'emploi, <strong>dans les délais annoncés</strong> : de 3 à 15 jours pour un visuel, de 20 à 60 jours pour un site web. Il ne vous reste plus qu'à sourire.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Nos travaux" class="hero-tex travaux">
+    <div class="ctr wrap">
+      <p class="subh tey" data-rv>Pardon, vous vouliez voir nos derniers travaux ?</p>
+      <Title cls="h48" text="Il suffisait de" hl="demander" />
+    </div>
+    <div class="psb psb-home" data-car="6" data-car-ms="5200">
+      <div class="psbr" aria-hidden="true">
+        {TEASER_COLS.map((c) => (
+          <div class={`psbc ${c.dir}`}>
+            <div class="psbt" style={`animation-duration: ${c.dur}s; animation-delay: ${c.delay}s`}>
+              {[...c.tiles, ...c.tiles].map(([i, h]) => (
+                <div class={i === 0 ? 'pst on' : 'pst'} data-c={i} style={`height: ${h}px`}><img src={TEASER[i].img} alt="" loading="lazy" decoding="async" /></div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <span class="psbx" aria-hidden="true"></span>
+      <p class="vtx" aria-hidden="true">L'agence de com' des petites marques qui voient très grand</p>
+      <div class="psb-cap wrap">
+        {TEASER.map((t, i) => (
+          <div class="pcap" data-cap={i} hidden={i > 0}>
+            <p class="subh tey late arm in">{t.cat}</p>
+            <Title tag="h3" cls="pcap-h" late br text={t.text} hl={t.hl} />
+            <p class="pcap-p">{t.desc}</p>
+            <div class="pcap-cta"><a class="lx" href={t.href}><i></i>Voir le projet</a></div>
+          </div>
+        ))}
+        <div class="dots" role="group" aria-label="Choisir un projet">
+          {TEASER.map((t, i) => (
+            <button type="button" class={i === 0 ? 'dot on' : 'dot'} data-go={i} aria-label={`Projet ${i + 1} : ${t.text} ${t.hl}`}><span></span></button>
+          ))}
+        </div>
+      </div>
+    </div>
+    <div class="ctr more"><a class="lx" href="/realisations/"><i></i>Voir tout le portfolio</a></div>
+    <div class="stats-band cntw" aria-label="Chiffres" data-rv>
+      <div class="wrap stats">
+        {stats.map((s, i) => (
+          <div class="stat">
+            <i class="nbi" aria-hidden="true" style={`font-family: '${s.font}'`}>{s.icon}</i>
+            <span class="stat-sep" aria-hidden="true"></span>
+            <div>
+              <p class="stat-n"><span class="sr">{s.n}</span><span class={`cnt c${i + 1}`} aria-hidden="true"></span></p>
+              <p class="stat-l">{s.label}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec go">
+    <div class="go-top">
+      <div class="go-head">
+        <p class="eyebrow tey" data-rv>Démarrer un projet</p>
+        <Title cls="h2" text="Par quoi" hl="on commence ?" />
+        <p class="lead">Choisissez votre besoin : en 2 minutes, vous recevez un devis personnalisé et gratuit.</p>
+      </div>
+      <a class="go-link" href="/offres/">Voir le détail de nos offres →</a>
+    </div>
+    <div class="go-grid">
+      {starters.map((s) => (
+        <a class="go-card" href={`/contact/?besoin=${s.besoin}`}>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#feb406" stroke-width="1.5" aria-hidden="true" set:html={s.icon}></svg>
+          <span class="go-t">{s.title}</span>
+          <span class="go-p">{s.text}</span>
+          <span class="go-c">C'est parti →</span>
+        </a>
+      ))}
+    </div>
+    <div class="go-box">
+      <p><strong>Pas encore sûr de ce qu'il vous faut ?</strong> <span>Répondez à 4 questions, on vous conseille gratuitement.</span></p>
+      <a class="btn btn-y" href="/contact/">Faire le point en 2 minutes</a>
+    </div>
+  </section>
+
+  <section aria-label="Témoignages" class="hero-tex testi">
+    <div class="wrap ctr">
+      <p class="testi-ey tey" data-rv>Ces avis clients n'ont pas été extorqués sous la menace d'une arme à feu.</p>
+      <Title cls="h48" letters text="Témoignages" />
+      <span class="tln" data-rv aria-hidden="true"></span>
+      <div class="testi-nav">
+        <button type="button" class="tarw" aria-label="Témoignage précédent" data-t="-1">‹</button>
+        <div class="testi-imgs">
+          {TESTIMONIALS.map((t, i) => <img src={t.img} alt={t.alt} width="96" height="96" hidden={i > 0} data-ti={i} />)}
+        </div>
+        <button type="button" class="tarw" aria-label="Témoignage suivant" data-t="1">›</button>
+      </div>
+      <div class="testi-box" aria-live="polite">
+        <svg width="34" height="26" viewBox="0 0 34 26" aria-hidden="true" class="testi-q"><path d="M8 0h9L9 26H0z M25 0h9l-8 26h-9z" fill="#feb406"></path></svg>
+        {TESTIMONIALS.map((t, i) => (
+          <figure class="testi-f" data-tq={i} hidden={i > 0}>
+            <blockquote>{t.paras.map((p) => <p>{p}</p>)}</blockquote>
+            <figcaption><span class="testi-n">{t.name}</span><span class="testi-p">{t.post}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+      <div role="group" aria-label="Ils nous font confiance" class="mq lg logos">
+        <div class="mqt">
+          {logos.map((l) => <img src={l.img} alt={l.alt} width="86" height="86" loading="lazy" />)}
+          <span aria-hidden="true">{[0, 1, 2].map(() => logos.map((l) => <img src={l.img} alt="" width="86" height="86" loading="lazy" />))}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Travaillons ensemble" class="cta-sec">
+    <div class="mq wall" aria-hidden="true">
+      <div class="mqt">
+        {[...wall, ...wall].map(([slug, w, h, m]) => (
+          <img src={`/portfolio/${slug}/min/${slug}.webp`} alt="" loading="lazy" decoding="async" style={`width: ${w}px; height: ${h}px; margin-top: ${m}px`} />
+        ))}
+      </div>
+    </div>
+    <div class="wrap">
+      <CtaBand text="Imaginez tout ce qu'on peut faire" hl="ensemble…" sub="Sans arrière-pensées, bien sûr. Parlez-nous de votre projet." primary="Démarrer mon projet" />
+    </div>
+  </section>
+</Base>

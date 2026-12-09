@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import Title from '../components/Title.astro';
+import CtaBand from '../components/CtaBand.astro';
+
+const packs = [
+  { name: 'Graphisme', time: '3–15', unit: 'jours', pos: 'center', items: ['Charte graphique complète', 'Logo', 'Carte de visite', '1 flyer'], besoin: 'identite' },
+  { name: 'Site web vitrine', time: '20–60', unit: 'jours', pos: '30% 20%', hot: true, items: ['Nom de domaine (.cm, .com…)', 'Hébergement sécurisé 1 an', 'Maquette web et mobile', 'Conception du site', "Guide d'utilisation"], besoin: 'site' },
+  { name: 'Création de contenu', time: '30', unit: 'jours', pos: '70% 60%', items: ['3 profils professionnels gérés', 'Ligne éditoriale par réseau', '15 visuels', '3 vidéos courtes', 'Planification sur 30 jours', 'Community management'], besoin: 'reseaux' },
+  { name: 'Référencement web', time: 'Sur mesure', unit: '', pos: '40% 85%', small: true, items: ['Mots-clés pertinents identifiés', '6 articles (env. 3 000 mots)', '2 PDF à télécharger', "Formulaire de collecte d'e-mails"], besoin: 'referencement' },
+];
+
+const promises = [
+  { title: 'Approche orientée client', text: 'On écoute avant de créer.', icon: '<circle cx="9" cy="8" r="4"></circle><path d="M2 21v-1a6 6 0 0 1 12 0v1M16 4a4 4 0 0 1 0 8M22 21v-1a6 6 0 0 0-4-5.6"></path>' },
+  { title: 'Devis gratuit', text: 'Sans engagement, avec paiement échelonné possible.', icon: '<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"></path><circle cx="7" cy="7" r="1.5"></circle>' },
+  { title: 'Fiabilité et confiance', text: 'Des délais annoncés et tenus.', icon: '<path d="M12 21s-8-4.5-8-11V5l8-3 8 3v5c0 6.5-8 11-8 11z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path>' },
+  { title: 'Créativité et différenciation', text: 'Pour ne plus jamais être transparent.', icon: '<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>' },
+];
+
+const faq = [
+  ['Combien coûte un projet ?', 'Chaque marque est différente. Dites-nous ce dont vous avez besoin en 2 minutes : on vous envoie un devis clair, gratuit et sans engagement. Paiement échelonné possible.'],
+  ["Comment se déroule le démarrage d'un projet ?", "Nous échangeons pour convenir d'un brief selon vos besoins (visuels, site web…) et d'un échéancier de paiement."],
+  ['Quels sont les délais pour un visuel ?', 'Selon la taille, les éléments originaux à produire (photographie) et la campagne : de 3 à 15 jours.'],
+  ['Combien de temps pour livrer mon site web ?', 'Site vitrine, blog ou e-commerce : le cahier des charges fixe des délais précis, généralement de 20 à 60 jours.'],
+  ['Le rendu peut-il être modifié ?', "Oui. Notre process intègre plusieurs rounds de modifications : c'est en co-créant avec vous que la magie opère."],
+  ['Comment vous contacter ?', 'Par téléphone ou WhatsApp au +237 620 66 66 95, ou via la page Contact.'],
+  ['Et en attendant la livraison, je fais quoi ?', "Vous vous offrez un plat d'eru, d'okok sucré ou de njapchè, et vous vous relaxez. On s'occupe du reste."],
+];
+const ld = [{
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+}];
+---
+<Base title="Nos offres : graphisme, site web, contenus, référencement" description="Graphisme en 3 à 15 jours, site web vitrine en 20 à 60 jours, création de contenu sur 30 jours, référencement : choisissez une offre et recevez un devis gratuit le jour même." active="offres" jsonld={ld}>
+  <section class="hero-tex phero ctr" data-hero>
+    <div class="wrap">
+      <p class="eyebrow tey late arm in">Nos offres</p>
+      <Title tag="h1" cls="h1x h1c" late text="Assumons ensemble des idées audacieuses" hl="pour grandir." />
+      <p class="phero-p">Chaque projet est unique, votre devis aussi. Choisissez une offre, répondez à 4 questions : on vous répond le jour même.</p>
+    </div>
+  </section>
+
+  <section aria-label="Packs" class="hero-tex packs">
+    <div class="ctr">
+      <p class="subh tey" data-rv>Combien de temps ?</p>
+      <Title cls="h48" text="Nos" hl="packs" />
+    </div>
+    <div class="pll-wrap" data-packs>
+      <button type="button" class="tarw pll-arw pll-l" aria-label="Pack précédent" data-po="1">‹</button>
+      <div class="pll">
+        {packs.map((p, k) => (
+          <div class={p.hot ? 'plc hot' : 'plc'} data-pk={k} style={`order: ${k}`}>
+            <div class="plt hero-tex" style={`background-position: ${p.pos}`}>
+              {p.hot && <div class="stk" aria-hidden="true"><span><span>Populaire</span></span></div>}
+              <h3 class="plh">{p.name}</h3>
+              <p class={p.small ? 'plp sm' : 'plp'}>{p.time}{p.unit && <span class="cur">{p.unit}</span>}</p>
+            </div>
+            <div class="plo">{p.items.map((it) => <p>{it}</p>)}</div>
+            <div class="plb"><a class="b2" href={`/contact/?besoin=${p.besoin}`}>Obtenir mon devis</a></div>
+          </div>
+        ))}
+      </div>
+      <button type="button" class="tarw pll-arw pll-r" aria-label="Pack suivant" data-po="-1">›</button>
+    </div>
+    <div class="pll-box">
+      <div><p class="pll-bt">Un projet qui ne rentre dans aucune case ?</p><p class="pll-bp">Campagne, packaging, site e-commerce, stratégie… On vous fait un devis sur mesure.</p></div>
+      <a class="lx" href="/contact/"><i></i>Demander un devis sur mesure</a>
+    </div>
+  </section>
+
+  <section class="promises">
+    <div class="wrap">
+      <p class="eyebrow tey" data-rv>Vous êtes entre de bonnes mains</p>
+      <Title cls="h2" style="max-width: 760px" text="Nos engagements" />
+      <div class="pr-grid">
+        {promises.map((p) => (
+          <div class="pr-card">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#feb406" stroke-width="1.5" aria-hidden="true" set:html={p.icon}></svg>
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Questions fréquentes" class="faq">
+    <p class="eyebrow tey ctr" data-rv>F.A.Q.</p>
+    <Title cls="h2 ctr faq-h" text="Vos questions, nos réponses" />
+    <div class="faq-list">
+      {faq.map(([q, a], k) => (
+        <details open={k === 0}>
+          <summary>{q}<span aria-hidden="true">+</span></summary>
+          <p>{a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Vous hésitez entre deux packs ?" sub="Répondez à 4 questions : on vous conseille gratuitement." primary="Démarrer mon projet" />
+    </div>
+  </section>
+</Base>
