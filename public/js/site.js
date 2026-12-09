@@ -111,7 +111,101 @@
     }
   }
 
-  /* ---------- mosaïques défilantes avec légende (accueil + réalisations) ---------- */
+  /* ---------- accueil : mosaïque « Il suffisait de demander » ----------
+     Tous les projets défilent dans un ordre aléatoire. À chaque changement, on choisit un visuel
+     réellement visible à l'écran : il passe en couleur au moment où son titre apparaît. */
+  var mos = $('[data-mosaic]'), mdata = $('#mosaic-data');
+  if (mos && mdata) {
+    var M = JSON.parse(mdata.textContent), mt = $$('.pst', mos);
+    var shuffle = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+    var perm = shuffle(M.map(function (_, i) { return i; }));
+    mt.forEach(function (t) { var k = perm[+t.getAttribute('data-c')]; t.setAttribute('data-c', k); $('img', t).src = M[k].img; });
+    var capM = $('[data-mcap]', mos), catM = $('[data-mcat]', mos), titM = $('[data-mtitle]', mos), desM = $('[data-mdesc]', mos), lnkM = $('[data-mlink]', mos), numM = $('[data-mnum]', mos);
+    var queue = shuffle(M.map(function (_, i) { return i; })), hist = [], hpos = -1, curM = -1, tmr = null, swap = null;
+    var escH = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+    var titleHtml = function (text, hl) {
+      var k = 0, w = function (s) { return s.trim() ? s.trim().split(/\s+/) : []; };
+      var a = w(text).map(function (x) { return '<span class="tw k' + (k++) + '"><span>' + escH(x) + '</span></span>'; });
+      var b = w(hl).map(function (x) { return '<span class="tw h k' + (k++) + '"><span><span class="hl">' + escH(x) + '</span></span></span>'; });
+      return a.join(' ') + '<br>' + b.join(' ');
+    };
+    // part visible d'un visuel (0 à 1) dans la zone de la mosaïque à l'écran, éventuellement après un décalage vertical
+    var seen = function (q, r, dy) {
+      var top = Math.max(r.top, 0), bot = Math.min(r.bottom, window.innerHeight);
+      var h = Math.max(0, Math.min(q.bottom + dy, bot) - Math.max(q.top + dy, top)) / q.height;
+      var w = Math.max(0, Math.min(q.right, window.innerWidth) - Math.max(q.left, 0)) / q.width;
+      return h * w;
+    };
+    // niveau 2 : bien visible maintenant et encore visible quand la colonne aura défilé ;
+    // niveau 1 : bien visible ; niveau 0 : en partie visible. Dans les niveaux 1 et 2, le visuel est à l'écart du texte.
+    var visibleTiles = function (level) {
+      var r = mos.getBoundingClientRect();
+      if (Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0) < 220) return [];
+      var narrow = mobile(), drift = 170;
+      return mt.filter(function (t) {
+        var q = t.getBoundingClientRect(), dn = t.parentNode.parentNode.classList.contains('dn');
+        if (!level) return seen(q, r, 0) >= 0.6;
+        if (seen(q, r, 0) < (level === 2 ? 0.85 : 0.7)) return false;
+        if (level === 2 && seen(q, r, dn ? drift : -drift) < 0.6) return false;
+        if (!narrow && (q.left + q.right) / 2 < r.left + r.width * 0.5) return false;
+        if (narrow && (q.top + q.bottom) / 2 > r.top + r.height * (level === 2 ? 0.42 : 0.55)) return false;
+        return true;
+      });
+    };
+    var tileFor = function (item) {
+      var c = visibleTiles(2).concat(visibleTiles(1), visibleTiles(0)).filter(function (t) { return +t.getAttribute('data-c') === item; });
+      return c[0] || null;
+    };
+    var showM = function (item, tile) {
+      curM = item;
+      capM.classList.add('out');
+      $$('.pst.on', mos).forEach(function (x) { x.classList.remove('on'); });
+      clearTimeout(swap);
+      swap = setTimeout(function () {
+        var m = M[item];
+        catM.textContent = m.cat;
+        titM.innerHTML = titleHtml(m.text, m.hl);
+        titM.classList.toggle('pcap-long', (m.text + m.hl).length > 34);
+        desM.textContent = m.desc || ''; desM.hidden = !m.desc;
+        lnkM.href = m.href;
+        numM.textContent = String((hpos % M.length) + 1).padStart(2, '0');
+        [catM, titM].forEach(function (el) { el.classList.remove('late', 'arm', 'in'); void el.offsetWidth; el.classList.add('arm', 'in'); });
+        capM.classList.remove('out');
+        if (tile) tile.classList.add('on');
+        else mt.forEach(function (t) { if (+t.getAttribute('data-c') === item) t.classList.add('on'); });
+      }, 360);
+    };
+    var record = function (item) { hist = hist.slice(0, hpos + 1); hist.push(item); hpos = hist.length - 1; var qi = queue.indexOf(item); if (qi >= 0) queue.splice(qi, 1); if (!queue.length) queue = shuffle(M.map(function (_, i) { return i; }).filter(function (i) { return i !== item; })); };
+    var nextM = function () {
+      var pool = visibleTiles(2); if (!pool.length) pool = visibleTiles(1); if (!pool.length) pool = visibleTiles(0);
+      if (!pool.length) return false;
+      var by = {};
+      pool.forEach(function (t) { var k = +t.getAttribute('data-c'); if (k !== curM && !by[k]) by[k] = t; });
+      var item = -1;
+      for (var i = 0; i < queue.length; i++) if (by[queue[i]]) { item = queue[i]; break; }
+      if (item < 0) { var keys = Object.keys(by); if (!keys.length) return false; item = +keys[Math.floor(Math.random() * keys.length)]; }
+      record(item); showM(item, by[item]);
+      return true;
+    };
+    var startM = function () { clearInterval(tmr); if (!reduce) tmr = setInterval(nextM, 5200); };
+    $$('[data-mstep]', mos).forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (+b.getAttribute('data-mstep') < 0) { if (hpos > 0) { hpos--; showM(hist[hpos], tileFor(hist[hpos])); } }
+        else if (hpos < hist.length - 1) { hpos++; showM(hist[hpos], tileFor(hist[hpos])); }
+        else nextM();
+        startM();
+      });
+    });
+    mt.forEach(function (t) { t.addEventListener('click', function () { var k = +t.getAttribute('data-c'); if (k === curM) return; record(k); showM(k, t); startM(); }); });
+    if (hasIO) {
+      var ioM = new IntersectionObserver(function (es) {
+        if (es[es.length - 1].intersectionRatio >= 0.3 && nextM()) { ioM.disconnect(); startM(); }
+      }, { threshold: [0, 0.3, 0.6] });
+      ioM.observe(mos);
+    } else { nextM(); startM(); }
+  }
+
+  /* ---------- réalisations : mosaïque défilante avec légende ---------- */
   $$('[data-car]').forEach(function (car) {
     var n = +car.getAttribute('data-car'), every = +car.getAttribute('data-car-ms') || 5000, cur = 0, timer = null;
     var caps = $$('[data-cap]', car), tiles = $$('[data-c]', car), dots = $$('[data-go]', car), num = $('[data-num]', car);
@@ -206,7 +300,7 @@
         var chn = $('.chn', b); if (chn) chn.textContent = cnt;
       });
       $$('[data-jdf]').forEach(function (b) { var on = (b.getAttribute('data-jdf') === '1') === st.jd; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-      if (moreBox) { moreBox.hidden = m.length <= st.lim; if (moreBtn) moreBtn.textContent = 'Afficher plus de projets (' + (m.length - st.lim) + ')'; }
+      if (moreBox) { moreBox.hidden = m.length <= st.lim; var ml = $('[data-more-l]', moreBox); if (ml) ml.textContent = 'Afficher plus de projets (' + (m.length - st.lim) + ')'; }
       renderPanel();
     };
     var renderPanel = function () {
@@ -226,7 +320,7 @@
             '<p class="pfx-l">' + esc(cur[2]) + ' <span>— ' + (k + 1) + ' / ' + p.im.length + '</span></p>' +
             (multi ? '<div class="pfg">' + p.im.map(function (m, j) { return '<button type="button" class="pth' + (j === k ? ' on' : '') + '" aria-label="' + esc(m[2]) + '" data-th="' + j + '"><img src="' + esc(m[1]) + '" alt=""></button>'; }).join('') + '</div>' : '') +
             (p.n > p.im.length ? '<p class="pfx-m">Une sélection de ' + p.im.length + ' visuels sur ' + p.n + ' réalisés pour ce projet.</p>' : '') +
-            '<div class="pfx-a"><a class="btn btn-y" href="/contact/">Un projet similaire ? Parlons-en</a><a class="lk" href="' + url + '">Voir la page du projet</a></div>' +
+            '<div class="pfx-a"><a class="lx" href="/contact/"><i></i>Un projet similaire ? Parlons-en</a><a class="lk" href="' + url + '">Voir la page du projet</a></div>' +
           '</div>' +
         '</div>';
     };
@@ -285,8 +379,10 @@
       if (val('Structure')) lines.push('Structure : ' + val('Structure') + (wiz.elements['Entreprise'].value ? ' (' + wiz.elements['Entreprise'].value.trim() + ')' : '') + '.');
       if (wiz.elements['Message'].value.trim()) lines.push(wiz.elements['Message'].value.trim());
       var ph = wiz.elements['Téléphone'].value.trim(), em = wiz.elements['email'].value.trim();
-      if (ph || em) var chv = val('Recontacter par') || 'WhatsApp';
+      if (ph || em) {
+        var chv = val('Recontacter par') || 'WhatsApp';
         lines.push('Me recontacter par ' + (chv === 'Appel' ? 'téléphone' : chv === 'E-mail' ? 'e-mail' : 'WhatsApp') + ' : ' + [ph, em].filter(Boolean).join(' · '));
+      }
       return lines.join('\n');
     };
     var waHref = function () { return 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(message()); };
@@ -325,13 +421,13 @@
       if (!ph && !em) { fail('Laissez-nous un numéro de téléphone ou une adresse e-mail pour vous répondre.'); wiz.elements['Téléphone'].focus(); return; }
       if (wiz.elements['_gotcha'].value) return;
       if (!endpoint) { window.open(waHref(), '_blank', 'noopener'); showDone(); return; }
-      bSend.disabled = true; bSend.textContent = 'Envoi en cours…';
+      var sendL = $('[data-send-l]', bSend); bSend.disabled = true; sendL.textContent = 'Envoi en cours…';
       var fd = new FormData(wiz);
       fd.set('Besoins', needsSel().join(', '));
       fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); showDone(); })
         .catch(function () { fail('L’envoi n’a pas abouti. Réessayez dans un instant, ou <a class="lk" href="' + waHref() + '" target="_blank" rel="noopener">envoyez votre demande sur WhatsApp</a>.'); })
-        .then(function () { bSend.disabled = false; bSend.textContent = 'Envoyer ma demande'; });
+        .then(function () { bSend.disabled = false; sendL.textContent = 'Envoyer ma demande'; });
     });
     syncChips(); summary(); show(1);
   }
