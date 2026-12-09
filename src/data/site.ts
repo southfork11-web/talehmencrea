@@ -5,7 +5,7 @@ export const SITE = {
   url: 'https://www.talehmencrea.com',
   tagline: "L'agence de com' des petites marques qui voient très grand.",
   description:
-    "Talehmen Créa, agence de communication à Yaoundé : identité visuelle, sites web, réseaux sociaux et stratégie pour les petites marques qui voient très grand. Devis gratuit, réponse le jour même.",
+    "Agence de communication à Yaoundé : identité visuelle, sites web, réseaux sociaux, stratégie. Pour les « petites » marques qui voient très grand. Devis gratuit.",
   phones: ['+237 620 66 66 95', '+237 655 11 55 13'],
   // Numéro WhatsApp, au format international sans « + » ni espaces
   whatsapp: '237655115513',

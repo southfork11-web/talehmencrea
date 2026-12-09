@@ -16,7 +16,8 @@ interface Props {
 }
 const { title, description = SITE.description, image = '/og-talehmen-crea.jpg', active = '', jsonld = [], noindex = false, pill = true } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const fullTitle = title ? `${title} | Talehmen Créa` : "Talehmen Créa | L'agence de com' des petites marques qui voient très grand";
+const fullTitle = title ? `${title} | Talehmen Créa` : 'Agence de communication à Yaoundé | Talehmen Créa';
+const isHome = Astro.url.pathname === '/';
 const ogImage = new URL(image, SITE.url).href;
 const org = {
   '@context': 'https://schema.org',
@@ -28,17 +29,35 @@ const org = {
   logo: SITE.url + '/icon-512.png',
   image: SITE.url + '/og-talehmen-crea.jpg',
   telephone: SITE.phones[0].replace(/\s/g, ''),
+  contactPoint: [{ '@type': 'ContactPoint', telephone: '+' + SITE.whatsapp, contactType: 'customer service', availableLanguage: 'French' }],
   address: {
     '@type': 'PostalAddress',
     streetAddress: SITE.address.street,
     addressLocality: SITE.address.city,
+    addressRegion: 'Centre',
     addressCountry: SITE.address.countryCode,
   },
-  areaServed: SITE.address.country,
+  areaServed: [
+    { '@type': 'City', name: SITE.address.city },
+    { '@type': 'Country', name: SITE.address.country },
+  ],
+  slogan: SITE.tagline,
+  knowsAbout: ['Identité visuelle', 'Création de logo', 'Charte graphique', 'Création de site web', 'Réseaux sociaux', 'Community management', 'Référencement', 'Packaging', 'Campagnes publicitaires', 'Événementiel', 'Stratégie de communication'],
   knowsLanguage: 'fr',
   sameAs: Object.values(SITE.socials).filter(Boolean),
 };
-const ld = [org, ...jsonld];
+// Sur l'accueil : le nom du site, pour qu'il s'affiche dans les résultats Google
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': SITE.url + '/#site',
+  name: SITE.name,
+  alternateName: 'Talehmen',
+  url: SITE.url + '/',
+  inLanguage: 'fr',
+  publisher: { '@id': SITE.url + '/#agence' },
+};
+const ld = [org, ...(isHome ? [website] : []), ...jsonld];
 const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
 ---
 <!doctype html>
@@ -57,6 +76,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={title || SITE.name} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0e0e0f" />
     <link rel="icon" href="/favicon.ico" sizes="any" />

@@ -24,7 +24,19 @@ const related = [
   ...others,
 ].filter((o, k, arr) => arr.findIndex((x) => x.slug === o.slug) === k).slice(0, 4);
 
-const desc = (p.description ? p.description + ' ' : '') + `${p.title}, une réalisation Talehmen Créa (${cats.toLowerCase()}).`;
+// Titre (moins de 60 caractères avec « | Talehmen Créa ») et description (moins de 160) pour Google
+const kind = T[p.types[0]];
+const pageTitle = `${p.title} — ${kind}`.length <= 44 ? `${p.title} — ${kind}` : p.title;
+const MAX = 158;
+const agence = 'Talehmen Créa, agence de communication à Yaoundé';
+const base = (p.description || '').trim().replace(/([^.!?…»])$/, '$1.');
+const made = n > 1 ? 'réalisés' : 'réalisé';
+const forWho = p.client ? `pour ${p.client}` : `pour le projet ${p.title}`;
+const cut = (s: string) => (s.length <= MAX ? s : s.slice(0, s.lastIndexOf(' ', MAX - 1)).replace(/[\s,;:—–-]+$/, '') + '…');
+const options = base.length >= 70
+  ? [`${base} Une réalisation de ${agence}.`, `${base} Une réalisation Talehmen Créa.`, base]
+  : [`${base} ${countLabel} ${forWho}, ${made} par ${agence} (${cats.toLowerCase()}).`, `${base} ${countLabel} ${forWho}, ${made} par ${agence}.`, `${base} ${countLabel} ${forWho}, ${made} par Talehmen Créa.`];
+const desc = (options.find((o) => o.length <= MAX) || cut(options[options.length - 1])).trim();
 const url = `${SITE.url}/realisations/${p.slug}/`;
 const ld = [
   {
@@ -49,7 +61,7 @@ const ld = [
   },
 ];
 ---
-<Base title={`${p.title} — ${cats}`} description={desc} image={p.images[0].src} active="realisations" jsonld={ld}>
+<Base title={pageTitle} description={desc} image={p.images[0].src} active="realisations" jsonld={ld}>
   <section class="hero-tex phero phero-sm" data-hero>
     <div class="wrap">
       <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><span>{p.title}</span></nav>
