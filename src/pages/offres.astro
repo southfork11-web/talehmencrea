@@ -18,11 +18,12 @@ const promises = [
 ];
 
 const faq = [
-  ['Combien coûte un projet ?', 'Chaque marque est différente. Dites-nous ce dont vous avez besoin en 2 minutes : on vous envoie un devis clair, gratuit et sans engagement. Paiement échelonné possible.'],
-  ["Comment se déroule le démarrage d'un projet ?", "Nous échangeons pour convenir d'un brief selon vos besoins (visuels, site web…) et d'un échéancier de paiement."],
-  ['Quels sont les délais pour un visuel ?', 'Selon la taille, les éléments originaux à produire (photographie) et la campagne : de 3 à 15 jours.'],
-  ['Combien de temps pour livrer mon site web ?', 'Site vitrine, blog ou e-commerce : le cahier des charges fixe des délais précis, généralement de 20 à 60 jours.'],
-  ['Le rendu peut-il être modifié ?', "Oui. Notre process intègre plusieurs rounds de modifications : c'est en co-créant avec vous que la magie opère."],
+  ['Combien coûte un projet ?', "Ça dépend de votre marque, et c'est tant mieux : pas de prix au hasard. Dites-nous ce dont vous avez besoin en 2 minutes, on vous envoie un devis clair, gratuit et sans engagement. Le paiement peut être échelonné."],
+  ["Comment se déroule le démarrage d'un projet ?", "On commence par discuter : vos besoins (logo, visuels, site web…), vos clients, vos délais. On en tire un brief, et on s'accorde sur un échéancier de paiement."],
+  ['Quels sont les délais pour un visuel ?', "Entre 3 et 15 jours, selon la taille du projet, la campagne et ce qu'il faut produire de zéro (une séance photo, par exemple)."],
+  ['Combien de temps pour livrer mon site web ?', 'Site vitrine, blog ou e-commerce : le cahier des charges fixe des délais précis, en général entre 20 et 60 jours.'],
+  ['Le rendu peut-il être modifié ?', "Oui. Plusieurs séries de retouches sont prévues : c'est en créant avec vous que la magie opère."],
+  ['Vous travaillez seulement à Yaoundé ?', "Non. L'agence est basée à Yaoundé, mais on travaille aussi à distance : nos clients sont au Cameroun, en Europe ou en RD Congo. Un appel ou un message WhatsApp suffit, où que vous soyez."],
   ['Comment vous contacter ?', 'Sur WhatsApp au +237 655 11 55 13, par téléphone au +237 620 66 66 95 ou au +237 655 11 55 13, ou via la page Contact.'],
   ['Et en attendant la livraison, je fais quoi ?', "Vous vous offrez un plat d'eru, d'okok sucré ou de njapchè, et vous vous relaxez. On s'occupe du reste."],
 ];
@@ -32,12 +33,12 @@ const ld = [{
   mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 }];
 ---
-<Base title="Nos offres : graphisme, site web et contenus" description="Graphisme en 3 à 15 jours, site vitrine en 20 à 60 jours, contenus sur 30 jours, référencement : choisissez une offre, devis gratuit le jour même." active="offres" jsonld={ld}>
+<Base title="Nos offres : graphisme, site web et contenus" description="Logo et graphisme en 3 à 15 jours, site vitrine en 20 à 60 jours, contenus sur 30 jours, référencement. Agence à Yaoundé, devis gratuit le jour même." active="offres" jsonld={ld}>
   <section class="hero-tex phero ctr" data-hero>
     <div class="wrap">
-      <p class="eyebrow tey late arm in">Nos offres</p>
+      <p class="eyebrow tey late arm in">Nos offres : logo, site web, réseaux sociaux</p>
       <Title tag="h1" cls="h1x h1c" late text="Assumons ensemble des idées audacieuses" hl="pour grandir." />
-      <p class="phero-p">Chaque projet est unique, votre devis aussi. Choisissez une offre, répondez à 4 questions : on vous répond le jour même.</p>
+      <p class="phero-p">Logo et charte graphique, site web vitrine, contenus pour les réseaux sociaux, référencement Google : chaque projet est unique, votre devis aussi. Choisissez une offre, répondez à 4 questions, on vous répond le jour même.</p>
     </div>
   </section>
 
@@ -64,7 +65,7 @@ const ld = [{
       <button type="button" class="tarw pll-arw pll-r" aria-label="Pack suivant" data-po="-1">›</button>
     </div>
     <div class="pll-box">
-      <div><p class="pll-bt">Un projet qui ne rentre dans aucune case ?</p><p class="pll-bp">Campagne, packaging, site e-commerce, stratégie… On vous fait un devis sur mesure.</p></div>
+      <div><p class="pll-bt">Un projet qui ne rentre dans aucune case ?</p><p class="pll-bp">Campagne, packaging, site e-commerce, stratégie… On aime les cases, mais on sait en sortir : devis sur mesure.</p></div>
       <a class="lx" href="/contact/"><i></i>Demander un devis sur mesure</a>
     </div>
   </section>
