@@ -84,10 +84,10 @@ const endpoint = SITE.formEndpoint;
       </fieldset>
 
       <div class="wiz-nav" data-nav>
-        <button type="button" class="btn" data-back hidden>Retour</button>
+        <button type="button" class="lx" data-back hidden><i></i>Retour</button>
         <span class="p wiz-note" data-note>Rien n'est envoyé avant la dernière étape.</span>
-        <button type="button" class="btn f" data-next>Continuer →</button>
-        <button type="submit" class="btn f" data-send>{endpoint ? 'Envoyer ma demande' : 'Envoyer ma demande sur WhatsApp'}</button>
+        <button type="button" class="lx" data-next><i></i>Continuer</button>
+        <button type="submit" class="lx" data-send><i></i><span data-send-l>{endpoint ? 'Envoyer ma demande' : 'Envoyer ma demande sur WhatsApp'}</span></button>
       </div>
 
       <div class="wdone" data-done role="status" hidden>
@@ -100,9 +100,9 @@ const endpoint = SITE.formEndpoint;
           <li><span class="ac">03</span><p class="p">Votre devis détaillé, gratuit et sans engagement.</p></li>
         </ol>
         <div class="btns wdone-b">
-          <a class="btn f" href={waLink()} data-wa-link>Accélérer sur WhatsApp</a>
-          <a class="btn" href="/realisations/">Voir nos réalisations</a>
-          <button type="button" class="btn" data-restart>Recommencer</button>
+          <a class="lx" href={waLink()} data-wa-link><i></i>Accélérer sur WhatsApp</a>
+          <a class="lx" href="/realisations/"><i></i>Voir nos réalisations</a>
+          <button type="button" class="lx" data-restart><i></i>Recommencer</button>
         </div>
       </div>
     </form>
