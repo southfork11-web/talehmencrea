@@ -20,10 +20,10 @@ const services = [
 ];
 
 const stats = [
-  { n: data.projects.length, unit: '', label: 'Projets Réalisés', font: 'web-design', icon: '' },
-  { n: 54, unit: '', label: 'Clients Satisfaits', font: 'essential-set', icon: '' },
-  { n: 93, unit: '', label: 'Visuels Réalisés', font: 'interview', icon: '' },
-  { n: 24, unit: 'h', label: 'Pour recevoir votre devis', font: 'web-design', icon: '' },
+  { n: 100, pre: '+', unit: '', label: 'Projets réalisés', font: 'web-design', icon: '' },
+  { n: 60, pre: '+', unit: '', label: '« Petites » marques satisfaites', font: 'essential-set', icon: '' },
+  { n: 100, pre: '', unit: '%', label: "D'écoute active", font: 'interview', icon: '' },
+  { n: 200, pre: '+', unit: '', label: 'Visuels créés', font: 'web-design', icon: '' },
 ];
 
 // Mosaïque « Il suffisait de demander » : tous les projets du portfolio + les travaux sans page projet.
@@ -231,7 +231,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <i class="nbi" aria-hidden="true" style={`font-family: '${s.font}'`}>{s.icon}</i>
             <span class="stat-sep" aria-hidden="true"></span>
             <div>
-              <p class="stat-n"><span class="sr">{s.unit ? `${s.n} ${s.unit}` : s.n}</span><span class={`cnt c${i + 1}`} style={`--n: ${s.n}`} aria-hidden="true"></span>{s.unit && <span class="cnt-u" aria-hidden="true">{s.unit}</span>}</p>
+              <p class="stat-n"><span class="sr">{`${s.pre}${s.n}${s.unit}`}</span>{s.pre && <span class="cnt-p" aria-hidden="true">{s.pre}</span>}<span class={`cnt c${i + 1}`} style={`--n: ${s.n}`} aria-hidden="true"></span>{s.unit && <span class="cnt-u" aria-hidden="true">{s.unit}</span>}</p>
               <p class="stat-l">{s.label}</p>
             </div>
           </div>
