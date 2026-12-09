@@ -300,7 +300,7 @@
         var chn = $('.chn', b); if (chn) chn.textContent = cnt;
       });
       $$('[data-jdf]').forEach(function (b) { var on = (b.getAttribute('data-jdf') === '1') === st.jd; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-      if (moreBox) { moreBox.hidden = m.length <= st.lim; var ml = $('[data-more-l]', moreBox); if (ml) ml.textContent = 'Afficher plus de projets (' + (m.length - st.lim) + ')'; }
+      if (moreBox) { moreBox.hidden = m.length <= st.lim; if (moreBtn) moreBtn.textContent = 'Afficher plus de projets (' + (m.length - st.lim) + ')'; }
       renderPanel();
     };
     var renderPanel = function () {
@@ -320,7 +320,7 @@
             '<p class="pfx-l">' + esc(cur[2]) + ' <span>— ' + (k + 1) + ' / ' + p.im.length + '</span></p>' +
             (multi ? '<div class="pfg">' + p.im.map(function (m, j) { return '<button type="button" class="pth' + (j === k ? ' on' : '') + '" aria-label="' + esc(m[2]) + '" data-th="' + j + '"><img src="' + esc(m[1]) + '" alt=""></button>'; }).join('') + '</div>' : '') +
             (p.n > p.im.length ? '<p class="pfx-m">Une sélection de ' + p.im.length + ' visuels sur ' + p.n + ' réalisés pour ce projet.</p>' : '') +
-            '<div class="pfx-a"><a class="lx" href="/contact/"><i></i>Un projet similaire ? Parlons-en</a><a class="lk" href="' + url + '">Voir la page du projet</a></div>' +
+            '<div class="pfx-a"><a class="btn btn-y" href="/contact/">Un projet similaire ? Parlons-en</a><a class="lk" href="' + url + '">Voir la page du projet</a></div>' +
           '</div>' +
         '</div>';
     };
@@ -421,13 +421,13 @@
       if (!ph && !em) { fail('Laissez-nous un numéro de téléphone ou une adresse e-mail pour vous répondre.'); wiz.elements['Téléphone'].focus(); return; }
       if (wiz.elements['_gotcha'].value) return;
       if (!endpoint) { window.open(waHref(), '_blank', 'noopener'); showDone(); return; }
-      var sendL = $('[data-send-l]', bSend); bSend.disabled = true; sendL.textContent = 'Envoi en cours…';
+      bSend.disabled = true; bSend.textContent = 'Envoi en cours…';
       var fd = new FormData(wiz);
       fd.set('Besoins', needsSel().join(', '));
       fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); showDone(); })
         .catch(function () { fail('L’envoi n’a pas abouti. Réessayez dans un instant, ou <a class="lk" href="' + waHref() + '" target="_blank" rel="noopener">envoyez votre demande sur WhatsApp</a>.'); })
-        .then(function () { bSend.disabled = false; sendL.textContent = 'Envoyer ma demande'; });
+        .then(function () { bSend.disabled = false; bSend.textContent = 'Envoyer ma demande'; });
     });
     syncChips(); summary(); show(1);
   }
