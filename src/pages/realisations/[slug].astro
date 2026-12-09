@@ -38,6 +38,8 @@ const options = base.length >= 70
   : [`${base} ${countLabel} ${forWho}, ${made} par ${agence} (${cats.toLowerCase()}).`, `${base} ${countLabel} ${forWho}, ${made} par ${agence}.`, `${base} ${countLabel} ${forWho}, ${made} par Talehmen Créa.`];
 const desc = (options.find((o) => o.length <= MAX) || cut(options[options.length - 1])).trim();
 const url = `${SITE.url}/realisations/${p.slug}/`;
+// Projets qui ont une étude de cas détaillée
+const caseUrl = ({ 'club-zanzibar': '/etudes-de-cas/club-zanzibar/', 'herve-bouagnimbeck': '/etudes-de-cas/herve-bouagnimbeck/' } as Record<string, string>)[p.slug];
 const ld = [
   {
     '@context': 'https://schema.org',
@@ -70,6 +72,7 @@ const ld = [
       {p.client && <p class="pj-client">Client : {p.client}</p>}
       {p.description && <p class="lead pj-desc">{p.description}</p>}
       <p class="pj-n">{countLabel}</p>
+      {caseUrl && <a class="lk" href={caseUrl} style="display: inline-block; margin-top: 22px">Lire l'étude de cas</a>}
     </div>
   </section>
 

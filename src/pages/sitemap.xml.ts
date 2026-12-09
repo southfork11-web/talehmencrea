@@ -6,6 +6,8 @@ export function GET() {
   const today = new Date().toISOString().slice(0, 10);
   const pages: [string, string[]][] = [
     ['/', []], ['/realisations/', []], ['/offres/', []], ['/contact/', []],
+    ['/etudes-de-cas/club-zanzibar/', ['/portfolio/club-zanzibar/club-zanzibar.webp']],
+    ['/etudes-de-cas/herve-bouagnimbeck/', ['/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp', '/img/etudes/herve-bouagnimbeck-logo-signature.webp']],
     ...data.projects.map((p): [string, string[]] => [`/realisations/${p.slug}/`, p.images.map((m) => m.src)]),
   ];
   const urls = pages.map(([p, imgs]) =>
