@@ -3,7 +3,9 @@ import Base from '../layouts/Base.astro';
 import Title from '../components/Title.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { SITE } from '../data/site';
-import { TESTIMONIALS, TEASER, TEASER_COLS } from '../data/content';
+import { TESTIMONIALS, EXTRA_WORKS } from '../data/content';
+import { captionFor } from '../data/captions';
+import data from '../data/projects.json';
 
 const socials = [
   { href: SITE.socials.facebook, label: 'Facebook', short: 'fb' },
@@ -18,11 +20,38 @@ const services = [
 ];
 
 const stats = [
-  { n: 3, label: 'Collaborateurs', font: 'interview', icon: '' },
-  { n: 54, label: 'Clients Satisfaits', font: 'essential-set', icon: '' },
-  { n: 93, label: 'Visuels Réalisés', font: 'interview', icon: '' },
-  { n: 2500, label: 'Heures de Travail', font: 'web-design', icon: '' },
+  { n: data.projects.length, unit: '', label: 'Projets Réalisés', font: 'web-design', icon: '' },
+  { n: 54, unit: '', label: 'Clients Satisfaits', font: 'essential-set', icon: '' },
+  { n: 93, unit: '', label: 'Visuels Réalisés', font: 'interview', icon: '' },
+  { n: 24, unit: 'h', label: 'Pour recevoir votre devis', font: 'web-design', icon: '' },
 ];
+
+// Mosaïque « Il suffisait de demander » : tous les projets du portfolio + les travaux sans page projet.
+// Le script de la page les mélange au hasard à chaque visite.
+const mosaic = [
+  ...data.projects.map((p) => {
+    const [cat, text, hl] = captionFor(p);
+    return { img: p.images[0].min, cat, text, hl, desc: p.description, href: `/realisations/${p.slug}/` };
+  }),
+  ...EXTRA_WORKS.map((w) => ({ img: w.img, cat: w.cat, text: w.text, hl: w.hl, desc: w.desc, href: w.href })),
+];
+const H = [520, 420, 600, 460, 560, 480, 640, 440];
+const mcols = ['up', 'dn', 'up', 'dn'].map((dir, c) => {
+  const tiles = mosaic.map((_, i) => i).filter((i) => i % 4 === c).map((i, j) => ({ i, h: H[(j + c * 3) % H.length] }));
+  const half = tiles.reduce((a, t) => a + t.h + 40, 0);
+  return { dir, tiles: [...tiles, ...tiles], dur: Math.round(half / 30), delay: -Math.round((half / 30) * (0.15 + c * 0.2)) };
+});
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const capTitle = (text: string, hl: string) => {
+  let k = 0;
+  const a = text.trim().split(/\s+/).map((w) => `<span class="tw k${k++}"><span>${esc(w)}</span></span>`);
+  const b = hl.trim().split(/\s+/).map((w) => `<span class="tw h k${k++}"><span><span class="hl">${esc(w)}</span></span></span>`);
+  return a.join(' ') + '<br>' + b.join(' ');
+};
+const first = mosaic[0];
+const firstTitle = capTitle(first.text, first.hl);
+const firstLong = (first.text + first.hl).length > 34;
+const mosaicJson = JSON.stringify(mosaic).replace(/</g, '\\u003c');
 
 const starters = [
   { besoin: 'identite', title: 'Créer ou refaire mon identité visuelle', text: 'Logo, charte graphique, cartes de visite, supports imprimés.', icon: '<path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><circle cx="11" cy="11" r="2"></circle>' },
@@ -45,7 +74,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
     <img class="hero-fig" src="/img/gorille-garcon.webp" alt="Un jeune garçon en veste jaune pointe du doigt un gorille géant, qui lui répond du doigt" width="992" height="1000" fetchpriority="high" />
     <div class="hero-in">
       <p class="subh tey late arm in">Talehmen Créa</p>
-      <h1 class="hero-h1 ti late arm in"><span class="tw k0"><span>L’agence</span></span> <span class="tw k1"><span>de</span></span> <span class="tw k2"><span>com’</span></span> <span class="tw k3"><span>des</span></span> <span class="tw h k4"><span><span class="hl">petites</span></span></span> <span class="tw h k5"><span><span class="hl"><span class="sr">marques</span><span class="cyc" aria-hidden="true"><span class="cw" data-cw>marques</span><span class="cw cx" data-cw></span></span></span></span></span> <span class="tw k6"><span>qui</span></span> <span class="tw k7"><span>voient</span></span> <span class="tw h k8"><span><span class="hl">très</span></span></span> <span class="tw h k9"><span><span class="hl">grand</span>.</span></span></h1>
+      <h1 class="hero-h1 ti late arm in"><span class="tw k0"><span>L’agence</span></span> <span class="tw k1"><span>de</span></span> <span class="tw k2"><span>com’</span></span> <span class="tw k3"><span>des</span></span> <span class="tw h k4"><span><span class="hl">« petites »</span></span></span> <span class="tw h k5"><span><span class="hl"><span class="sr">marques</span><span class="cyc" aria-hidden="true"><span class="cw" data-cw>marques</span><span class="cw cx" data-cw></span></span></span></span></span> <span class="tw k6"><span>qui</span></span> <span class="tw k7"><span>voient</span></span> <span class="tw h k8"><span><span class="hl">très</span></span></span> <span class="tw h k9"><span><span class="hl">grand</span>.</span></span></h1>
       <div class="hero-cta"><a class="lx" href="/contact/"><i></i>Discutons de votre projet</a></div>
     </div>
     {socials.length > 0 && (
@@ -80,7 +109,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <h3 class="svc-t">{s.title}</h3>
             <span class="svc-l" aria-hidden="true"></span>
             <p class="svc-p">{s.text}</p>
-            <a class="b2" href="/offres/">{s.link}</a>
+            <a class="lx svc-b" href="/offres/"><i></i>{s.link}</a>
           </div>
         </article>
       ))}
@@ -109,7 +138,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <span class="flr" aria-hidden="true"></span>
           </div>
           <div class="mbody">
-            <h3 class="mhd"><span class="mnum">01.</span><span class="mtt">On discute</span></h3>
+            <h3 class="mhd"><span class="mnum">01.</span><span class="msep" aria-hidden="true"></span><span class="mtt">On discute</span></h3>
             <p class="mtx">Un appel ou un message WhatsApp suffit pour démarrer. On vous écoute parler de votre marque, de vos clients et de vos ambitions, puis on vous envoie <strong>un devis gratuit et sans engagement, le jour même</strong>.</p>
           </div>
         </div>
@@ -123,7 +152,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <span class="flr" aria-hidden="true"></span>
           </div>
           <div class="mbody">
-            <h3 class="mhd"><span class="mnum">02.</span><span class="mtt">Brief et échéancier</span></h3>
+            <h3 class="mhd"><span class="mnum">02.</span><span class="msep" aria-hidden="true"></span><span class="mtt">Brief et échéancier</span></h3>
             <p class="mtx">Ensemble, on fixe le brief : ce qu'il faut créer, pour qui et avec quel message. On s'accorde sur <strong>un planning clair</strong> et sur <strong>un échéancier de paiement</strong> adapté à votre budget.</p>
           </div>
         </div>
@@ -138,7 +167,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <span class="flr" aria-hidden="true"></span>
           </div>
           <div class="mbody">
-            <h3 class="mhd"><span class="mnum">03.</span><span class="mtt">On crée avec vous</span></h3>
+            <h3 class="mhd"><span class="mnum">03.</span><span class="msep" aria-hidden="true"></span><span class="mtt">On crée avec vous</span></h3>
             <p class="mtx">Nos créatifs vous présentent leurs premières pistes, puis on avance ensemble. <strong>Plusieurs allers-retours sont prévus</strong> pour ajuster chaque détail : c'est en co-créant avec vous que la magie opère.</p>
           </div>
         </div>
@@ -152,7 +181,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <span class="flr" aria-hidden="true"></span>
           </div>
           <div class="mbody">
-            <h3 class="mhd"><span class="mnum">04.</span><span class="mtt">On livre</span></h3>
+            <h3 class="mhd"><span class="mnum">04.</span><span class="msep" aria-hidden="true"></span><span class="mtt">On livre</span></h3>
             <p class="mtx">Vous recevez vos créations prêtes à l'emploi, <strong>dans les délais annoncés</strong> : de 3 à 15 jours pour un visuel, de 20 à 60 jours pour un site web. Il ne vous reste plus qu'à sourire.</p>
           </div>
         </div>
@@ -165,13 +194,13 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
       <p class="subh tey" data-rv>Pardon, vous vouliez voir nos derniers travaux ?</p>
       <Title cls="h48" text="Il suffisait de" hl="demander" />
     </div>
-    <div class="psb psb-home" data-car="6" data-car-ms="5200">
+    <div class="psb psb-home" data-mosaic>
       <div class="psbr" aria-hidden="true">
-        {TEASER_COLS.map((c) => (
+        {mcols.map((c) => (
           <div class={`psbc ${c.dir}`}>
             <div class="psbt" style={`animation-duration: ${c.dur}s; animation-delay: ${c.delay}s`}>
-              {[...c.tiles, ...c.tiles].map(([i, h]) => (
-                <div class={i === 0 ? 'pst on' : 'pst'} data-c={i} style={`height: ${h}px`}><img src={TEASER[i].img} alt="" loading="lazy" decoding="async" /></div>
+              {c.tiles.map((t) => (
+                <div class="pst" data-c={t.i} style={`height: ${t.h}px`}><img src={mosaic[t.i].img} alt="" loading="lazy" decoding="async" /></div>
               ))}
             </div>
           </div>
@@ -180,20 +209,19 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
       <span class="psbx" aria-hidden="true"></span>
       <p class="vtx" aria-hidden="true">L'agence de com' des petites marques qui voient très grand</p>
       <div class="psb-cap wrap">
-        {TEASER.map((t, i) => (
-          <div class="pcap" data-cap={i} hidden={i > 0}>
-            <p class="subh tey late arm in">{t.cat}</p>
-            <Title tag="h3" cls="pcap-h" late br text={t.text} hl={t.hl} />
-            <p class="pcap-p">{t.desc}</p>
-            <div class="pcap-cta"><a class="lx" href={t.href}><i></i>Voir le projet</a></div>
-          </div>
-        ))}
-        <div class="dots" role="group" aria-label="Choisir un projet">
-          {TEASER.map((t, i) => (
-            <button type="button" class={i === 0 ? 'dot on' : 'dot'} data-go={i} aria-label={`Projet ${i + 1} : ${t.text} ${t.hl}`}><span></span></button>
-          ))}
+        <div class="pcap" data-mcap aria-live="polite">
+          <p class="subh tey late arm in" data-mcat>{first.cat}</p>
+          <h3 class={firstLong ? 'pcap-h pcap-long ti late arm in' : 'pcap-h ti late arm in'} data-mtitle set:html={firstTitle}></h3>
+          <p class="pcap-p" data-mdesc>{first.desc}</p>
+          <div class="pcap-cta"><a class="lx" href={first.href} data-mlink><i></i>Voir le projet</a></div>
+        </div>
+        <div class="rp-nav">
+          <button type="button" class="tarw" aria-label="Projet précédent" data-mstep="-1">‹</button>
+          <span class="rp-num"><span data-mnum>01</span> / {mosaic.length}</span>
+          <button type="button" class="tarw" aria-label="Projet suivant" data-mstep="1">›</button>
         </div>
       </div>
+      <script is:inline type="application/json" id="mosaic-data" set:html={mosaicJson}></script>
     </div>
     <div class="ctr more"><a class="lx" href="/realisations/"><i></i>Voir tout le portfolio</a></div>
     <div class="stats-band cntw" aria-label="Chiffres" data-rv>
@@ -203,7 +231,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
             <i class="nbi" aria-hidden="true" style={`font-family: '${s.font}'`}>{s.icon}</i>
             <span class="stat-sep" aria-hidden="true"></span>
             <div>
-              <p class="stat-n"><span class="sr">{s.n}</span><span class={`cnt c${i + 1}`} aria-hidden="true"></span></p>
+              <p class="stat-n"><span class="sr">{s.unit ? `${s.n} ${s.unit}` : s.n}</span><span class={`cnt c${i + 1}`} style={`--n: ${s.n}`} aria-hidden="true"></span>{s.unit && <span class="cnt-u" aria-hidden="true">{s.unit}</span>}</p>
               <p class="stat-l">{s.label}</p>
             </div>
           </div>
@@ -233,7 +261,7 @@ const logos = TESTIMONIALS.map((t) => ({ img: t.img, alt: t.alt }));
     </div>
     <div class="go-box">
       <p><strong>Pas encore sûr de ce qu'il vous faut ?</strong> <span>Répondez à 4 questions, on vous conseille gratuitement.</span></p>
-      <a class="btn btn-y" href="/contact/">Faire le point en 2 minutes</a>
+      <a class="lx" href="/contact/"><i></i>Faire le point en 2 minutes</a>
     </div>
   </section>
 
