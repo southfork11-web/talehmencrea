@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Title from '../../components/Title.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import ZanzibarLogo from '../../components/ZanzibarLogo.astro';
+import '../../styles/etude.css';
 import data from '../../data/projects.json';
 
 const T: Record<string, string> = data.types;
@@ -132,7 +134,7 @@ const ld = [{
         <div class="case-links"><a href="/etudes-de-cas/club-zanzibar/">Lire le Logopic complet →</a></div>
       </div>
       <div class="case-vis case-vis2">
-        <div class="case-bg" style="background: #4a2a17"><img class="case-round" src="/img/clients/club-zanzibar.webp" alt="Logo du Club Zanzibar" width="160" height="160" loading="lazy" /></div>
+        <div class="case-bg zl-rv" style="background: #F4EEE4" data-rv><ZanzibarLogo cls="zl-anim" /></div>
         <div class="case-pal"><span>Palette</span><div><i title="Brun foncé" style="background: #4a2a17"></i><i title="Orange" style="background: #e9822a"></i></div></div>
       </div>
     </article>

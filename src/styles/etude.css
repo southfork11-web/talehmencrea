@@ -180,3 +180,7 @@
 /* logo d'Hervé recadré sur la signature (image source carrée de 1600 px) */
 .cs-hl-crop { overflow: hidden; aspect-ratio: 1040 / 490; }
 .cs-hl-crop img { display: block; width: 153.85%; max-width: none; height: auto; margin: -54.81% 0 0 -26.92%; }
+
+/* logo animé de la page Réalisations : l'animation attend que le bloc arrive à l'écran */
+.zl-rv .zl { max-width: 420px; }
+.zl-rv.arm:not(.in) .zl-anim .zl-demi, .zl-rv.arm:not(.in) .zl-anim .zl-c, .zl-rv.arm:not(.in) .zl-anim .zl-mot { animation-play-state: paused; }
