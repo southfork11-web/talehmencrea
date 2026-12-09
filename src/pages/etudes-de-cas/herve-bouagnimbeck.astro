@@ -1,0 +1,228 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { SITE } from '../../data/site';
+import '../../styles/etude.css';
+
+const url = `${SITE.url}/etudes-de-cas/herve-bouagnimbeck/`;
+const desc = "Logo signature, charte graphique, site web et vidéo trilingue : comment nous avons construit l'identité d'un expert international en agriculture biologique.";
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Hervé Bouagnimbeck : une identité à la hauteur de son expertise',
+    description: desc,
+    url,
+    inLanguage: 'fr',
+    image: SITE.url + '/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp',
+    author: { '@id': SITE.url + '/#agence' },
+    publisher: { '@id': SITE.url + '/#agence' },
+    about: { '@type': 'Person', name: 'Hervé Bouagnimbeck', jobTitle: 'Expert international en agriculture biologique', url: 'https://www.hervebouagnimbeck.com/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: 'Hervé Bouagnimbeck', item: url },
+    ],
+  },
+];
+
+const steps = [
+  ['Universität Kassel', 'Witzenhausen, Allemagne · M.Sc. en agriculture biologique'],
+  ['Naturkost Elkershausen', 'Göttingen, Allemagne · contrôleur qualité'],
+  ['IFOAM – Organics International', 'Bonn, Allemagne · coordinateur Afrique'],
+  ['GADD', 'Dschang, Cameroun · conseiller technique'],
+  ['CRAFOD', 'Kimpese, RD Congo · conseiller technique'],
+];
+
+// Repères posés sur le logo (en % du cadre recadré)
+const parts = [
+  { k: 'prenom', t: 'Le prénom', d: "« Hervé », en script léger, posé au-dessus du nom. Il apporte la proximité, la dimension humaine.", x: 71, y: 13 },
+  { k: 'signature', t: 'La signature', d: "« Bouagnimbeck », tracé d'un seul geste, comme une signature manuscrite : l'engagement personnel de l'expert.", x: 14, y: 9 },
+  { k: 'point', t: 'Le point final', d: "Une graine. Il clôt la signature avec assurance et devient un élément graphique à part entière.", x: 99, y: 58 },
+  { k: 'titre', t: 'Le titre', d: "« Expert International », posé sur la ligne d'horizon, ancre la signature dans le registre professionnel.", x: 22, y: 102 },
+  { k: 'domaines', t: 'Les domaines', d: "Les trois expertises. La queue du « k » descend et sépare le titre des domaines.", x: 66, y: 102 },
+  { k: 'sillons', t: 'Les sillons', d: "Tiret court, tiret long : un rythme qui évoque les sillons d'un champ, et qui revient dans toute l'identité.", x: 2, y: 87 },
+];
+---
+<Base title="Hervé Bouagnimbeck : logo, charte et site web" description={desc} image="/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp" active="realisations" jsonld={ld} fonts="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Manrope:wght@400&family=Outfit:wght@800&display=swap">
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><a href="/realisations/#etudes">Études de cas</a><span aria-hidden="true">›</span><span>Hervé Bouagnimbeck</span></nav>
+      <p class="eyebrow tey late arm in">Étude de cas · Identité et présence digitale</p>
+      <Title tag="h1" cls="h1x" late text="Hervé Bouagnimbeck : une identité" hl="à la hauteur de son expertise." />
+      <p class="lead cs-lead">Expert international en agriculture biologique, Hervé Bouagnimbeck a construit plus de vingt ans de parcours entre l'Allemagne, le Cameroun et la RD Congo. Il lui fallait une image aussi solide que son expertise, capable de convaincre ses partenaires de Kinshasa à Bonn. Nous l'avons construite de bout en bout : signature, charte, site web, vidéo et réseaux sociaux.</p>
+      <dl class="cs-facts">
+        <div><dt>Client</dt><dd>Hervé Bouagnimbeck, expert international</dd></div>
+        <div><dt>Domaines</dt><dd>Agriculture biologique, SPG, marchés biologiques</dd></div>
+        <div><dt>Terrain</dt><dd>Kongo-Central, RD Congo</dd></div>
+        <div><dt>Livrables</dt><dd>Logo, monogramme, charte, site web, vidéo, réseaux sociaux</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cs-cover" aria-label="Le logo signature">
+    <div class="cs-panel cs-hv-cover">
+      <span class="cs-semis" aria-hidden="true"></span><span class="cs-rule" aria-hidden="true"></span>
+      <img src="/img/etudes/herve-bouagnimbeck-logo-signature.webp" alt="Logo signature d'Hervé Bouagnimbeck, Expert International, en version négative sur fond vert forêt" width="1000" height="420" />
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">01</span><span class="cs-kl">Le contexte</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une expertise pointue," hl="des publics exigeants." />
+        <p class="cs-p">Hervé est conseiller technique au CRAFOD, à Kimpese, dans le Kongo-Central. Son terrain : les <strong>Systèmes Participatifs de Garantie (SPG)</strong>, une certification biologique communautaire adaptée aux réalités locales, et les <strong>circuits courts</strong> qui relient les producteurs aux marchés urbains, à commencer par Kinshasa.</p>
+        <p class="cs-p">Son parcours, de la formation à Witzenhausen jusqu'au terrain congolais, raconte déjà une marque : celle d'un expert qui a vu toute la chaîne, du sol au marché.</p>
+        <ol class="cs-steps">
+          {steps.map(([t, s]) => <li><b>{t}</b><span>{s}</span></li>)}
+        </ol>
+        <p class="cs-h3">Le défi</p>
+        <p class="cs-p">Rendre lisible une expertise technique auprès de publics très différents, <strong>bailleurs de fonds, ONG, institutions publiques et organisations de producteurs</strong>, dans plusieurs langues, sans jargon et sans excès d'autopromotion. Et faire en sorte que chaque support, du post LinkedIn à la présentation, parle d'une seule voix.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">02</span><span class="cs-kl">La plateforme</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Du champ" hl="au marché." />
+        <figure class="cs-quote">
+          <blockquote>« Du champ au marché, faire de l'agriculture biologique un moteur de souveraineté alimentaire. »</blockquote>
+          <figcaption>La signature de marque</figcaption>
+        </figure>
+        <div class="cs-cards">
+          <div class="cs-card"><span class="cs-cn">Pilier 01</span><h3>Agriculture biologique</h3><p>Protéger la santé des sols et des écosystèmes.</p></div>
+          <div class="cs-card"><span class="cs-cn">Pilier 02</span><h3>Systèmes Participatifs de Garantie</h3><p>Une certification communautaire, adaptée aux réalités locales.</p></div>
+          <div class="cs-card"><span class="cs-cn">Pilier 03</span><h3>Marchés biologiques</h3><p>Connecter les producteurs aux marchés.</p></div>
+        </div>
+        <p class="cs-h3">Le ton : à la première personne, concret, posé</p>
+        <div class="cs-dodont">
+          <div class="ok"><h3>On dit</h3><p>« Je mets en place une certification communautaire, adaptée aux réalités locales. »</p><p>« Plus de 20 ans de terrain, entre l'Europe et l'Afrique. »</p></div>
+          <div><h3>On évite</h3><p>« Des solutions innovantes à 360° »</p><p>« Le meilleur expert bio du continent »</p><p>Un sigle lâché sans sa définition (SPG, IFOAM…)</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">03</span><span class="cs-kl">Le logo signature</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une signature," hl="un engagement." />
+        <p class="cs-p">Plutôt qu'un symbole abstrait, nous avons dessiné une signature : la marque d'un homme qui engage son nom sur le terrain. Survolez ou touchez chaque élément pour le repérer sur le logo.</p>
+        <div class="cs-anat" data-anat>
+          <figure class="cs-fig" style="background: #F6F4EC">
+            <div class="cs-hl">
+              <div class="cs-hl-crop"><img src="/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp" alt="Logo signature d'Hervé Bouagnimbeck en couleur" width="1600" height="1600" loading="lazy" decoding="async" /></div>
+              {parts.map((p, i) => <span class="cs-mk" data-m={p.k} style={`left: ${p.x}%; top: ${p.y}%`} aria-hidden="true">{i + 1}</span>)}
+            </div>
+          </figure>
+          <ul class="cs-parts">
+            {parts.map((p, i) => (
+              <li><button type="button" class="cs-part" data-part={p.k} aria-pressed="false"><span class="pn">0{i + 1}</span><span class="pt">{p.t}</span><span class="pd">{p.d}</span></button></li>
+            ))}
+          </ul>
+        </div>
+        <p class="cs-p" style="margin-top: 36px">Le logo est un dessin, jamais une saisie au clavier : il existe en <strong>six déclinaisons</strong> (couleur, négative, blanche, sur photographie, monochrome forêt, monochrome encre) pour s'adapter à tous les supports, de l'écran au tampon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">04</span><span class="cs-kl">Monogramme et motif</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="B. comme" hl="Bouagnimbeck." />
+        <p class="cs-p">Le monogramme reprend l'initiale de la signature, tracée de la même plume, avec son point final : <strong>une graine posée au pied de la lettre.</strong> Il signe les petits espaces où le logo complet perdrait sa lisibilité : photo de profil, favicon, filigrane, ouverture de vidéo.</p>
+        <p class="cs-p">Répété en quinconce, ton sur ton, il devient le motif de la marque : <strong>des rangs de semis.</strong> Toujours discret, il habille, il ne parle pas.</p>
+        <div class="cs-monos">
+          <figure>
+            <div class="cs-panel" style="background: #073B39"><span class="cs-mono" style="background: #95C11F" role="img" aria-label="Monogramme B en vert lime sur fond vert forêt"></span></div>
+            <figcaption>Le monogramme B, en lime sur forêt.</figcaption>
+          </figure>
+          <figure>
+            <div class="cs-panel" style="background: #F6F4EC"><span class="cs-semis" style="background: #E2E9C8" aria-hidden="true"></span><span class="cs-mono" style="background: #073B39; position: relative" role="img" aria-label="Monogramme B vert forêt sur le motif « semis de B »"></span></div>
+            <figcaption>Le motif « semis de B », ton sur ton.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">05</span><span class="cs-kl">Couleurs et typographies</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="La forêt, la feuille," hl="la jeune pousse." />
+        <div class="cs-sw">
+          <div><div class="cs-chip" style="background: #073B39; color: #95C11F">Dominante</div><h3>Forêt</h3><p class="hex">#073B39</p><p>L'autorité. La couleur de fond des sections fortes et de la version négative du logo.</p></div>
+          <div><div class="cs-chip" style="background: #008D36; color: #fff">Signature</div><h3>Vert Bio</h3><p class="hex">#008D36</p><p>L'engagement. Réservé aux titres, aux aplats et au mot-clé mis en valeur.</p></div>
+          <div><div class="cs-chip" style="background: #95C11F; color: #073B39">Accent</div><h3>Lime</h3><p class="hex">#95C11F</p><p>L'énergie. En fond, en filet ou en accent sur Forêt, jamais en texte sur fond clair.</p></div>
+          <div><div class="cs-chip" style="background: #F6F4EC; color: #073B39">Fond</div><h3>Papier</h3><p class="hex">#F6F4EC</p><p>La lumière. Un blanc cassé chaleureux, à la place du blanc pur en grand aplat.</p></div>
+        </div>
+        <p class="cs-h3">Trois voix, un seul ton</p>
+        <div class="cs-type">
+          <div><p class="tl"><strong>Fraunces</strong>Titres éditoriaux</p><p class="ts" style="font-family: Fraunces, Georgia, serif; font-weight: 300">Co-construisons l'agriculture <em style="font-style: italic; color: #95C11F">de demain.</em></p></div>
+          <div><p class="tl"><strong>Outfit</strong>Accroches, chiffres, étiquettes</p><p class="ts" style="font-family: Outfit, Poppins, sans-serif; font-weight: 800; text-transform: uppercase; font-size: clamp(20px, 2.4vw, 28px)">Je développe des circuits courts biologiques.</p></div>
+          <div><p class="tl"><strong>Manrope</strong>Texte courant</p><p class="ts" style="font-family: Manrope, sans-serif; font-size: 18px; line-height: 1.65; color: #d2d2d6">Je mets en place une certification communautaire, adaptée aux réalités locales, au service des producteurs.</p></div>
+        </div>
+        <p class="cs-p" style="margin-top: 24px">Les deux polices du logo, Sign Rathi et Aristotelica, lui sont réservées : elles ne servent jamais à composer du texte.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">06</span><span class="cs-kl">Le déploiement</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une seule voix," hl="partout." />
+        <div class="cs-cards c2">
+          <div class="cs-card"><span class="cs-cn">Charte graphique</span><h3>14 pages de règles claires</h3><p>Logo, zone de protection, déclinaisons, monogramme, couleurs, typographies, motif, usages interdits, photo et ton, site web, réseaux sociaux et papeterie. Pour qu'un post, une présentation ou une page web restent sobres, crédibles et enracinés.</p></div>
+          <div class="cs-card"><span class="cs-cn">Site web</span><h3>hervebouagnimbeck.com</h3><p>Une conviction, « la souveraineté alimentaire se construit au plus près du terroir », quatre piliers d'intervention, une chaîne « De la semence à l'assiette » en cinq étapes, et un appel clair aux partenaires : « Co-construisons l'agriculture de demain. »</p><a class="lk" href="https://www.hervebouagnimbeck.com/" rel="noopener" target="_blank">Voir le site</a></div>
+          <div class="cs-card"><span class="cs-cn">Vidéo de présentation</span><h3>Trois langues, une voix</h3><p>Une vidéo au format carré, à la première personne, portée par une musique afro-jazz originale. Déclinée en français, en anglais et en allemand, pour LinkedIn, Instagram, Facebook et WhatsApp.</p></div>
+          <div class="cs-card"><span class="cs-cn">Réseaux sociaux</span><h3>Reconnaissable au premier défilement</h3><p>Des gabarits de posts et de couvertures LinkedIn et Facebook, avec des règles simples : une accroche de douze mots maximum, une étiquette par visuel, l'adresse du site en pied.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">07</span><span class="cs-kl">En résumé</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une identité complète," hl="cohérente de bout en bout." />
+        <p class="cs-p">Un logo signature qui lui ressemble, une charte qui garantit la cohérence, un site qui expose sa vision et une vidéo qui le présente en trois langues : Hervé dispose aujourd'hui d'une présence à la hauteur de vingt ans de terrain.</p>
+        <div class="cs-nums">
+          <div><b>20+</b><span>ans de parcours</span></div>
+          <div><b>3</b><span>pays : Allemagne, Cameroun, RD Congo</span></div>
+          <div><b>3</b><span>langues pour la vidéo</span></div>
+          <div><b>14</b><span>pages de charte graphique</span></div>
+          <div><b>6</b><span>déclinaisons du logo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap">
+      <div class="cs-next">
+        <a href="/etudes-de-cas/club-zanzibar/"><span class="sm">Étude de cas suivante</span><span class="cs-nt">Logopic #001 : le logo du Club Zanzibar →</span></a>
+        <a class="lx" href="/realisations/"><i></i>Toutes nos réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Votre expertise mérite" hl="la même signature." sub="Parlez-nous de votre projet : devis gratuit, réponse le jour même." primary="Démarrer mon projet" />
+    </div>
+  </section>
+  <script is:inline src="/js/etude.js" defer></script>
+</Base>

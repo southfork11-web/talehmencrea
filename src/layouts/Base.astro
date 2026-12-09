@@ -13,8 +13,9 @@ interface Props {
   jsonld?: object[];
   noindex?: boolean;
   pill?: boolean;
+  fonts?: string;
 }
-const { title, description = SITE.description, image = '/og-talehmen-crea.jpg', active = '', jsonld = [], noindex = false, pill = true } = Astro.props;
+const { title, description = SITE.description, image = '/og-talehmen-crea.jpg', active = '', jsonld = [], noindex = false, pill = true, fonts } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title ? `${title} | Talehmen Créa` : 'Agence de communication à Yaoundé | Talehmen Créa';
 const isHome = Astro.url.pathname === '/';
@@ -85,6 +86,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" />
+    {fonts && <link rel="stylesheet" href={fonts} />}
     <script is:inline>document.documentElement.className = 'js';</script>
     <script is:inline type="application/ld+json" set:html={ldJson}></script>
   </head>

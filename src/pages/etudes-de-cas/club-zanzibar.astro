@@ -1,0 +1,204 @@
+---
+import Base from '../../layouts/Base.astro';
+import Title from '../../components/Title.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import ZanzibarLogo from '../../components/ZanzibarLogo.astro';
+import { SITE } from '../../data/site';
+import '../../styles/etude.css';
+
+const url = `${SITE.url}/etudes-de-cas/club-zanzibar/`;
+const desc = "Comment est né le logo du Club Zanzibar, club privé d'Akanga Art à Yaoundé : demi-cercle, trois cercles, brun et orange, chaque forme décryptée.";
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: "Logopic #001 — Club Zanzibar : chronique d'une identité visuelle minimaliste et captivante",
+    description: desc,
+    url,
+    inLanguage: 'fr',
+    image: SITE.url + '/portfolio/club-zanzibar/club-zanzibar.webp',
+    author: { '@id': SITE.url + '/#agence' },
+    publisher: { '@id': SITE.url + '/#agence' },
+    about: { '@type': 'Organization', name: 'Club Zanzibar', parentOrganization: { '@type': 'Organization', name: 'Akanga Art' } },
+    isPartOf: { '@type': 'CreativeWorkSeries', name: 'Logopic' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Réalisations', item: SITE.url + '/realisations/' },
+      { '@type': 'ListItem', position: 3, name: 'Club Zanzibar', item: url },
+    ],
+  },
+];
+
+const parts = [
+  { k: 'demi', t: 'Le demi-cercle', d: "Le cœur du logo est un demi-cercle plein. Il dit le caractère privé du club, ouvert sur invitation. Il évoque aussi, subtilement, une oreille : l'écoute attentive, musicale et humaine, essentielle à l'esprit du lieu." },
+  { k: 'cercles', t: 'Les trois cercles', d: "À gauche, trois cercles alignés à la verticale représentent l'ouverture et l'accueil. Ils renvoient aux trois arts fondateurs du club : les arts littéraires, visuels et du spectacle." },
+  { k: 'mouvement', t: 'Le mouvement', d: "Les trois cercles sont posés sur un arc qui épouse la courbe du demi-cercle : celui du milieu se décale vers la gauche. Ce léger décalage crée un mouvement, à l'image des échanges artistiques qui circulent ici." },
+  { k: 'mot', t: 'Le nom', d: "« club » en brun, « zanzibar » en orange, en minuscules arrondies : le nom reprend les deux couleurs et les courbes du pictogramme." },
+];
+---
+<Base title="Logopic #001 : le logo du Club Zanzibar" description={desc} image="/portfolio/club-zanzibar/club-zanzibar.webp" active="realisations" jsonld={ld}>
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/realisations/">Réalisations</a><span aria-hidden="true">›</span><a href="/realisations/#etudes">Études de cas</a><span aria-hidden="true">›</span><span>Club Zanzibar</span></nav>
+      <p class="eyebrow tey late arm in">Étude de cas · Logopic #001</p>
+      <Title tag="h1" cls="h1x" late text="Club Zanzibar : chronique d'une identité" hl="minimaliste et captivante." />
+      <p class="lead cs-lead">Logopic, c'est le biopic de vos logos. Pour ce premier épisode, on vous raconte comment est né le logo du Club Zanzibar, le club privé d'Akanga Art à Yaoundé : d'où il vient, ce que dit chacune de ses formes, et pourquoi il tient en si peu de traits.</p>
+      <dl class="cs-facts">
+        <div><dt>Client</dt><dd>Club Zanzibar · Akanga Art</dd></div>
+        <div><dt>Lieu</dt><dd>Mvog-Ada, Yaoundé</dd></div>
+        <div><dt>Point de départ</dt><dd>Janvier 2023</dd></div>
+        <div><dt>Livrables</dt><dd>Logotype, couleurs, typographie</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cs-cover" aria-label="Le logotype">
+    <div class="cs-panel" style="background: #F4EEE4">
+      <ZanzibarLogo cls="zl-anim" />
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">01</span><span class="cs-kl">Logopic</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Votre histoire bat les cartes," hl="nous les jouons." />
+        <p class="cs-p">Chaque marque est le reflet d'une histoire, et son identité visuelle doit en être l'expression la plus juste. Un logo n'est pas un simple symbole graphique : c'est un manifeste, une déclaration de valeurs et de vision. <strong>Chaque forme, chaque ligne, chaque couleur raconte quelque chose d'essentiel.</strong></p>
+        <p class="cs-p">Avec Logopic, notre format explicatif, on vous emmène dans les coulisses d'un logo conçu pour vous, avec vous : ses inspirations, son évolution et le sens de chacun de ses éléments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">02</span><span class="cs-kl">Le point de départ</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Un lundi soir, un si bémol" hl="et une question." />
+        <p class="cs-p">Mvog-Ada, Yaoundé, janvier 2023. Une douce soirée animée par le célèbre <strong>Monday Jam</strong>. Après une journée de création, l'équipe Talehmen s'offre un moment de détente : discussions passionnées et accords de si bémol se mêlent dans une ambiance qui inspire. C'est là que Serges B., président de l'association Akanga Art, pose la question qui lance tout.</p>
+        <figure class="cs-quote">
+          <blockquote>« Et si vous conceviez notre nouvelle identité visuelle ? »</blockquote>
+          <figcaption><strong>Serges B.</strong>, président de l'association Akanga Art</figcaption>
+        </figure>
+        <p class="cs-p">Une suggestion lancée avec enthousiasme, et le point de départ d'une réflexion de fond sur un lieu singulier.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">03</span><span class="cs-kl">Le lieu</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Simplicité et authenticité," hl="l'essence du Club Zanzibar." />
+        <p class="cs-p">Depuis plus de dix ans, l'association Akanga Art place l'art au cœur de l'éducation. Le Club Zanzibar en est le prolongement naturel : <strong>un espace de partage musical où la créativité est reine.</strong></p>
+        <p class="cs-p">Ici, la simplicité prime. Le décor, minimaliste et rustique, est orné de fresques aux motifs africains qui célèbrent les racines du continent, tout en accueillant toutes les formes d'expression artistique. L'atmosphère, conviviale et chaleureuse, reflète l'esprit communautaire d'Akanga Art : un lieu où l'on se retrouve pour échanger, créer et vibrer ensemble.</p>
+        <p class="cs-p">C'est aussi un club privé, réservé aux membres de l'association. Il ouvre ses portes à leurs invités, ou lors de soirées uniques comme le <strong>Monday Free Jam</strong>, que l'équipe Talehmen apprécie tout particulièrement.</p>
+        <p class="cs-h3">Ce que le logo devait dire</p>
+        <div class="cs-cards" style="margin-top: 0">
+          <div class="cs-card"><span class="cs-cn">01</span><h3>Un club privé, mais accueillant</h3><p>Réservé aux membres, ouvert sur invitation et lors des soirées Monday Free Jam.</p></div>
+          <div class="cs-card"><span class="cs-cn">02</span><h3>Les trois arts d'Akanga</h3><p>Les arts littéraires, les arts visuels et les arts du spectacle, réunis sous un même toit.</p></div>
+          <div class="cs-card"><span class="cs-cn">03</span><h3>L'esprit du lieu</h3><p>Minimaliste, rustique et chaleureux : rien de chargé, tout de sincère.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">04</span><span class="cs-kl">Le logotype</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Simplicité" hl="et symbolisme." />
+        <p class="cs-p">Le logo reprend la philosophie du lieu : minimaliste et authentique, sans rien perdre en impact visuel. Il s'articule autour de formes géométriques épurées et arrondies, symboles d'équilibre et de fluidité. Survolez ou touchez chaque élément pour le voir isolé.</p>
+        <div class="cs-anat" data-anat>
+          <figure class="cs-fig" style="background: #F4EEE4">
+            <ZanzibarLogo guides label="Logo du Club Zanzibar, avec ses lignes de construction" />
+          </figure>
+          <ul class="cs-parts">
+            {parts.map((p, i) => (
+              <li><button type="button" class="cs-part" data-part={p.k} aria-pressed="false"><span class="pn">0{i + 1}</span><span class="pt">{p.t}</span><span class="pd">{p.d}</span></button></li>
+            ))}
+          </ul>
+        </div>
+        <p class="cs-p" style="margin-top: 44px">L'ensemble capture l'essence du Club Zanzibar : <strong>simple mais percutant, mémorable sans être chargé visuellement.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">05</span><span class="cs-kl">Couleurs</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Une palette chaleureuse" hl="et naturelle." />
+        <div class="cs-sw">
+          <div>
+            <div class="cs-chip" style="background: #873A1E; color: #F4EEE4">Demi-cercle · « club »</div>
+            <h3>Brun foncé</h3>
+            <p class="hex">#873A1E</p>
+            <p>La terre et le bois. Une teinte naturelle qui installe le confort et l'authenticité, évoque la qualité et le bien-être, et suggère un retour aux sources : un lieu où l'on vient se ressourcer.</p>
+          </div>
+          <div>
+            <div class="cs-chip" style="background: #D48F26; color: #3a1a0c">Trois cercles · « zanzibar »</div>
+            <h3>Orange</h3>
+            <p class="hex">#D48F26</p>
+            <p>L'énergie vibrante de l'identité. Associé à la joie et à la créativité, l'orange crée une atmosphère accueillante et stimulante. En psychologie des couleurs, il est synonyme de dynamisme : il éveille la bonne humeur et favorise l'expression artistique.</p>
+          </div>
+        </div>
+        <p class="cs-p" style="margin-top: 36px">Brun terreux et orange vif : <strong>un équilibre parfait entre nature et énergie créative</strong>, fidèle à l'esprit minimaliste du lieu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">06</span><span class="cs-kl">Typographie</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Entre modernité" hl="et convivialité." />
+        <div class="cs-panel" style="background: #F4EEE4; padding: 56px 48px; margin-top: 8px">
+          <ZanzibarLogo part="word" label="« club zanzibar », le nom du club en minuscules arrondies" />
+        </div>
+        <div class="cs-cards c2">
+          <div class="cs-card"><span class="cs-cn">Minuscules</span><h3>La proximité</h3><p>Les lettres en minuscules installent une proximité et une ouverture d'esprit : l'image d'un lieu accueillant et chaleureux.</p></div>
+          <div class="cs-card"><span class="cs-cn">Arrondies</span><h3>La convivialité</h3><p>Les courbes douces ajoutent modernité et convivialité, en écho aux formes circulaires du pictogramme. Même le « i » de zanzibar se passe de point : la ligne reste nette.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap cs-grid">
+      <div class="cs-k"><span class="cs-n">07</span><span class="cs-kl">En résumé</span></div>
+      <div class="cs-b">
+        <Title cls="h2" text="Simple mais percutant," hl="mémorable sans être chargé." />
+        <div class="cs-nums">
+          <div><b>4</b><span>formes géométriques</span></div>
+          <div><b>2</b><span>couleurs, la terre et l'énergie</span></div>
+          <div><b>3</b><span>arts réunis dans un seul signe</span></div>
+          <div><b>1</b><span>identité, reconnaissable au premier regard</span></div>
+        </div>
+        <figure class="cs-media">
+          <img src="/portfolio/club-zanzibar/club-zanzibar.webp" alt="Le logo du Club Zanzibar sur un caisson lumineux suspendu" width="700" height="700" loading="lazy" decoding="async" style="max-width: 560px" />
+          <figcaption>Le logotype en situation, sur un caisson lumineux.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="wrap">
+      <div class="cs-next">
+        <a href="/etudes-de-cas/herve-bouagnimbeck/"><span class="sm">Étude de cas suivante</span><span class="cs-nt">Hervé Bouagnimbeck : une identité à la hauteur de son expertise →</span></a>
+        <a class="lx" href="/realisations/"><i></i>Toutes nos réalisations</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec96 pt0">
+    <div class="wrap">
+      <CtaBand text="Votre logo mérite aussi" hl="son biopic." sub="Parlez-nous de votre marque : on vous répond le jour même." primary="Démarrer mon projet" />
+    </div>
+  </section>
+  <script is:inline src="/js/etude.js" defer></script>
+</Base>
