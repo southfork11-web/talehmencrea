@@ -39,7 +39,7 @@ const options = base.length >= 70
 const desc = (options.find((o) => o.length <= MAX) || cut(options[options.length - 1])).trim();
 const url = `${SITE.url}/realisations/${p.slug}/`;
 // Projets qui ont une étude de cas détaillée
-const caseUrl = ({ 'club-zanzibar': '/etudes-de-cas/club-zanzibar/', 'herve-bouagnimbeck': '/etudes-de-cas/herve-bouagnimbeck/' } as Record<string, string>)[p.slug];
+const caseUrl = ({ 'club-zanzibar': '/etudes-de-cas/club-zanzibar/', 'herve-bouagnimbeck': '/etudes-de-cas/herve-bouagnimbeck/', conceptio: '/etudes-de-cas/conceptio/', 'clean-manu': '/etudes-de-cas/clean-manu/', 'spg-bio-crafod-kongo': '/etudes-de-cas/spg-bio-crafod-kongo/' } as Record<string, string>)[p.slug];
 const ld = [
   {
     '@context': 'https://schema.org',

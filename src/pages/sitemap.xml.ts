@@ -8,6 +8,9 @@ export function GET() {
     ['/', []], ['/realisations/', []], ['/offres/', []], ['/contact/', []],
     ['/etudes-de-cas/club-zanzibar/', ['/portfolio/club-zanzibar/club-zanzibar.webp']],
     ['/etudes-de-cas/herve-bouagnimbeck/', ['/portfolio/herve-bouagnimbeck/herve-bouagnimbeck-logo-signature.webp', '/img/etudes/herve-bouagnimbeck-logo-signature.webp']],
+    ['/etudes-de-cas/conceptio/', ['/portfolio/conceptio/conceptio-logo-fond-sombre.webp', '/portfolio/conceptio/conceptio-enseigne-accueil.webp']],
+    ['/etudes-de-cas/clean-manu/', ['/portfolio/clean-manu/clean-manu-logotype.webp', '/portfolio/clean-manu/clean-manu-charte-graphique-couverture.webp']],
+    ['/etudes-de-cas/spg-bio-crafod-kongo/', ['/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-logo.webp', '/portfolio/spg-bio-crafod-kongo/spg-bio-crafod-kongo-pancarte-be-the-change.webp']],
     ...data.projects.map((p): [string, string[]] => [`/realisations/${p.slug}/`, p.images.map((m) => m.src)]),
   ];
   const urls = pages.map(([p, imgs]) =>
