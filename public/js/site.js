@@ -374,7 +374,7 @@
     var bar = $('[data-bar]', wiz), nav = $('[data-nav]', wiz), done = $('[data-done]', wiz);
     var bBack = $('[data-back]', wiz), bNext = $('[data-next]', wiz), bSend = $('[data-send]', wiz), note = $('[data-note]', wiz), err = $('[data-err]', wiz);
     var endpoint = wiz.getAttribute('data-endpoint') || '', waNum = wiz.getAttribute('data-wa');
-    var NEED = { identite: 'Identité visuelle', site: 'Site web', reseaux: 'Réseaux sociaux', referencement: 'Référencement', campagne: 'Campagne', strategie: 'Stratégie' };
+    var NEED = { identite: 1, print: 1, packaging: 1, signaletique: 1, visuels: 1, campagne: 1, site: 1, reseaux: 1, referencement: 1, strategie: 1 };
 
     // Préselection depuis un lien (?besoin=site)
     var q = new URLSearchParams(location.search).get('besoin');
@@ -385,9 +385,11 @@
     var syncChips = function () { $$('.chip', wiz).forEach(function (l) { var i = $('input', l); if (i) l.classList.toggle('on', i.checked); }); };
     var summary = function () {
       var n = needsSel(), delays = [];
-      if (n.indexOf('Site web') >= 0) delays.push('20 à 60 jours pour le site');
-      if (n.indexOf('Identité visuelle') >= 0 || n.indexOf('Campagne') >= 0) delays.push('3 à 15 jours par visuel');
-      if (n.indexOf('Réseaux sociaux') >= 0) delays.push('publications sur 30 jours');
+      var keys = $$('input[name="Besoins"]:checked', wiz).map(function (c) { return c.getAttribute('data-need'); });
+      var has = function (k) { return keys.indexOf(k) >= 0; };
+      if (['identite', 'print', 'packaging', 'signaletique', 'visuels', 'campagne'].some(has)) delays.push('3 à 15 jours par visuel');
+      if (has('site')) delays.push('20 à 60 jours pour le site');
+      if (has('reseaux')) delays.push('publications sur 30 jours');
       var set = function (k, v) { var el = $('[data-sum="' + k + '"]'); if (el) el.textContent = v; };
       set('needs', n.join(', ') || '—'); set('goal', val('Objectif') || '—'); set('when', val('Échéance') || '—');
       set('delay', delays.length ? delays.join(' · ') : 'Défini ensemble');
