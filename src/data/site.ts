@@ -12,7 +12,7 @@ export const SITE = {
   address: { street: 'Efoulan Pont', city: 'Yaoundé', country: 'Cameroun', countryCode: 'CM' },
   // Adresse du formulaire Formspree (du type https://formspree.io/f/xxxxxxx).
   // Tant qu'elle est vide, la demande de devis part sur WhatsApp.
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xeakzzkp',
   // Liens des réseaux sociaux : laissez vide pour ne pas les afficher
   socials: {
     facebook: '',
