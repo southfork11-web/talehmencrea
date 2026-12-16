@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import Title from '../components/Title.astro';
+import { SITE, telLink } from '../data/site';
+import '../styles/etude.css';
+
+const desc = "Éditeur, hébergeur, propriété intellectuelle et protection de vos données personnelles sur le site de Talehmen Créa, agence de communication à Yaoundé.";
+const maj = '16 décembre 2026';
+---
+<Base title="Mentions légales et confidentialité" description={desc}>
+  <section class="hero-tex phero cs-hero" data-hero>
+    <div class="wrap">
+      <p class="eyebrow tey late arm in">Informations légales</p>
+      <Title tag="h1" cls="h1x" late text="Mentions légales" hl="et confidentialité" />
+      <p class="lead cs-lead">Qui publie ce site, qui l'héberge, et ce que deviennent les informations que vous nous envoyez.</p>
+      <p class="ml-maj">Dernière mise à jour&nbsp;: {maj}</p>
+    </div>
+  </section>
+
+  <article class="wrap ml">
+    <section class="cs-sec cs-col" aria-labelledby="editeur">
+      <h2 class="cs-h2" id="editeur">L'éditeur</h2>
+      <p class="cs-p">Le site talehmencrea.com est publié par Talehmen Créa, agence de communication et de design graphique basée à Yaoundé.</p>
+      <dl class="cs-list">
+        <div><dt>Nom</dt><dd>{SITE.name}</dd></div>
+        <div><dt>Activité</dt><dd>Agence de communication et de design graphique</dd></div>
+        <div><dt>Adresse</dt><dd>{SITE.address.street}, {SITE.address.city}, {SITE.address.country}</dd></div>
+        <div><dt>Téléphone</dt><dd>{SITE.phones.map((p, i) => <>{i > 0 && ' · '}<a href={telLink(p)}>{p}</a>{i === 1 && ' (WhatsApp)'}</>)}</dd></div>
+        <div><dt>Pour nous écrire</dt><dd>Le formulaire de la page <a href="/contact/">Contact</a>, ou WhatsApp</dd></div>
+        <div><dt>Responsable de la publication</dt><dd>La direction de Talehmen Créa</dd></div>
+      </dl>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="hebergeur">
+      <h2 class="cs-h2" id="hebergeur">L'hébergeur</h2>
+      <dl class="cs-list">
+        <div><dt>Société</dt><dd>Vercel Inc.</dd></div>
+        <div><dt>Adresse</dt><dd>440 N Barranca Ave #4133, Covina, CA 91723, États-Unis</dd></div>
+        <div><dt>Site</dt><dd><a href="https://vercel.com" rel="noopener" target="_blank">vercel.com</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="propriete">
+      <h2 class="cs-h2" id="propriete">Propriété intellectuelle</h2>
+      <p class="cs-p">Sauf mention contraire, les textes, le logo Talehmen Créa et la mise en page de ce site appartiennent à Talehmen Créa. Merci de ne pas les copier ni les réutiliser sans notre accord écrit.</p>
+      <p class="cs-p">Les logos, marques et visuels présentés dans nos réalisations ont été conçus pour nos clients. Ils restent la propriété de leurs titulaires et figurent ici comme exemples de notre travail. Si vous êtes l'un de ces clients et préférez qu'un projet n'apparaisse plus, dites-le-nous&nbsp;: nous le retirons.</p>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="donnees">
+      <h2 class="cs-h2" id="donnees">Vos données personnelles</h2>
+      <p class="cs-p">Pour visiter ce site, vous n'avez ni compte à créer ni formulaire à remplir. Nous ne recevons d'informations personnelles sur vous que si vous choisissez de nous les envoyer.</p>
+
+      <h3 class="cs-h3">Quand vous demandez un devis</h3>
+      <p class="cs-p">Le formulaire de la page <a href="/contact/">Contact</a> vous demande vos besoins, votre objectif, le type de structure, l'échéance, votre nom, celui de votre entreprise, votre téléphone, votre adresse e-mail, votre message et la façon dont vous préférez être recontacté.</p>
+      <p class="cs-p">Ces informations servent à répondre à votre demande et, si nous travaillons ensemble, à mener le projet. Nous ne les vendons pas, nous ne les louons pas et nous ne vous inscrivons à aucune liste de diffusion.</p>
+      <p class="cs-p">Le formulaire est transmis par Formspree, un service américain dont les serveurs sont hébergés chez Amazon Web Services, aux États-Unis. Formspree nous fait suivre votre message par e-mail.</p>
+      <p class="cs-p">Nous conservons ces échanges le temps de traiter votre demande, puis pendant notre collaboration. Si la demande n'a pas de suite, nous les supprimons au plus tard trois ans après notre dernier échange.</p>
+
+      <h3 class="cs-h3">Quand vous nous écrivez sur WhatsApp</h3>
+      <p class="cs-p">La conversation passe par WhatsApp, un service de Meta qui applique ses propres règles de confidentialité. Nous utilisons vos messages uniquement pour vous répondre.</p>
+
+      <h3 class="cs-h3">Mesure d'audience</h3>
+      <p class="cs-p">Pour savoir quelles pages sont lues, nous utilisons Vercel Web Analytics. Cet outil ne dépose pas de cookie&nbsp;: il reconnaît une visite grâce à une empreinte calculée à partir de la requête de votre navigateur et ne conserve que des données anonymisées. Nous voyons des chiffres, comme les pages consultées, les pays ou le type d'appareil, mais jamais qui vous êtes.</p>
+
+      <h3 class="cs-h3">Polices de caractères</h3>
+      <p class="cs-p">Le texte du site s'affiche en Poppins, une police fournie par Google Fonts. Pour la charger, votre navigateur se connecte aux serveurs de Google, qui reçoivent votre adresse IP, l'adresse de la page demandée et des informations sur votre navigateur. Selon Google, ce service ne dépose et n'enregistre aucun cookie.</p>
+
+      <h3 class="cs-h3">Cookies</h3>
+      <p class="cs-p">Ce site ne dépose ni cookie publicitaire ni cookie de mesure d'audience. Vous n'avez donc rien à accepter ou à refuser en arrivant.</p>
+
+      <h3 class="cs-h3">Données traitées hors du Cameroun</h3>
+      <p class="cs-p">Vercel, Formspree et Google sont des entreprises américaines. Les données décrites plus haut peuvent donc être traitées aux États-Unis.</p>
+
+      <h3 class="cs-h3">Vos droits</h3>
+      <p class="cs-p">La loi n°&nbsp;2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel vous permet de savoir quelles informations nous détenons sur vous, de les faire corriger, de vous opposer à leur utilisation et d'en demander l'effacement. Pour exercer ces droits, écrivez-nous par la page <a href="/contact/">Contact</a> ou sur WhatsApp&nbsp;: nous vous répondrons dans les meilleurs délais.</p>
+      <p class="cs-p">Si vous estimez que vos données ne sont pas respectées, vous pouvez aussi saisir l'Autorité de protection des données à caractère personnel, créée par cette même loi.</p>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="liens">
+      <h2 class="cs-h2" id="liens">Liens vers d'autres sites</h2>
+      <p class="cs-p">Certaines pages renvoient vers d'autres sites&nbsp;: réseaux sociaux, sites de nos clients, WhatsApp. Nous ne contrôlons pas leur contenu et n'en sommes pas responsables.</p>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="droit">
+      <h2 class="cs-h2" id="droit">Droit applicable</h2>
+      <p class="cs-p">Ce site et les présentes mentions sont soumis au droit camerounais.</p>
+    </section>
+
+    <section class="cs-sec cs-col" aria-labelledby="question">
+      <h2 class="cs-h2" id="question">Une question&nbsp;?</h2>
+      <p class="cs-p">Pour toute question sur cette page ou sur vos données, passez par la page <a href="/contact/">Contact</a>. On vous répond.</p>
+    </section>
+  </article>
+</Base>

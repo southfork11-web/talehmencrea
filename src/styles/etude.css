@@ -116,6 +116,12 @@
 .ec-card p { margin: 0; font-size: 15px; line-height: 1.65; color: #b4b4b8; }
 .ec-go { margin-top: 14px; font-size: 14px; font-weight: 500; color: #fff; text-decoration: underline; text-decoration-color: #feb406; text-underline-offset: 4px; }
 
+/* ---------- Mentions légales et confidentialité ---------- */
+.ml-maj { margin: 22px 0 0; font-size: 14px; color: #8e8e93; }
+.ml { padding-bottom: 128px; }
+.cs-list dd a { color: #fff; text-decoration: underline; text-decoration-color: #feb406; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.cs-list dd a:hover { color: #feb406; }
+
 @media (max-width: 900px) {
   .cs-cover .cs-panel { min-height: 360px; padding: 36px 24px; }
   .cs-fig .cs-panel { min-height: 300px; padding: 36px 24px; }
