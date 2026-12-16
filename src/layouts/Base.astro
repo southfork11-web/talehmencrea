@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Pill from '../components/Pill.astro';
 import { SITE } from '../data/site';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title?: string;
@@ -89,6 +90,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
     {fonts && <link rel="stylesheet" href={fonts} />}
     <script is:inline>document.documentElement.className = 'js';</script>
     <script is:inline type="application/ld+json" set:html={ldJson}></script>
+    <Analytics />
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
