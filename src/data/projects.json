@@ -219,6 +219,107 @@
    "featured": false
   },
   {
+   "slug": "challenge-camerounais-emsdetten-2025",
+   "title": "Challenge Camerounais Emsdetten 2025",
+   "client": "Challenge Camerounais",
+   "description": "Campagne de l'édition 2025 à Emsdetten : affiche officielle, affiche pour les réseaux sociaux, affiche du tournoi de football et visuel de l'offre « Private Supporter ».",
+   "jd": false,
+   "types": [
+    "camp",
+    "evt"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2025/challenge-camerounais-emsdetten-2025-affiche-officielle.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2025/min/challenge-camerounais-emsdetten-2025-affiche-officielle.webp",
+     "label": "Affiche officielle",
+     "alt": "Affiche officielle — Challenge Camerounais Emsdetten 2025",
+     "w": 1133,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2025/challenge-camerounais-emsdetten-2025-affiche-reseaux-sociaux.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2025/min/challenge-camerounais-emsdetten-2025-affiche-reseaux-sociaux.webp",
+     "label": "Affiche pour les réseaux sociaux",
+     "alt": "Affiche pour les réseaux sociaux — Challenge Camerounais Emsdetten 2025",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2025/challenge-camerounais-emsdetten-2025-affiche-tournoi-football.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2025/min/challenge-camerounais-emsdetten-2025-affiche-tournoi-football.webp",
+     "label": "Affiche du tournoi de football",
+     "alt": "Affiche du tournoi de football — Challenge Camerounais Emsdetten 2025",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/challenge-camerounais-emsdetten-2025/challenge-camerounais-emsdetten-2025-visuel-private-supporter.webp",
+     "min": "/portfolio/challenge-camerounais-emsdetten-2025/min/challenge-camerounais-emsdetten-2025-visuel-private-supporter.webp",
+     "label": "Visuel « Private Supporter »",
+     "alt": "Visuel « Private Supporter » — Challenge Camerounais Emsdetten 2025",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "table-ronde-eau-potable-cameroun",
+   "title": "Table ronde des bailleurs de fonds : eau potable en milieu rural",
+   "client": "MINEPAT et MINEE, République du Cameroun",
+   "description": "Plaquette, roll-up et badges de la table ronde des bailleurs de fonds pour financer 300 mini-systèmes d'eau potable en milieu rural au Cameroun (Hilton Hotel, Yaoundé, 4 mars 2025).",
+   "jd": false,
+   "types": [
+    "evt",
+    "edit",
+    "plv"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/table-ronde-eau-potable-cameroun/table-ronde-eau-potable-cameroun-plaquette-couverture.webp",
+     "min": "/portfolio/table-ronde-eau-potable-cameroun/min/table-ronde-eau-potable-cameroun-plaquette-couverture.webp",
+     "label": "Plaquette : couverture",
+     "alt": "Plaquette : couverture — Table ronde des bailleurs de fonds, eau potable en milieu rural",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/table-ronde-eau-potable-cameroun/table-ronde-eau-potable-cameroun-plaquette-contexte.webp",
+     "min": "/portfolio/table-ronde-eau-potable-cameroun/min/table-ronde-eau-potable-cameroun-plaquette-contexte.webp",
+     "label": "Plaquette : page « Context »",
+     "alt": "Plaquette : page « Context » — Table ronde des bailleurs de fonds, eau potable en milieu rural",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/table-ronde-eau-potable-cameroun/table-ronde-eau-potable-cameroun-plaquette-carte-des-localites.webp",
+     "min": "/portfolio/table-ronde-eau-potable-cameroun/min/table-ronde-eau-potable-cameroun-plaquette-carte-des-localites.webp",
+     "label": "Plaquette : carte des 300 localités",
+     "alt": "Plaquette : carte des 300 localités — Table ronde des bailleurs de fonds, eau potable en milieu rural",
+     "w": 1131,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/table-ronde-eau-potable-cameroun/table-ronde-eau-potable-cameroun-roll-up.webp",
+     "min": "/portfolio/table-ronde-eau-potable-cameroun/min/table-ronde-eau-potable-cameroun-roll-up.webp",
+     "label": "Roll-up",
+     "alt": "Roll-up — Table ronde des bailleurs de fonds, eau potable en milieu rural",
+     "w": 681,
+     "h": 1600
+    },
+    {
+     "src": "/portfolio/table-ronde-eau-potable-cameroun/table-ronde-eau-potable-cameroun-badge-organisation.webp",
+     "min": "/portfolio/table-ronde-eau-potable-cameroun/min/table-ronde-eau-potable-cameroun-badge-organisation.webp",
+     "label": "Badge « Organisation »",
+     "alt": "Badge « Organisation » — Table ronde des bailleurs de fonds, eau potable en milieu rural",
+     "w": 1143,
+     "h": 1600
+    }
+   ],
+   "featured": false
+  },
+  {
    "slug": "baby-love",
    "title": "Baby Love",
    "client": "JD Cosmetics",
@@ -1981,10 +2082,11 @@
    "slug": "club-zanzibar",
    "title": "Logotype Club Zanzibar",
    "client": "Club Zanzibar",
-   "description": "Une identité minimaliste et captivante pour un club privé d'Akanga Art, à Yaoundé.",
+   "description": "Une identité minimaliste pour le club privé d'Akanga Art, à Yaoundé, déclinée sur des t-shirts.",
    "jd": false,
    "types": [
-    "id"
+    "id",
+    "merch"
    ],
    "images": [
     {
@@ -1994,6 +2096,14 @@
      "alt": "Logotype Club Zanzibar",
      "w": 700,
      "h": 700
+    },
+    {
+     "src": "/portfolio/club-zanzibar/club-zanzibar-t-shirts.webp",
+     "min": "/portfolio/club-zanzibar/min/club-zanzibar-t-shirts.webp",
+     "label": "T-shirts du club",
+     "alt": "T-shirts du club — Club Zanzibar",
+     "w": 1080,
+     "h": 720
     }
    ],
    "featured": false
@@ -2376,6 +2486,27 @@
      "alt": "Logo Juice House",
      "w": 700,
      "h": 700
+    }
+   ],
+   "featured": false
+  },
+  {
+   "slug": "logo-fondation-new-life",
+   "title": "Logo Fondation New Life",
+   "client": "Fondation New Life",
+   "description": "Le logo de la Fondation New Life.",
+   "jd": false,
+   "types": [
+    "id"
+   ],
+   "images": [
+    {
+     "src": "/portfolio/logo-fondation-new-life/logo-fondation-new-life.webp",
+     "min": "/portfolio/logo-fondation-new-life/min/logo-fondation-new-life.webp",
+     "label": "Logo Fondation New Life",
+     "alt": "Logo Fondation New Life — Fondation New Life",
+     "w": 1600,
+     "h": 637
     }
    ],
    "featured": false

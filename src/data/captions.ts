@@ -3,6 +3,9 @@
 
 export const CAPTIONS: Record<string, [string, string, string]> = {
   'challenge-camerounais-emsdetten-2026': ['Événementiel', 'Challenge Camerounais', 'Emsdetten 2026'],
+  'challenge-camerounais-emsdetten-2025': ['Événementiel', 'Challenge Camerounais', 'Emsdetten 2025'],
+  'table-ronde-eau-potable-cameroun': ['Événementiel', 'Table ronde des bailleurs', 'eau potable'],
+  'logo-fondation-new-life': ['Logos', 'Logo', 'Fondation New Life'],
   'logotype-jd-immobilier': ['Logos', 'Logotype', 'JD Immobilier'],
   'baby-love': ['Campagnes', 'Campagne', 'Baby Love'],
   'site-web-adi-cm': ['Sites web', 'Site web', 'adi.cm'],
